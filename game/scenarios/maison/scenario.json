@@ -380,7 +380,7 @@
       "closed": false,
       "name": "Josette",
       "media": "img16.png",
-      "description": "Bonjour, je suis Josette, la tante qui dirige la famille (et la femme de Mika). Je vous remercie pour l'aide que vous nous apportez. Quant à Hamlet, je ne l'ai jamais approché. C'est triste, mais avec le temps que me prend l'organisation de la famille, je n'ai jamais le loisir de passer dans le salon. Donc à moins d'avoir quelque chose qui vous permette de mettre en doute mes paroles, merci de me laisser tranquille (j'ai trente couverts à préparer).",
+      "description": "Bonjour, je suis Josette, la tante qui dirige la famille. Je vous remercie pour l'aide que vous nous apportez. Quant à Hamlet, je ne l'ai jamais approché. C'est triste, mais avec le temps que me prend l'organisation de la famille, je n'ai jamais le loisir de passer dans le salon. Donc à moins d'avoir quelque chose qui vous permette de mettre en doute mes paroles, merci de me laisser tranquille (j'ai trente couverts à préparer).",
       "hint": null,
       "toAdd": [],
       "toRemove": [],
@@ -911,7 +911,7 @@
       "closed": false,
       "name": "Boîte à souvenirs de Josette",
       "media": "img45.png",
-      "description": "C'est la boîte à souvenirs de Josette, rangée sur l'étagère de la buanderie. Il y a <b>une photo</b> accrochée à la porte et <b>une collection de livres</b>.",
+      "description": "C'est la boîte à souvenirs de Josette, rangée sur l'étagère de la buanderie. Il y a <b>un devis</b> accroché à la porte et <b>une collection de livres</b>.",
       "hint": null,
       "toAdd": [
         91,
@@ -1131,7 +1131,7 @@
       "closed": false,
       "name": "Josette",
       "media": "img58.png",
-      "description": "Bon d'accord, j'avoue ! J'ai « emprunté » Hamlet car j'avais besoin d'un cheval blanc pour emmener l'amour de ma vie, mon cher Mika, faire une balade romantique à l'occasion de la fête. Il a fallu un van, Hamlet est grand. J'ai dû laisser tomber le livre à ce moment-là. Mika est toujours tellement occupé à réparer tout ce qui tombe en panne qu'il ne remarque jamais mes attentions. J'ai probablement lu trop de romans d'amour. Je ne pensais pas que cette histoire prendrait de telles proportions. Mais j'assumerai mes actes, vous pouvez me dénoncer au petit neveu (il a un badge, des menottes en plastique et beaucoup de sérieux).",
+      "description": "Bon d'accord, j'avoue ! J'ai « emprunté » Hamlet pour le faire restaurer en cachette. Il a trois générations, sa peinture s'écaille et Mika n'ose plus l'approcher. Je voulais le dévoiler tout neuf ce soir, à la fête. Il a fallu un van, Hamlet est grand. J'ai dû laisser tomber le livre à ce moment-là. Je ne pensais pas que cette histoire prendrait de telles proportions. Mais j'assumerai mes actes, vous pouvez me dénoncer au petit neveu (il a un badge, des menottes en plastique et beaucoup de sérieux).",
       "hint": "Il est temps d'aller voir le petit neveu policier.",
       "toAdd": [
         58
@@ -1522,9 +1522,9 @@
       "code": "AC8986",
       "default": false,
       "closed": false,
-      "name": "Une photo de Mika",
+      "name": "Le devis du restaurateur",
       "media": "img91.png",
-      "description": "Il semblerait que Josette n'ait pas tout dit sur ses projets pour Mika. Elle semble très amoureuse de son mari et déterminée à lui faire une surprise romantique coûte que coûte.",
+      "description": "Il semblerait que Josette n'ait pas tout dit sur ses projets pour Hamlet. Ce devis vient d'un restaurateur de meubles anciens : il chiffre une remise à neuf complète du vieux cheval à bascule.",
       "hint": null,
       "toAdd": [],
       "toRemove": [],
@@ -1698,7 +1698,7 @@
       "closed": false,
       "name": "Mika",
       "media": "img6B.png",
-      "description": "Merci pour votre aide, je suis Mika, l'oncle bricoleur (le mari de Josette). Je n'aurais jamais pu enlever Hamlet.</br>Une nuit, j'ai fait un rêve dans lequel nous luttions tous les deux dans un match de boxe. Et bien, c'est lui qui gagnait ! Depuis cette nuit-là, je ne l'ai plus jamais approché. Vous voyez, je fais parfois des rêves prémonitoires et je n'ai pas envie de finir KO.</br> Si vous avez d'autres questions, j'y répondrai avec plaisir.",
+      "description": "Merci pour votre aide, je suis Mika, l'oncle bricoleur. Je n'aurais jamais pu enlever Hamlet.</br>Une nuit, j'ai fait un rêve dans lequel nous luttions tous les deux dans un match de boxe. Et bien, c'est lui qui gagnait ! Depuis cette nuit-là, je ne l'ai plus jamais approché. Vous voyez, je fais parfois des rêves prémonitoires et je n'ai pas envie de finir KO.</br> Si vous avez d'autres questions, j'y répondrai avec plaisir.",
       "hint": "Il semble sincère ! Vous devriez explorer une nouvelle piste.",
       "toAdd": [
         144
