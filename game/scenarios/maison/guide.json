@@ -72,7 +72,7 @@
     },
     {
       "stepId": 13,
-      "note": "Indice du cadenas de couleurs.",
+      "note": "Affiche des jouets bruyants : nombre de piles par jouet, un code couleur par jouet. Indice du cadenas de couleurs.",
       "location": ""
     },
     {
@@ -82,7 +82,7 @@
     },
     {
       "stepId": 54,
-      "note": "CADENAS COULEURS : rose, rose, vert, vert, vert, jaune, orange, bleu, bleu, violet (F06292, F06292, 0c9411, 0c9411, 0c9411, fafa1e, ff8d0d, 0b30d9, 0b30d9, 7B1FA2). Logique : affiche des piles (13) × ordre de la tournée du post-it (205).",
+      "note": "CADENAS COULEURS : rose, rose, vert, vert, vert, jaune, orange, bleu, bleu, violet (F06292, F06292, 0c9411, 0c9411, 0c9411, fafa1e, ff8d0d, 0b30d9, 0b30d9, 7B1FA2). Logique : affiche des jouets bruyants (13) × ordre de la tournée du post-it (205).",
       "location": ""
     },
     {
