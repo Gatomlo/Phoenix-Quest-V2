@@ -1,0 +1,534 @@
+# Prompts complets pour toutes les images du scénario Maison
+
+Pour chaque image : joindre la planche de personnages (P0) quand la colonne « Joindre » la cite, et les images déjà validées indiquées (même décor). Chaque prompt est autonome : le style est inclus.
+
+### P0bis : Papi Jack jeune (référence pour img18)
+Étape(s) : (support) · Taille finale : 1000 × 707 · Joindre : planche
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Le même personnage que Papi Jack de la planche, mais jeune (années 1970) : mêmes traits du visage, cheveux et barbe brun foncé à la place du blanc, polo bleu clair, pantalon blanc, debout, de face, de la tête aux pieds. Fond blanc uni.
+```
+
+### img0 : Hall d'entrée
+Étape(s) : 0 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Hall d'entrée d'une maison de famille chaleureuse, vue de face : porte d'entrée en bois avec vitrage, porte-manteaux mural, meuble à chaussures, tapis, miroir, une guirlande de fête et quelques ballons accrochés. Lumière douce du soir. Aucun personnage.
+```
+
+### img1 : Salon, coin d'Hamlet
+Étape(s) : 1 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Coin d'un salon familial, vue de face : au milieu d'un tapis rond, une grande place vide marquée de quatre petites empreintes d'appui de patins de cheval à bascule, un fauteuil, une plante verte, un cadre photo au mur, une étagère, de la poussière dorée dans un rayon de soleil. Aucun personnage, aucun cheval.
+```
+
+### img2 : Photo de famille
+Étape(s) : 2 · Taille finale : 1000 × 707 · Joindre : planche
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Photo de groupe de famille sur fond de fête (guirlandes, ballons, confettis). Sept protagonistes debout, alignés de gauche à droite : Julian, Aude, Josette, Mika, Hamlet (le cheval à bascule), Papi Jack, Gérard. Le prénom de chacun est écrit en petit au-dessus de lui. Titre en écriture manuscrite en haut : « Retrouvailles de famille ».
+```
+
+### img3 : Garage
+Étape(s) : 3 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Intérieur d'un garage de famille, vue de face : établi en bois chargé d'outils, panneau d'outils au mur, boîtes en désordre, vélo, échelle, grande porte de garage entrouverte laissant entrer la lumière, une machine à café en réparation posée sur l'établi. Aucun personnage.
+```
+
+### img4 : Jack dans la salle de bain
+Étape(s) : 4 · Taille finale : 1000 × 707 · Joindre : planche
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Papi Jack debout dans une salle de bain carrelée (baignoire, vasque, miroir, serviettes), une serpillière dans une main, un seau jaune à ses pieds, l'autre main ouverte vers l'avant comme s'il s'adressait au visiteur, souriant.
+```
+
+### img5 : Chambre de Josette
+Étape(s) : 5 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Chambre d'adulte très ordonnée, vue de face : lit fait au carré, bureau avec ordinateur et lampe, grand tableau mural de planning de repas (sans texte lisible), étagère de romans, fenêtre, horloge. Aucun personnage.
+```
+
+### img6 : Mika et Ruf au garage
+Étape(s) : 6 · Taille finale : 1000 × 707 · Joindre : planche + img3
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même garage que l'image jointe img3, même cadrage. Mika est adossé à l'établi, un tournevis à la main, souriant, et Ruf est assis à ses pieds.
+```
+
+### img6B : Mika, Ruf et la caisse de décorations
+Étape(s) : 47, 144 · Taille finale : 1000 × 707 · Joindre : planche + img6
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même scène que l'image jointe img6, mêmes personnages, même cadrage. Ajoute une caisse en carton ouverte posée à côté de Mika, pleine de décorations de fête colorées : guirlandes roses, lampions verts, banderole jaune, ballons orange, serpentins bleus, confettis violets.
+```
+
+### img7 : Canapé du salon
+Étape(s) : 7 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Grand canapé de salon vu de face, coussins en désordre, plaid, jouets d'enfants au sol, table basse avec des crayons de couleur. Aucun personnage.
+```
+
+### img9 : Julian près du canapé
+Étape(s) : 9 · Taille finale : 1000 × 707 · Joindre : planche + img7
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même scène que l'image jointe img7, même cadrage. Julian est debout à côté du canapé, bras croisés, sourire détendu.
+```
+
+### img9bis : Julian avec son bracelet
+Étape(s) : 56 · Taille finale : 1000 × 707 · Joindre : planche + img9
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même image que l'image jointe img9, même cadrage. Julian porte maintenant un bracelet de festival en papier jaune au poignet gauche, qu'il montre avec un grand soulagement.
+```
+
+### img11 : Salle de bain, Jack au loin
+Étape(s) : 11 · Taille finale : 1000 × 707 · Joindre : planche
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Salle de bain familiale carrelée, vue de face : baignoire, vasque, miroir, serviettes. Tout au fond, minuscule, Papi Jack passe la serpillière, un seau jaune à côté de lui.
+```
+
+### img16 : Josette dans sa chambre
+Étape(s) : 16, 57, 59 · Taille finale : 1000 × 707 · Joindre : planche + img5
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même chambre que l'image jointe img5, même cadrage. Josette est debout au centre, souriante, les mains le long du corps.
+```
+
+### img58 : Josette qui avoue
+Étape(s) : 58 · Taille finale : 1000 × 707 · Joindre : planche + img16
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même image que l'image jointe img16, même cadrage. Josette est confuse et émue : yeux rouges, grosses larmes de crocodile, un mouchoir à la main.
+```
+
+### img20 : Buffet-bar de la salle à manger
+Étape(s) : 20 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Grand buffet de salle à manger transformé en bar de fête, vue de face : bouteilles, verres, carafes, bol de cacahuètes, machine à café, trois tabourets hauts, ardoise de menu au mur (sans texte lisible), étagère avec des bocaux. Aucun personnage.
+```
+
+### img23 : Gérard au buffet
+Étape(s) : 23 · Taille finale : 1000 × 707 · Joindre : planche + img20
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même scène que l'image jointe img20, même cadrage. Gérard est debout à gauche du buffet, grand sourire.
+```
+
+### img23B : Gérard et les chips
+Étape(s) : 21, 24 · Taille finale : 1000 × 707 · Joindre : planche + img23
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même image que l'image jointe img23, même cadrage. Ajoute une caisse en carton ouverte pleine de paquets de chips posée sur le comptoir.
+```
+
+### img25 : Coin coloriage
+Étape(s) : 25 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Bout d'une grande table de salle à manger : une immense voiture de police en carton coloriée au feutre (bleu et blanc, gyrophare fait d'un rouleau de papier toilette, « POLICE » écrit de travers), des crayons de couleur et des feutres éparpillés. Aucun personnage.
+```
+
+### img26 : Entrée de la cabane de coussins
+Étape(s) : 26 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Entrée d'une immense cabane de coussins, de couvertures et de chaises construite dans un salon, vue en perspective : un tunnel sous un drap. Au sol, un mouchoir blanc brodé de petites fleurs. Deux flèches en carton dessinées au feutre indiquent le passage. Aucun personnage.
+```
+
+### img28 : Cabane, premier virage
+Étape(s) : 28, 40, 41 · Taille finale : 1000 × 707 · Joindre : img26
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même univers que l'image jointe img26. Intérieur de la cabane de coussins vu à quatre pattes : un couloir étroit entre des piles de coussins et des couvertures tendues, lumière filtrée par des draps colorés, le passage tourne à droite. Aucun personnage.
+```
+
+### img34 : Cabane, deuxième virage
+Étape(s) : 34 · Taille finale : 1000 × 707 · Joindre : img28
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même cabane que l'image jointe img28, plus loin : le passage tourne à gauche sous un drap tendu entre deux chaises. Aucun personnage.
+```
+
+### img40 : Cabane, sortie en vue
+Étape(s) : (libre) · Taille finale : 1000 × 707 · Joindre : img28
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même cabane que l'image jointe img28 : un passage plus large sous une table basse, une lumière vive au fond, le passage tourne à gauche. Aucun personnage.
+```
+
+### img31 : Boîte à souvenirs de Gérard
+Étape(s) : 31 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Une grande boîte à souvenirs en carton, ouverte, vue de face, avec une étiquette « Gérard » sur le côté, pleine de papiers et de classeurs, une lettre dépasse du dessus. Fond blanc uni.
+```
+
+### img38 : Boîte à souvenirs de Jack
+Étape(s) : 38 · Taille finale : 1000 × 707 · Joindre : img31
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même type de boîte que l'image jointe img31, avec une étiquette « Jack » : bric-à-brac de grenier, boules de pétanque, petit trophée, vieux carnet à fermoir, photos jaunies. Fond blanc uni.
+```
+
+### img39 : Boîte à souvenirs de Mika
+Étape(s) : 39 · Taille finale : 1000 × 707 · Joindre : img31
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même type de boîte que l'image jointe img31, avec une étiquette « Mika » : presque vide, juste un chapeau de cow-boy et une paire de bottes de cow-boy. Fond blanc uni.
+```
+
+### img45 : Boîte à souvenirs de Josette
+Étape(s) : 45 · Taille finale : 1000 × 707 · Joindre : img31
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même type de boîte que l'image jointe img31, avec une étiquette « Josette » : une pile de romans d'amour, une feuille (un devis) accrochée au couvercle avec une pince, un petit miroir. Fond blanc uni.
+```
+
+### img42 : Porte de la buanderie
+Étape(s) : 42 · Taille finale : 1000 × 707 · Joindre : img26
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même univers que l'image jointe img26. Au bout d'un passage entre des coussins, une porte en bois fermée avec un écriteau fait main « Buanderie » et une serrure bien visible. Aucun personnage.
+```
+
+### img43 : Intérieur de la buanderie (zones cliquables)
+Étape(s) : 43, 54 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Buanderie vue de face : lave-linge et sèche-linge au centre, linge de table repassé sur un cintre, panier à linge, étagères métalliques à gauche et à droite. Quatre grandes boîtes à souvenirs étiquetées sont posées sur les étagères, centrées à environ : 8 % de la largeur et 63 % de la hauteur, 23 % et 60 %, 81 % et 61 %, 97 % et 68 % (coordonnées mesurées depuis le coin haut gauche de l'image). Aucun personnage.
+```
+
+### img44 : Caisse de décorations
+Étape(s) : 44 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Une caisse en carton ouverte, remplie de six types de décorations aux couleurs précises : guirlandes de fanions ROSES (#F06292), lampions VERTS (#0c9411), banderole JAUNE (#fafa1e), bouquet de ballons ORANGE (#ff8d0d), rouleaux de serpentins BLEUS (#0b30d9), confettis VIOLETS (#7B1FA2). Fond blanc uni.
+```
+
+### img52 : Porte de la cuisine
+Étape(s) : 52 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Porte blanche fermée de cuisine dans un couloir clair, serrure visible, une pancarte en papier « Interdit aux gourmands » scotchée dessus, une trace de farine sur la poignée. Aucun personnage.
+```
+
+### img53 : Cuisine et grand placard
+Étape(s) : 53 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Cuisine vue de face : plan de travail, hotte, évier. Au fond, un grand placard haut blanc avec, fixé sur la porte, un clavier à six boutons de couleur (rose, vert, jaune, orange, bleu, violet) et un post-it rose collé dessus. Aucun personnage.
+```
+
+### img55 : Intérieur du grand placard
+Étape(s) : 55 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Intérieur d'un grand placard de cuisine : étagères pleines de boîtes en métal de gâteaux, de vaisselle et de caisses en carton. Aucun personnage.
+```
+
+### img71 : Porte de la chambre d'Aude
+Étape(s) : 71 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Porte de chambre fermée dans un couloir, une pancarte accrochée à la poignée « Chut, artiste au travail », une plante en pot à côté. Aucun personnage.
+```
+
+### img83 : Chambre d'Aude
+Étape(s) : 83 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Chambre d'Aude : lit, bureau en bois couvert de livres et de pots à crayons, étagère qui croule sous les livres, calendrier mural et cahier ouvert (sans texte lisible), plantes suspendues. Aucun personnage.
+```
+
+### img73 : Toilettes
+Étape(s) : 73 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Toilettes minuscules vus de face : cuvette, dérouleur de papier, panier plein de journaux et de magazines, petit tableau de plage au mur, désodorisant, une pancarte « Occupé » accrochée à la porte. Aucun personnage.
+```
+
+### img74 : Jack aux toilettes
+Étape(s) : 74, 75 · Taille finale : 1000 × 707 · Joindre : planche + img73
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même scène que l'image jointe img73, même cadrage. Papi Jack est debout à la porte, un journal plié sous le bras, un doigt sur les lèvres, l'air détendu et un peu gêné.
+```
+
+### img79 : Derrière la maison
+Étape(s) : 79 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Petit jardin à l'arrière d'une maison, vue de face : un portillon en bois grand ouvert, pelouse, haie, table de jardin, hamac au fond avec une silhouette minuscule qui lit (non reconnaissable).
+```
+
+### img80 : Aude
+Étape(s) : 80 · Taille finale : 1000 × 707 · Joindre : planche + img79
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même jardin que l'image jointe img79, le portillon ouvert derrière. Aude est debout, mains sur les hanches, souriante. Derrière elle, une licorne en bois à moitié sculptée sur un établi, des copeaux au sol, un ciseau à la main.
+```
+
+### img92 : Van dans la rue
+Étape(s) : 92 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Rue résidentielle, trottoir gris. Un van de location crème à bandes rouges, vu de côté. À travers la vitre, on aperçoit la tête d'un grand cheval à bascule blanc à crinière grise (Hamlet).
+```
+
+### img93 : Van qui grille
+Étape(s) : 93 · Taille finale : 1000 × 707 · Joindre : img92
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même van que l'image jointe img92, plan plus serré sur l'arrière : des étincelles et une petite fumée noire sortent du bas, la tête du cheval à bascule est toujours à la fenêtre.
+```
+
+### img99 : Finale : Hamlet libéré
+Étape(s) : 99 · Taille finale : 2000 × 1414 · Joindre : img92
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 2000 × 1414 px).
+Même van que l'image jointe img92, hayon arrière baissé en rampe. Hamlet (grand cheval à bascule blanc à crinière grise et selle rouge, avec ses deux patins courbes) glisse sur la rampe. À gauche, le mot « Bravo » en grandes lettres rouges manuscrites. Quelques confettis. Trottoir gris en bas. Fond blanc uni.
+```
+
+### img149 : Petit neveu policier et six avis de recherche (zones cliquables)
+Étape(s) : 149 · Taille finale : 1000 × 707 · Joindre : planche
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+À gauche, le petit neveu, bras croisés, très sérieux, devant une pile de coussins. À droite, six avis de recherche dessinés aux crayons de couleur, en grille de 3 colonnes × 2 lignes, occupant environ : colonnes à 37-52 %, 56-71 % et 74-90 % de la largeur, rangées à 6-34 % et 48-76 % de la hauteur. Titre de chaque avis : « RECHERCHÉ ». Bustes au crayon : ligne 1 Aude, Josette, Julian ; ligne 2 Gérard, Jack, Mika (conformes à la planche). Prénom écrit sous chaque buste. Fond blanc uni.
+```
+
+### img150 : Avis de recherche, un seul (150 à 155)
+Étape(s) : 150 à 155 · Taille finale : 1000 × 707 · Joindre : img149
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Même image que l'image jointe img149, mais un seul avis de recherche est visible, agrandi, à droite (les cinq autres sont supprimés). Faire six versions : 150 = Aude, 151 = Josette, 152 = Julian, 153 = Gérard, 154 = Jack, 155 = Mika. Fond blanc uni.
+```
+
+### img156 : Petit neveu et les quatre objets
+Étape(s) : 156 · Taille finale : 1000 × 707 · Joindre : planche + img149
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Le petit neveu à gauche devant sa pile de coussins, comme sur l'image jointe img149. À droite, quatre objets bien séparés : une clé de voiture avec télécommande (en haut au centre), un agenda à couverture bordeaux (en haut à droite), un plan de maison plié (en bas au centre), un smartphone (en bas à droite). Fond blanc uni.
+```
+
+### img13 : Affiche des décorations (énigme des couleurs)
+Étape(s) : 13 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Un grand papier orange scotché au mur avec deux bandes de scotch, divisé en six cases (2 colonnes × 3 lignes). Chaque case contient une illustration de la décoration dans sa couleur et son texte exact : rose, guirlande de fanions, « 2 guirlandes pour 3 portes » ; vert, lampion, « 1 lampion pour 5 chaises » ; jaune, banderole, « 1 banderole pour 2 murs » ; orange, bouquet de ballons, « 1/2 bouquet par fenêtre » ; bleu, rouleau de serpentins, « 1 rouleau par table » ; violet, paquet de confettis, « 1 paquet pour 3 enfants ». Couleurs exactes : rose #F06292, vert #0c9411, jaune #fafa1e, orange #ff8d0d, bleu #0b30d9, violet #7B1FA2.
+```
+
+### img205 : Post-it de Mika (énigme des couleurs)
+Étape(s) : 205 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Un post-it turquoise épinglé d'une punaise jaune, en écriture cursive noire, avec le texte exact : « Ordre de la tournée : » puis, sur une ligne chacun, « 3 portes », « 15 chaises », « 2 murs », « 2 fenêtres », « 2 tables », « 3 enfants », signé « Mika » en bas à droite. Fond blanc uni.
+```
+
+### img35 : Journal d'Aude (énigme de la date)
+Étape(s) : 35 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Un cahier à spirale à couverture rose, ouvert, deux pages d'écriture manuscrite avec de grosses taches de café et d'eau. Page de gauche, tout en haut : « 04 », puis une tache qui cache le mois, puis « 2019 ». Texte : « Chère journal, Ça y est, j'ai gagné la chasse aux œufs de Pâques de la famille ! J'ai trouvé 27 œufs, un record. Julian fait la tête et Papi est très fier de moi. » Page de droite : « Je suis extrêmement satisfaite de cette victoire. J'ai mangé tous mes chocolats d'un coup. Vivement l'année prochaine ! » Le mois ne doit apparaître nulle part. Fond blanc uni.
+```
+
+### img27 : Calendrier des fêtes de famille (énigme de la date)
+Étape(s) : 27 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Une grande feuille légèrement penchée avec un cadre orange tracé au pinceau, titre « Fêtes de famille », puis six mois soulignés en orange, chacun avec un événement en brun : « Février : crêpes de la Chandeleur », « Mars : anniversaire de Papi », « Avril : chasse aux œufs de Pâques », « Mai : brunch de la fête des mères », « Juin : barbecue de la fête des pères », « Juillet : pique-nique du 14 juillet ». Fond blanc uni.
+```
+
+### img18 : Polaroïd de Papi Jack, 1978 (énigme du code)
+Étape(s) : 18 · Taille finale : 1000 × 707 · Joindre : P0bis
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Une photo polaroïd légèrement penchée : le jeune Papi Jack (image jointe P0bis) sur la plus haute marche d'un podium n° 1, il tient un trophée doré et des boules de pétanque, ciel bleu. Une banderole orange en haut avec le texte exact « CONCOURS NATIONAL DE PÉTANQUE 1978 ». L'année 1978 doit être parfaitement lisible.
+```
+
+### img48 : Bracelet de festival
+Étape(s) : 48 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Un bracelet en papier jaune fluo, fermé en anneau avec un adhésif, posé à plat. Texte exact : « FESTIVAL » en petit, « JULIAN » en gros. Fond blanc uni.
+```
+
+### img91 : Devis du restaurateur
+Étape(s) : 91 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Un devis sur papier crème avec un trombone. En-tête : « Atelier du Vieux Bois, restauration de meubles anciens ». Titre « DEVIS ». « Objet : cheval à bascule grandeur nature, trois générations ». Trois lignes : « Poncer », « Repeindre en blanc », « Crinière neuve ». « Total : 480 € ». Un petit dessin d'un cheval à bascule. Fond blanc uni.
+```
+
+### img77 : Agenda de Josette (énigme du plan)
+Étape(s) : 77 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Un agenda à couverture bordeaux, ouvert. Page de gauche : grille hebdomadaire vide à cases bleutées. Page de droite : écriture cursive noire, texte exact, une ligne par ligne : « 08h00 Courses dans le hall d'entrée », « 09h00 Gratin et couverts en cuisine », « 10h00 Planning des repas dans ma chambre », « 11h00 Inspection de la chambre d'Aude », « 12h00 Linge de table à la buanderie », « 13h00 Dépannage avec Mika au garage », « 14h00 Dressage de la table dans la salle à manger », « 15h30 Lecture au salon, près d'Hamlet ». Fond blanc uni.
+```
+
+### img81 : Plan de la maison (énigme du schéma)
+Étape(s) : 81 · Taille finale : 2000 × 1414 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 2000 × 1414 px).
+Un plan de maison roulé sur fond blanc, montrant neuf pièces en grille de 3 × 3, chacune sous forme d'une petite vignette reconnaissable à son mobilier. Ligne 1 : hall d'entrée (porte et porte-manteaux), salle à manger (table), salon (canapé). Ligne 2 : cuisine (plaques de cuisson), salle de bain (baignoire), garage (outils). Ligne 3 : chambre de Josette (lit et lunettes), chambre d'Aude (lit et livres), buanderie (lave-linge). Des chemins marron relient les pièces : obligatoires hall-cuisine, cuisine-chambre de Josette, chambre de Josette-chambre d'Aude, chambre d'Aude-buanderie, buanderie-garage, garage-salle à manger, salle à manger-salon ; fausses pistes autorisées hall-salle à manger, cuisine-salle de bain, salle de bain-chambre d'Aude. Aucun numéro. Fond blanc uni.
+```
+
+### img84 : Smartphone, application de localisation
+Étape(s) : 84 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Un smartphone droit, écran ouvert sur une application « Où est mon van ? » : plan d'un quartier vu de dessus avec une maison et une rue, une épingle rouge sur la rue devant la maison, un bouton bleu « Localiser » en bas de l'écran. Fond blanc uni.
+```
+
+### img76 : Carnet de Papi (optionnelle)
+Étape(s) : 76 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Un petit carnet intime à couverture de cuir brun, fermé par un cadenas à code à quatre chiffres (quatre molettes). Fond blanc uni.
+```
+
+### map : Plan des lieux (carte du jeu)
+Étape(s) : carte · Taille finale : 1414 × 2000 · Joindre : —
+
+```
+Style : illustration vectorielle 2D, « flat design » de dessin animé, couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, aucun filigrane, aucun texte autre que celui demandé.
+Format portrait 5:7 (à recadrer ensuite en 1414 × 2000 px).
+Un « Plan des lieux » vu de dessus, titre manuscrit « Plan des lieux » sur un bandeau beige en haut, rose des vents en haut à droite. Plan d'une maison : ligne 1 hall d'entrée, salle à manger, salon ; ligne 2 cuisine, salle de bain avec les toilettes (WC) à côté, garage ; ligne 3 chambre de Josette, chambre d'Aude, buanderie. Une rue devant, en haut (extérieur avant) ; un jardin derrière, en bas (extérieur arrière). Chaque pièce porte une lettre. Légende en bas à gauche, dans l'ordre alphabétique : A buanderie, B chambre d'Aude, C chambre de Josette, D cuisine, E devant la maison, F derrière la maison, G garage, H hall d'entrée, I salle à manger, J salle de bain, K salon, L toilettes (WC).
+```
