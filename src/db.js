@@ -164,4 +164,6 @@ db.exec(`
   if (!cols.includes(col)) db.exec(`ALTER TABLE sessions ADD COLUMN ${def}`);
 });
 
+db.dataDir = DATA_DIR;
+
 module.exports = db;

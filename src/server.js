@@ -11,6 +11,7 @@ const adminRoutes = require('./routes/adminRoutes');
 const scenarioAdminRoutes = require('./routes/scenarioAdminRoutes');
 const codeAdminRoutes = require('./routes/codeAdminRoutes');
 const playCodes = require('./playCodes');
+const brandRoutes = require('./routes/brandRoutes');
 
 auth.ensureAdminPassword();
 
@@ -20,14 +21,18 @@ const PORT = process.env.PORT || 4000;
 app.use(cookieParser());
 app.use(express.json());
 
+app.use('/api', brandRoutes.publicRouter);
 app.use('/api', publicRoutes);
 app.use('/api/admin', adminRoutes);
+app.use('/api/admin', brandRoutes.adminRouter);
 app.use('/api/admin', scenarioAdminRoutes);
 app.use('/api/admin', codeAdminRoutes);
 
 // Jeu (app joueur) à la racine et tableau de bord admin sous /admin : un
 // seul process Node sert les deux, plus de second site ni de CORS entre eux
 // (même origine). L'ordre compte : /admin doit être vérifié avant la racine.
+// Manifest de l'app joueur généré avec la marque (avant le service statique).
+app.get('/manifest.json', brandRoutes.manifestHandler(path.join(__dirname, '..', 'game')));
 app.use('/admin', express.static(path.join(__dirname, '..', 'public')));
 app.use(express.static(path.join(__dirname, '..', 'game')));
 

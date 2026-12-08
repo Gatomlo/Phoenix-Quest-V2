@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr" data-brand-title="Marque">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Marque — Les Enquêtes du Phoenix</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Figtree:wght@400;500;600;700&display=swap">
+	<script src="shell.js"></script>
+	<link rel="stylesheet" href="admin.css">
+	<script src="../scripts/brand.js"></script>
+</head>
+<body>
+	<div class="app-shell">
+		<aside id="appSide" class="side" data-active="brand"></aside>
+		<div class="app-main">
+			<main>
+				<div class="page-head">
+					<h1>Marque</h1>
+					<div class="row" style="margin-left:auto">
+						<button type="button" id="brandResetButton" class="btn btn-ghost">Rétablir la marque d'origine</button>
+						<button type="button" id="brandSaveButton" class="btn btn-primary">Enregistrer</button>
+					</div>
+				</div>
+				<p class="muted">Réglages propres à ce déploiement : ils s'appliquent à l'app joueur, au back-office, à l'icône installable et au kit imprimable. Les changements de couleurs et de polices s'affichent tout de suite sur cette page ; « Enregistrer » les rend définitifs.</p>
+				<p id="brandError" class="error-text" hidden></p>
+
+				<div class="split">
+					<div class="card">
+						<div class="form-grid">
+							<label class="span-2">Nom de l'application
+								<input type="text" id="bName" maxlength="80">
+							</label>
+							<label>Nom court (menu, icône)
+								<input type="text" id="bShort" maxlength="24">
+							</label>
+							<label>Site web (imprimé sur les cartes)
+								<input type="text" id="bSite" maxlength="200" placeholder="jouer.exemple.com">
+							</label>
+							<label class="span-2">Email de support (imprimé sur les cartes)
+								<input type="text" id="bEmail" maxlength="120" placeholder="support@exemple.com">
+							</label>
+							<label>Couleur principale
+								<input type="color" id="bPrimary" style="height:42px;padding:2px">
+							</label>
+							<label>Couleur secondaire
+								<input type="color" id="bSecondary" style="height:42px;padding:2px">
+							</label>
+							<label>Fond / cuir (barres, en-têtes)
+								<input type="color" id="bCuir" style="height:42px;padding:2px">
+							</label>
+							<span></span>
+							<label>Police des titres
+								<select id="bFontDisplay"></select>
+							</label>
+							<label>Police du texte
+								<select id="bFontText"></select>
+							</label>
+							<div class="span-2" id="fileRows"></div>
+						</div>
+						<p class="muted">Un fichier de police téléversé remplace la police choisie dans la liste et est servi par l'app elle-même (aucun appel à Google pour les joueurs).</p>
+					</div>
+
+					<div>
+						<div class="card">
+							<h3>Aperçu du back-office</h3>
+							<div class="brand-preview-side">
+								<div class="bp-nav"><b data-brand-short>Phoenix</b><span style="font-size:.75rem;color:var(--primary)">▶ Parties</span></div>
+								<div class="bp-body"><h3>Parties</h3><button type="button" class="btn btn-sm btn-primary">Action</button> <span class="badge active">Actif</span></div>
+							</div>
+						</div>
+						<div class="card">
+							<h3>Aperçu du jeu</h3>
+							<div class="brand-phone">
+								<img id="previewLogo" alt="" hidden style="max-height:56px;max-width:160px;margin:0 auto .4rem;display:block">
+								<h3 data-brand-name>Les Enquêtes du Phoenix</h3>
+								<p style="font-size:.8rem;opacity:.8">Entrez le code de votre carte</p>
+								<button type="button" class="btn btn-primary" style="width:100%">Rejoindre l'enquête</button>
+							</div>
+						</div>
+						<div class="card">
+							<h3>Aperçu d'une carte-code</h3>
+							<div class="print-card">
+								<div style="width:26mm;height:26mm;flex:none;background:repeating-conic-gradient(#000 0 25%,#fff 0 50%) 0 0/9px 9px"></div>
+								<div><b id="previewCardName" style="font-family:var(--font-display);font-size:1.5rem;line-height:1"></b><br><code class="c">HAM-7K4M-QX9D</code><br><small id="previewCardSite" style="color:#6b5a48"></small></div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</main>
+		</div>
+	</div>
+	<script src="brand-admin.js" type="module"></script>
+</body>
+</html>

@@ -18,6 +18,7 @@
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 		<link rel="stylesheet" href="css/main.css">
+		<script src="scripts/brand.js"></script>
 		<!-- Applique le thème (nuit / jour) avant le premier affichage pour éviter un flash clair. -->
 		<script>
 			try {
@@ -122,7 +123,7 @@
 			<div class="modal-dialog">
 				<div class="modal-content">
 					<div class="modal-header menu-head">
-						<span class="avatar"><img id="logo" src="medias/logo.png" alt=""></span>
+						<span class="avatar"><img id="logo" src="medias/logo.png" alt="" data-brand-logo="light"></span>
 						<div class="menu-id">
 							<b id="titleText">Grand jeu d'enquête</b>
 							<small id="sessionInfoLine" hidden></small>
@@ -206,8 +207,8 @@
 		<dialog id="sessionModal" class="app-dialog app-dialog-fullscreen login-dialog">
 			<div class="modal-dialog">
 				<div class="modal-content">
-					<div class="login-logo"><img id="mobileLogo" src="medias/logoComplet.png" alt=""></div>
-					<h5 class="login-title">Bienvenue aux enquêtes du Phoenix</h5>
+					<div class="login-logo"><img id="mobileLogo" src="medias/logoComplet.png" alt="" data-brand-logo="light"></div>
+					<h5 class="login-title" data-brand-name>Bienvenue aux enquêtes du Phoenix</h5>
 					<p class="login-sub">L'animateur t'a donné un code. Entre-le pour rejoindre ton équipe.</p>
 					<label for="sessionCodeInput">Code de session</label>
 					<input required class="form-control code-input" type="text" id="sessionCodeInput" name="sessionCode" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="12">

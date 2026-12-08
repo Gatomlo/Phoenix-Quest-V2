@@ -571,8 +571,12 @@ function applyScenarioChrome(data) {
   document.getElementById('itemListTitle').innerHTML = data.itemListTitle;
 
   if (data.logo != null) {
-    document.getElementById('logo').src = render.scenarioImg(data.logo);
-    document.getElementById('mobileLogo').src = render.scenarioImg(data.logo);
+    // Le logo propre au scénario prend le pas sur celui de la marque.
+    ['logo', 'mobileLogo'].forEach((id) => {
+      const img = document.getElementById(id);
+      img.src = render.scenarioImg(data.logo);
+      img.dataset.brandLocked = '1';
+    });
   }
   if (data.fav != null) {
     document.getElementById('favicon').setAttribute('href', render.scenarioImg(data.fav));

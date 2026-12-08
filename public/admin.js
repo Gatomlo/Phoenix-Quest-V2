@@ -124,6 +124,13 @@ function showDashboard() {
   loadSessions();
   loadScenarioOptions();
   connectGlobalStream();
+  // Lien direct depuis la page Codes (?session=ID) : ouvre la partie en direct,
+  // y compris pour une session créée par un code (absente de la liste).
+  const deepLink = Number(new URLSearchParams(window.location.search).get('session'));
+  if (deepLink) {
+    history.replaceState(null, '', window.location.pathname);
+    openSession(deepLink);
+  }
 }
 
 // --- Messages non lus, toutes sessions confondues -------------------------

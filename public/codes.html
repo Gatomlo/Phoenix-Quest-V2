@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr" data-brand-title="Codes">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Codes de jeu — Les Enquêtes du Phoenix</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Figtree:wght@400;500;600;700&display=swap">
+	<script src="shell.js"></script>
+	<link rel="stylesheet" href="admin.css">
+	<script src="../scripts/brand.js"></script>
+</head>
+<body>
+	<div class="app-shell">
+		<aside id="appSide" class="side" data-active="codes"></aside>
+		<div class="app-main">
+			<main>
+
+				<!-- Liste : lots et tous les codes -->
+				<section id="listView">
+					<div class="page-head">
+						<h1>Codes de jeu</h1>
+						<div class="row" style="margin-left:auto">
+							<input type="text" id="searchInput" placeholder="Rechercher un code ou une équipe…" style="width:260px">
+							<button type="button" id="newBatchButton" class="btn btn-primary">+ Nouveau lot</button>
+						</div>
+					</div>
+					<div id="searchResults" class="card" hidden></div>
+					<div class="kpis" id="kpis"></div>
+					<div class="row" style="margin-bottom:.75rem">
+						<button type="button" class="btn btn-sm btn-primary" data-view-tab="lots">Lots</button>
+						<button type="button" class="btn btn-sm btn-ghost" data-view-tab="all">Tous les codes</button>
+					</div>
+					<div id="tabLots" class="card tw"><table class="t" id="batchesTable"></table></div>
+					<div id="tabAll" hidden>
+						<div class="card tw"><table class="t" id="allCodesTable"></table></div>
+						<p class="muted" id="allCodesNote"></p>
+					</div>
+				</section>
+
+				<!-- Détail d'un lot -->
+				<section id="batchView" hidden>
+					<div class="page-head">
+						<div>
+							<div class="crumb"><a href="#" id="backToList" style="color:inherit">‹ Codes</a></div>
+							<h1 id="batchTitle"></h1>
+						</div>
+						<div class="row" style="margin-left:auto">
+							<button type="button" id="editBatchButton" class="btn btn-primary">✏️ Modifier le lot</button>
+							<a id="csvLink" class="btn btn-secondary" href="#">⬇ CSV (Odoo)</a>
+							<a id="kitLink" class="btn btn-secondary" href="#">🖨 Kit imprimable</a>
+							<button type="button" id="addCodesButton" class="btn btn-ghost">+ Ajouter des codes</button>
+							<button type="button" id="archiveBatchButton" class="btn btn-ghost">🗄 Archiver maintenant</button>
+						</div>
+					</div>
+					<div class="row muted" id="batchMeta" style="margin-bottom:.75rem"></div>
+					<div class="card setcard" id="batchSettings"></div>
+					<div class="card tw" style="min-height:240px"><table class="t" id="batchCodesTable"></table></div>
+					<p class="muted" id="batchCodesNote"></p>
+				</section>
+
+			</main>
+		</div>
+	</div>
+
+	<!-- Formulaire de lot (création / modification) -->
+	<dialog id="batchDialog" class="app-dialog wide">
+		<form id="batchForm" class="modal-content" method="dialog">
+			<div class="modal-header"><h5 id="batchDialogTitle" class="modal-title">Nouveau lot de codes</h5><button type="button" class="btn-close" data-close-modal aria-label="Fermer"></button></div>
+			<div class="modal-body">
+				<div id="batchImpact" class="alert-box" hidden></div>
+				<div class="form-grid">
+					<label class="span-2">Nom du lot<input type="text" id="fName" required maxlength="100"></label>
+					<label>Scénario<select id="fScenario" required></select></label>
+					<label>Quantité<input type="number" id="fQuantity" min="1" max="2000" value="50" required></label>
+					<label>Préfixe<input type="text" id="fPrefix" maxlength="5" value="PHX"></label>
+					<label>Validité du code (dès la 1ère connexion)
+						<select id="fValidity"></select>
+					</label>
+					<label>Équipes par code<input type="number" id="fMaxTeams" min="1" max="50" value="1"><small class="muted">1 = usage unique strict</small></label>
+					<label>À activer avant le<input type="date" id="fActivateBefore"><small class="muted">vide = sans limite</small></label>
+					<label class="span-2">Référence Odoo (optionnel)<input type="text" id="fOdooRef" maxlength="100"></label>
+
+					<h3 class="span-2" style="margin:.6rem 0 0;border-top:1px solid var(--border);padding-top:.8rem">Paramètres de la partie</h3>
+					<label>Indices<select id="fHints"><option value="1">Activés</option><option value="0">Désactivés</option></select></label>
+					<label>Barre de progression<select id="fProgress"><option value="1">Affichée</option><option value="0">Masquée</option></select></label>
+					<label>Carte<select id="fMap"><option value="1">Activée</option><option value="0">Désactivée</option></select></label>
+					<label>Chat avec l'animateur<select id="fChat"><option value="0">Désactivé (pas d'animateur)</option><option value="1">Activé</option></select></label>
+					<label>Chrono de jeu<select id="fTimerType"><option value="stopWatch">Chronomètre libre</option><option value="countdown">Compte à rebours</option><option value="none">Aucun</option></select></label>
+					<label>Durée du compte à rebours (min)<input type="number" id="fTimerMinutes" min="1" value="60"></label>
+
+					<h3 class="span-2" style="margin:.6rem 0 0;border-top:1px solid var(--border);padding-top:.8rem">Cycle de vie</h3>
+					<label>Archivage automatique (jours après la fin)<input type="number" id="fArchiveDays" min="1" value="90"><small class="muted">Supprime l'historique détaillé et le chat ; scores conservés</small></label>
+					<label>Guide de solution accessible (jours après la fin)<input type="number" id="fGuideDays" min="0" value="30"></label>
+					<label>Solutions du guide débloquées après (min de jeu)<input type="number" id="fGuideUnlock" min="0" value="30"><small class="muted">Les indices sont toujours visibles</small></label>
+				</div>
+				<p class="muted"><b>Validité</b> = fenêtre pendant laquelle la session reste ouverte (coupure nette, démarre à la 1ère connexion, pas à la vente). <b>Chrono de jeu</b> = ce que le joueur voit à l'écran ; les deux sont indépendants. Ces réglages sont copiés dans chaque session au moment de l'activation du code.</p>
+				<p id="batchFormError" class="error-text" hidden></p>
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-secondary" data-close-modal>Annuler</button>
+				<button type="submit" id="batchFormSubmit" class="btn btn-primary">Générer</button>
+			</div>
+		</form>
+	</dialog>
+
+	<!-- QR de reprise -->
+	<dialog id="qrDialog" class="app-dialog">
+		<div class="modal-content" style="text-align:center">
+			<div class="modal-header"><h5 class="modal-title">Lien de reprise</h5><button type="button" class="btn-close" data-close-modal aria-label="Fermer"></button></div>
+			<div class="modal-body" id="qrDialogBody"></div>
+		</div>
+	</dialog>
+
+	<script src="codes.js" type="module"></script>
+</body>
+</html>
