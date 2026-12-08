@@ -193,6 +193,15 @@ Même image que l'image jointe img23, même cadrage. Ajoute une caisse en carton
 Décor : maison de famille d'un grand-père, sobre et actuelle (mobilier simple des années 2010, couleurs chaudes, quelques touches de vieux souvenirs), pièce aérée et peu chargée : peu d'objets, surfaces dégagées, uniquement les éléments utiles à la scène.
 ```
 
+### img17 : Caisse de chips (objet, remplace l'image de Hamlet)
+Étape(s) : 17 · Taille finale : 1000 × 707 · Joindre : img23B (pour la caisse)
+
+```
+Reprends exactement la caisse en carton de l'image jointe img23B (même carton, même forme, mêmes paquets de chips), isolée en gros plan, sans Gérard ni comptoir, ouverte et vue de trois quarts, pleine de paquets de chips de plusieurs saveurs (paquets sans marque lisible). Fond blanc uni.
+Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne, contours fins, palette chaude légèrement désaturée, ombres douces, aucun filigrane, aucun texte.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+```
+
 ### img25 : Coin coloriage
 Étape(s) : 25 · Taille finale : 1000 × 707 · Joindre : —
 
@@ -300,12 +309,12 @@ Décor : maison de famille d'un grand-père, sobre et actuelle (mobilier simple 
 ```
 
 ### img44 : Caisse de décorations
-Étape(s) : 44 · Taille finale : 1000 × 707 · Joindre : —
+Étape(s) : 44 · Taille finale : 1000 × 707 · Joindre : img6B (pour la caisse)
 
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Une caisse en carton ouverte, remplie de six types de décorations aux couleurs précises : guirlandes de fanions ROSES (#F06292), lampions VERTS (#0c9411), banderole JAUNE (#fafa1e), bouquet de ballons ORANGE (#ff8d0d), rouleaux de serpentins BLEUS (#0b30d9), confettis VIOLETS (#7B1FA2). Fond blanc uni.
+Reprends exactement la caisse en carton de l'image jointe img6B (même carton, même forme, même contenu de décorations), isolée en gros plan, sans Mika ni Ruf, ouverte et vue de trois quarts. Elle est remplie de six types de décorations aux couleurs précises : guirlandes de fanions ROSES (#F06292), lampions VERTS (#0c9411), banderole JAUNE (#fafa1e), bouquet de ballons ORANGE (#ff8d0d), rouleaux de serpentins BLEUS (#0b30d9), confettis VIOLETS (#7B1FA2). Fond blanc uni.
 ```
 
 ### img52 : Porte de la cuisine

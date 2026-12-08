@@ -88,6 +88,8 @@
 
 ## Prompts
 
+> **Caisses** : `img44` (caisse de décorations) reprend la caisse déjà dessinée sur `img6B` (Mika) ; `img17` (caisse de chips) reprend celle d'`img23B` (Gérard). Joindre ces images à la génération.
+
 > **Décor commun à toutes les scènes d'intérieur** : c'est la maison de Papi Jack. Maison de famille sobre et actuelle (mobilier simple, couleurs chaudes, quelques touches de vieux souvenirs), pièces aérées et peu chargées : peu d'objets, surfaces dégagées, uniquement les éléments utiles à la scène. Josette et Aude dorment dans des chambres d'amis.
 
 ### P0. Planche de personnages (à générer en premier)
