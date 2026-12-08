@@ -9,7 +9,7 @@
 - 97 · Des empreintes (object) [facult.] — Empreintes de bottes de cow-boy. À montrer à Mika (144) : il est innocent.
 - 11 · Les toilettes (WC) (location) — Toilettes (WC) : Jack (4) ; le trousseau de clés (12) s'y trouve.
 - 12 · Trousseau de clés (object) — Trousseau : ouvre la cuisine (52), la chambre d'Aude (71) et le vestiaire (42).
-- 4 · Jack Lay (person) [narr.] — Jack se retire après avoir donné le trousseau (il revient via sa boîte à souvenirs, 38).
+- 4 · Jack Lay (person) [narr.] — Jack se retire après avoir donné le trousseau (il revient via son manteau, 38).
 - 3 · Le garage (location) — Garage : Mika (6).
 - 6 · Mika Nard (person) — Mika envoie chercher la caisse de piles dans la cuisine.
 - 52 · La cuisine (location) — Cadenas « avec objet » : associer le trousseau (12).
@@ -44,7 +44,7 @@
 - 40 · Cabane-3 (location) — Cabane-3 : rescanner Ruf (chien).
 - 41 · Chemin vers le vestiaire (location) — CADENAS DIRECTIONNEL : Nord, Est, Ouest, Est, Nord, Ouest, Ouest (n, e, o, e, n, o, o) — c'est le chemin parcouru avec Ruf.
 - 42 · Le vestiaire (location) — Buanderie verrouillée : associer le trousseau (12).
-- 43 · Le vestiaire (location) — CADENAS SÉLECTEUR : cliquer sur une boîte à souvenirs pour le fouiller (31 Gérard, 38 Jack, 39 Mika, 45 Josette).
+- 43 · Le vestiaire (location) — CADENAS SÉLECTEUR : cliquer sur un manteau pour en fouiller les poches (31 Gérard, 38 Jack, 39 Mika, 45 Josette).
 - 31 · Le manteau de Gérard (location) [facult.] — Lettre de refus : confirme l'innocence de Gérard.
 - 39 · Le manteau de Mika (location) [facult.] — Chapeau et bottes de cow-boy : explique les empreintes de Mika.
 - 38 · Le manteau de Jack (location) — Carnet de Jack (76) ; retire Jack (4).
