@@ -73,7 +73,7 @@ Une caisse qui contient des guirlandes, des lampions et des ballons de toutes le
 *Indice : Cette caisse devrait pouvoir servir à quelqu'un. Trouvez cette personne!*
 
 **144 · Mika** (person)
-Merci pour votre aide, je suis Mika, l'oncle bricoleur (le mari de Josette). Je n'aurais jamais pu enlever Hamlet. Une nuit, j'ai fait un rêve dans lequel nous luttions tous les deux dans un match de boxe. Et bien, c'est lui qui gagnait! Depuis cette nuit-là, je ne l'ai plus jamais approché. Vous voyez, je fais parfois des rêves prémonitoires et je n'ai pas envie de finir KO. Si vous avez d'autres questions, j'y répondrai avec plaisir.
+Merci pour votre aide, je suis Mika, l'oncle bricoleur. Je n'aurais jamais pu enlever Hamlet. Une nuit, j'ai fait un rêve dans lequel nous luttions tous les deux dans un match de boxe. Et bien, c'est lui qui gagnait! Depuis cette nuit-là, je ne l'ai plus jamais approché. Vous voyez, je fais parfois des rêves prémonitoires et je n'ai pas envie de finir KO. Si vous avez d'autres questions, j'y répondrai avec plaisir.
 *Indice : Il semble sincère! Vous devriez explorer une nouvelle piste.*
 
 **47 · Mika** (person)
@@ -197,10 +197,10 @@ Je sais que les apparences sont contre moi, mais je vous assure que je ne suis p
 *Indice : Il a l'air sincère. Si vous alliez en parler avec Josette ?*
 
 **45 · Boîte à souvenirs de Josette** (location)
-C'est la boîte à souvenirs de Josette, rangée sur l'étagère de la buanderie. Il y a une photo accrochée à la porte et une collection de livres.
+C'est la boîte à souvenirs de Josette, rangée sur l'étagère de la buanderie. Il y a un devis accroché à la porte et une collection de livres.
 
-**91 · Une photo de Mika** (object)
-Il semblerait que Josette n'ait pas tout dit sur ses projets pour Mika. Elle semble très amoureuse de son mari et déterminée à lui faire une surprise romantique coûte que coûte.
+**91 · Le devis du restaurateur** (object)
+Il semblerait que Josette n'ait pas tout dit sur ses projets pour Hamlet. Ce devis vient d'un restaurateur de meubles anciens : il chiffre une remise à neuf complète du vieux cheval à bascule.
 
 **19 · Une collection de livres** (object)
 Il s'agit d'une pile de romans d'amour empruntés à la bibliothèque municipale. Il en manque un, cela doit être celui qui traînait dans le coin d'Hamlet. Vous devriez interroger Josette à propos de ces livres.
@@ -210,7 +210,7 @@ Il s'agit d'une pile de romans d'amour empruntés à la bibliothèque municipale
 Voici la chambre de Josette, la tante qui dirige toute la famille d'une main de fer (et le planning des repas). Vous devriez la chercher, elle ne doit pas être très loin.
 
 **16 · Josette** (person)
-Bonjour, je suis Josette, la tante qui dirige la famille (et la femme de Mika). Je vous remercie pour l'aide que vous nous apportez. Quant à Hamlet, je ne l'ai jamais approché. C'est triste, mais avec le temps que me prend l'organisation de la famille, je n'ai jamais le loisir de passer dans le salon. Donc à moins d'avoir quelque chose qui vous permette de mettre en doute mes paroles, merci de me laisser tranquille (j'ai trente couverts à préparer).
+Bonjour, je suis Josette, la tante qui dirige la famille. Je vous remercie pour l'aide que vous nous apportez. Quant à Hamlet, je ne l'ai jamais approché. C'est triste, mais avec le temps que me prend l'organisation de la famille, je n'ai jamais le loisir de passer dans le salon. Donc à moins d'avoir quelque chose qui vous permette de mettre en doute mes paroles, merci de me laisser tranquille (j'ai trente couverts à préparer).
 
 **57 · Josette** (person)
 Bon, c'est vrai! Parfois, pendant que le gratin cuit, je viens lire quelques pages dans le salon, près d'Hamlet. C'est le seul endroit calme de la maison, et il est comme moi, c'est un romantique. Mais avouez que lire dans un salon ne fait pas de moi une criminelle alors à moins d'avoir d'autres preuves, je vous prierais de ne pas m'accuser de la sorte.
@@ -221,7 +221,7 @@ Comment ça, Papi m'accuse ? Je n'ai jamais vu ce document et je ne lui ai jamai
 *Indice : Étrange cette histoire! N'y a-t-il vraiment aucune trace du passage de Josette dans le coin d'Hamlet ?*
 
 **58 · Josette** (person)
-Bon d'accord, j'avoue! J'ai « emprunté » Hamlet car j'avais besoin d'un cheval blanc pour emmener l'amour de ma vie, mon cher Mika, faire une balade romantique à l'occasion de la fête. Il a fallu un van, Hamlet est grand. J'ai dû laisser tomber le livre à ce moment-là. Mika est toujours tellement occupé à réparer tout ce qui tombe en panne qu'il ne remarque jamais mes attentions. J'ai probablement lu trop de romans d'amour. Je ne pensais pas que cette histoire prendrait de telles proportions. Mais j'assumerai mes actes, vous pouvez me dénoncer au petit neveu (il a un badge, des menottes en plastique et beaucoup de sérieux).
+Bon d'accord, j'avoue! J'ai « emprunté » Hamlet pour le faire restaurer en cachette. Il a trois générations, sa peinture s'écaille et Mika n'ose plus l'approcher. Je voulais le dévoiler tout neuf ce soir, à la fête. Il a fallu un van, Hamlet est grand. J'ai dû laisser tomber le livre à ce moment-là. Je ne pensais pas que cette histoire prendrait de telles proportions. Mais j'assumerai mes actes, vous pouvez me dénoncer au petit neveu (il a un badge, des menottes en plastique et beaucoup de sérieux).
 *Indice : Il est temps d'aller voir le petit neveu policier.*
 
 **25 · La salle à manger : le coin coloriage** (location)

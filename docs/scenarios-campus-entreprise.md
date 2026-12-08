@@ -60,9 +60,9 @@ Hamlet est ici **le vieux cheval à bascule grandeur nature de la famille** (c'e
 | Parking (92, 93, 99) | Dans la rue (le van de location) | Extérieur avant |
 | Le policier (25, 149, 156) | Le petit neveu déguisé en policier, qui colorie une voiture de police en carton au bout de la table (badge, menottes en plastique, beaucoup de sérieux) | Salle à manger |
 | Jack Lay, concierge | Papi Jack, grand-père, ex-champion de pétanque (1978) | |
-| Mika Nard, soigneur | Mika, l'oncle bricoleur, mari de Josette (et son chien Ruf) | |
+| Mika Nard, soigneur | Mika, l'oncle bricoleur (et son chien Ruf) | |
 | Julian Immator | Le cousin qui organise toutes les fêtes | |
-| Josette Fruisec, directrice | Josette, la tante qui dirige la famille (la coupable : elle voulait emmener son mari Mika faire une balade romantique à cheval) | |
+| Josette Fruisec, directrice | Josette, la tante qui dirige la famille (la coupable : elle a fait partir Hamlet en cachette pour le faire restaurer et le dévoiler tout neuf à la fête) | |
 | Gérard Manswaf, barman | L'oncle qui tient le bar des fêtes (spectacle refusé par le comité des fêtes) | |
 | Aude Hergine, maraîchère | La cousine qui passe sa vie dans les livres | |
 
@@ -72,6 +72,7 @@ Visuels particuliers pour la maison :
 - **`img13.png` et `img205.png`** : affiche des décorations de la fête dessinée par Mika, et post-it de l'ordre dans lequel il les accroche. Chaque type de décoration a sa couleur et sa quantité ; les quantités donnent la séquence 2, 3, 1, 1, 2, 1. Rose = guirlandes, 2 ; vert = lampions, 3 ; jaune = banderole, 1 ; orange = ballons, 1 ; bleu = serpentins, 2 ; violet = confettis, 1. Le post-it donne l'ordre de la tournée, dans cet ordre : guirlandes, lampions, banderole, ballons, serpentins, confettis.
 - **`img35.png` et `img27.png`** : journal d'Aude avec « 04 », « 2019 » et la chasse aux œufs de Pâques dans le jardin, mois effacé ; calendrier des fêtes de famille avec la chasse aux œufs en **avril**.
 - **`img18.png`** : Papi Jack jeune, victoire à un tournoi de pétanque, année **1978** lisible.
+- **`img91.png`** : devis d'un restaurateur de meubles anciens pour la remise à neuf d'un cheval à bascule (trouvé dans la boîte à souvenirs de Josette).
 - **`img43.png`** : buanderie avec 4 boîtes à souvenirs cliquables sur une étagère, aux positions des casiers d'Hamlet (une par personne : Gérard, Jack, Mika, Josette).
 - **`img28.png`** : vue du dessus de la cabane de coussins, couvertures et chaises construite par les cousins, avec ses embranchements ; elle mène à la buanderie (trajet nord, est, ouest, est, nord, ouest, ouest).
 - **`img81.png`** (plan) : 9 pièces de la maison en grille 3×3 (par exemple hall, salon, salle à manger, cuisine, salle de bain, WC, chambre 1, chambre 2, garage) ; le tracé relie les cases dans l'ordre 1-4-7-8-9-6-2-3.
@@ -186,7 +187,7 @@ Les images de personnages (`img4`, `img6`, `img6B`, `img9`, `img9bis`, `img16`, 
 | `img83.png` | 83 | location | La serre | Le bureau d'Aude | Le bureau d'Aude | La chambre d'Aude |
 | `img84.png` | 84 | object | Un smartphone | Un smartphone | Un smartphone | Un smartphone |
 | `img90.png` | 90 | object | Une clé | Une clé | Une clé | Une clé |
-| `img91.png` | 91 | object | Une photo de Mika | Une photo de Mika | Une photo de Mika | Une photo de Mika |
+| `img91.png` | 91 | object | Une photo de Mika | Une photo de Mika | Une photo de Mika | Le devis du restaurateur |
 | `img92.png` | 92 | location | Parking | Parking | Parking | Dans la rue |
 | `img93.png` | 93 | location | Parking | Parking | Parking | Dans la rue |
 | `img97.png` | 97 | object | Des empreintes | Des empreintes | Des empreintes | Des empreintes |
