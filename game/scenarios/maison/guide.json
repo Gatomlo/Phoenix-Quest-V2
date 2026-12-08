@@ -47,7 +47,7 @@
     },
     {
       "stepId": 4,
-      "note": "Jack se retire après avoir donné le trousseau (il revient via sa boîte à souvenirs, 38).",
+      "note": "Jack se retire après avoir donné le trousseau (il revient via son manteau, 38).",
       "location": ""
     },
     {
@@ -127,7 +127,7 @@
     },
     {
       "stepId": 24,
-      "note": "Gérard clame son innocence ; ouvre le coin coloriage (25) et le chemin vers le vestiaire (26). Lettre de refus dans sa boîte à souvenirs (31).",
+      "note": "Gérard clame son innocence ; ouvre le coin coloriage (25) et le chemin vers le vestiaire (26). Lettre de refus dans la poche de son manteau (31).",
       "location": ""
     },
     {
@@ -222,7 +222,7 @@
     },
     {
       "stepId": 43,
-      "note": "CADENAS SÉLECTEUR : cliquer sur une boîte à souvenirs pour le fouiller (31 Gérard, 38 Jack, 39 Mika, 45 Josette).",
+      "note": "CADENAS SÉLECTEUR : cliquer sur un manteau pour en fouiller les poches (31 Gérard, 38 Jack, 39 Mika, 45 Josette).",
       "location": ""
     },
     {
