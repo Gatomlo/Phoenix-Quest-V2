@@ -18,7 +18,8 @@ Le même personnage que Papi Jack de la planche, mais jeune (années 1970) : mê
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Hall d'entrée d'une maison de famille chaleureuse, vue de face : porte d'entrée en bois avec vitrage, porte-manteaux mural, meuble à chaussures, tapis, miroir, une guirlande de fête et quelques ballons accrochés. Lumière douce du soir. Aucun personnage.
+Hall d'entrée de la maison d'un grand-père de 75 ans, vue de face : porte d'entrée en bois avec vitrage, porte-manteaux mural où pendent un béret et un vieux manteau, pantoufles alignées, canne dans un porte-parapluie, tapis usé, miroir ancien, une étagère avec un petit trophée de pétanque et des photos de famille encadrées, une guirlande de fête et quelques ballons accrochés. Lumière douce du soir. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img1 : Salon, coin d'Hamlet
@@ -28,6 +29,7 @@ Hall d'entrée d'une maison de famille chaleureuse, vue de face : porte d'entré
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Coin d'un salon familial, vue de face : au milieu d'un tapis rond, une grande place vide marquée de quatre petites empreintes d'appui de patins de cheval à bascule, un fauteuil, une plante verte, un cadre photo au mur, une étagère, de la poussière dorée dans un rayon de soleil. Aucun personnage, aucun cheval.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img2 : Photo de famille
@@ -38,6 +40,7 @@ Utilise exactement les mêmes personnages que sur la planche de personnages join
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Photo de groupe de famille sur fond de fête (guirlandes, ballons, confettis). Sept protagonistes debout, alignés de gauche à droite : Julian, Aude, Josette, Mika, Hamlet (le cheval à bascule), Papi Jack, Gérard. Le prénom de chacun est écrit en petit au-dessus de lui. Titre en écriture manuscrite en haut : « Retrouvailles de famille ».
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img3 : Garage
@@ -47,6 +50,7 @@ Photo de groupe de famille sur fond de fête (guirlandes, ballons, confettis). S
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Intérieur d'un garage de famille, vue de face : établi en bois chargé d'outils, panneau d'outils au mur, boîtes en désordre, vélo, échelle, grande porte de garage entrouverte laissant entrer la lumière, une machine à café en réparation posée sur l'établi. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img4 : Jack dans la salle de bain
@@ -57,6 +61,7 @@ Utilise exactement les mêmes personnages que sur la planche de personnages join
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Papi Jack debout dans une salle de bain carrelée (baignoire, vasque, miroir, serviettes), une serpillière dans une main, un seau jaune à ses pieds, l'autre main ouverte vers l'avant comme s'il s'adressait au visiteur, souriant.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img5 : Chambre de Josette
@@ -65,7 +70,8 @@ Papi Jack debout dans une salle de bain carrelée (baignoire, vasque, miroir, se
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Chambre d'adulte très ordonnée, au décor classique et intemporel (maison de famille, sans aucun appareil électronique moderne : ni ordinateur, ni écran, ni télévision), papier peint à motifs, couvre-lit en crochet, tapis, vue de face : lit fait au carré, secrétaire en bois ancien avec une lampe de bureau à abat-jour en tissu, un buvard, un téléphone filaire à cadran et un classeur, grand tableau mural de planning de repas (sans texte lisible), étagère de romans, fenêtre, horloge. Aucun personnage.
+Chambre d'amis très ordonnée dans la maison d'un grand-père, au décor classique et intemporel (maison de famille, sans aucun appareil électronique moderne : ni ordinateur, ni écran, ni télévision), papier peint à motifs, couvre-lit en crochet, tapis, vue de face : lit fait au carré, secrétaire en bois ancien avec une lampe de bureau à abat-jour en tissu, un buvard, un téléphone filaire à cadran et un classeur, grand tableau mural de planning de repas (sans texte lisible), étagère de romans, fenêtre, horloge. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img6 : Mika et Ruf au garage
@@ -76,6 +82,7 @@ Utilise exactement les mêmes personnages que sur la planche de personnages join
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Même garage que l'image jointe img3, même cadrage. Mika est adossé à l'établi, un tournevis à la main, souriant, et Ruf est assis à ses pieds.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img6B : Mika, Ruf et la caisse de décorations
@@ -86,6 +93,7 @@ Utilise exactement les mêmes personnages que sur la planche de personnages join
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Même scène que l'image jointe img6, mêmes personnages, même cadrage. Ajoute une caisse en carton ouverte posée à côté de Mika, pleine de décorations de fête colorées : guirlandes roses, lampions verts, banderole jaune, ballons orange, serpentins bleus, confettis violets.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img7 : Canapé du salon
@@ -95,6 +103,7 @@ Même scène que l'image jointe img6, mêmes personnages, même cadrage. Ajoute 
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Grand canapé de salon vu de face, coussins en désordre, plaid, jouets d'enfants au sol, table basse avec des crayons de couleur. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img9 : Julian près du canapé
@@ -105,6 +114,7 @@ Utilise exactement les mêmes personnages que sur la planche de personnages join
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Même scène que l'image jointe img7, même cadrage. Julian est debout à côté du canapé, bras croisés, sourire détendu.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img9bis : Julian avec son bracelet
@@ -115,6 +125,7 @@ Utilise exactement les mêmes personnages que sur la planche de personnages join
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Même image que l'image jointe img9, même cadrage. Julian porte maintenant un bracelet de festival en papier jaune au poignet gauche, qu'il montre avec un grand soulagement.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img11 : Salle de bain, Jack au loin
@@ -125,6 +136,7 @@ Utilise exactement les mêmes personnages que sur la planche de personnages join
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Salle de bain familiale carrelée, vue de face : baignoire, vasque, miroir, serviettes. Tout au fond, minuscule, Papi Jack passe la serpillière, un seau jaune à côté de lui.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img16 : Josette dans sa chambre
@@ -135,6 +147,7 @@ Utilise exactement les mêmes personnages que sur la planche de personnages join
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Même chambre que l'image jointe img5, même cadrage. Josette est debout au centre, souriante, les mains le long du corps.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img58 : Josette qui avoue
@@ -145,6 +158,7 @@ Utilise exactement les mêmes personnages que sur la planche de personnages join
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Même image que l'image jointe img16, même cadrage. Josette est confuse et émue : yeux rouges, grosses larmes de crocodile, un mouchoir à la main.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img20 : Buffet-bar de la salle à manger
@@ -154,6 +168,7 @@ Même image que l'image jointe img16, même cadrage. Josette est confuse et ému
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Grand buffet de salle à manger transformé en bar de fête, vue de face : bouteilles, verres, carafes, bol de cacahuètes, machine à café, trois tabourets hauts, ardoise de menu au mur (sans texte lisible), étagère avec des bocaux. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img23 : Gérard au buffet
@@ -164,6 +179,7 @@ Utilise exactement les mêmes personnages que sur la planche de personnages join
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Même scène que l'image jointe img20, même cadrage. Gérard est debout à gauche du buffet, grand sourire.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img23B : Gérard et les chips
@@ -174,6 +190,7 @@ Utilise exactement les mêmes personnages que sur la planche de personnages join
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Même image que l'image jointe img23, même cadrage. Ajoute une caisse en carton ouverte pleine de paquets de chips posée sur le comptoir.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img25 : Coin coloriage
@@ -183,6 +200,7 @@ Même image que l'image jointe img23, même cadrage. Ajoute une caisse en carton
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Bout d'une grande table de salle à manger : une immense voiture de police en carton coloriée au feutre (bleu et blanc, gyrophare fait d'un rouleau de papier toilette, « POLICE » écrit de travers), des crayons de couleur et des feutres éparpillés. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img26 : Entrée de la cabane de coussins
@@ -192,6 +210,7 @@ Bout d'une grande table de salle à manger : une immense voiture de police en ca
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Entrée d'une immense cabane de coussins, de couvertures et de chaises construite dans un salon, vue en perspective : un tunnel sous un drap. Au sol, un mouchoir blanc brodé de petites fleurs. Deux flèches en carton dessinées au feutre indiquent le passage. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img28 : Cabane, premier virage
@@ -201,6 +220,7 @@ Entrée d'une immense cabane de coussins, de couvertures et de chaises construit
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Même univers que l'image jointe img26. Intérieur de la cabane de coussins vu à quatre pattes : un couloir étroit entre des piles de coussins et des couvertures tendues, lumière filtrée par des draps colorés, le passage tourne à droite. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img34 : Cabane, deuxième virage
@@ -210,6 +230,7 @@ Même univers que l'image jointe img26. Intérieur de la cabane de coussins vu �
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Même cabane que l'image jointe img28, plus loin : le passage tourne à gauche sous un drap tendu entre deux chaises. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img40 : Cabane, sortie en vue
@@ -219,6 +240,7 @@ Même cabane que l'image jointe img28, plus loin : le passage tourne à gauche s
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Même cabane que l'image jointe img28 : un passage plus large sous une table basse, une lumière vive au fond, le passage tourne à gauche. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img31 : Boîte à souvenirs de Gérard
@@ -264,6 +286,7 @@ Même type de boîte que l'image jointe img31, avec une étiquette « Josette »
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Même univers que l'image jointe img26. Au bout d'un passage entre des coussins, une porte en bois fermée avec un écriteau fait main « Buanderie » et une serrure bien visible. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img43 : Intérieur de la buanderie (zones cliquables)
@@ -273,6 +296,7 @@ Même univers que l'image jointe img26. Au bout d'un passage entre des coussins,
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Buanderie vue de face : lave-linge et sèche-linge au centre, linge de table repassé sur un cintre, panier à linge, étagères métalliques à gauche et à droite. Quatre grandes boîtes à souvenirs étiquetées sont posées sur les étagères, centrées à environ : 8 % de la largeur et 63 % de la hauteur, 23 % et 60 %, 81 % et 61 %, 97 % et 68 % (coordonnées mesurées depuis le coin haut gauche de l'image). Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img44 : Caisse de décorations
@@ -291,6 +315,7 @@ Une caisse en carton ouverte, remplie de six types de décorations aux couleurs 
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Porte blanche fermée de cuisine dans un couloir clair, serrure visible, une pancarte en papier « Interdit aux gourmands » scotchée dessus, une trace de farine sur la poignée. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img53 : Cuisine et grand placard
@@ -300,6 +325,7 @@ Porte blanche fermée de cuisine dans un couloir clair, serrure visible, une pan
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Cuisine vue de face : plan de travail, hotte, évier. Au fond, un grand placard haut blanc avec, fixé sur la porte, un clavier à six boutons de couleur (rose, vert, jaune, orange, bleu, violet) et un post-it rose collé dessus. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img55 : Intérieur du grand placard
@@ -309,6 +335,7 @@ Cuisine vue de face : plan de travail, hotte, évier. Au fond, un grand placard 
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Intérieur d'un grand placard de cuisine : étagères pleines de boîtes en métal de gâteaux, de vaisselle et de caisses en carton. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img71 : Porte de la chambre d'Aude
@@ -318,6 +345,7 @@ Intérieur d'un grand placard de cuisine : étagères pleines de boîtes en mét
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Porte de chambre fermée dans un couloir, une pancarte accrochée à la poignée « Chut, artiste au travail », une plante en pot à côté. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img83 : Chambre d'Aude
@@ -327,6 +355,7 @@ Porte de chambre fermée dans un couloir, une pancarte accrochée à la poignée
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Chambre d'Aude : lit, bureau en bois couvert de livres et de pots à crayons, étagère qui croule sous les livres, calendrier mural et cahier ouvert (sans texte lisible), plantes suspendues. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img73 : Toilettes
@@ -336,6 +365,7 @@ Chambre d'Aude : lit, bureau en bois couvert de livres et de pots à crayons, é
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Toilettes minuscules vus de face : cuvette, dérouleur de papier, panier plein de journaux et de magazines, petit tableau de plage au mur, désodorisant, une pancarte « Occupé » accrochée à la porte. Aucun personnage.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img74 : Jack aux toilettes
@@ -346,6 +376,7 @@ Utilise exactement les mêmes personnages que sur la planche de personnages join
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Même scène que l'image jointe img73, même cadrage. Papi Jack est debout à la porte, un journal plié sous le bras, un doigt sur les lèvres, l'air détendu et un peu gêné.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img79 : Derrière la maison
@@ -365,6 +396,7 @@ Utilise exactement les mêmes personnages que sur la planche de personnages join
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Même jardin que l'image jointe img79, le portillon ouvert derrière. Aude est debout, mains sur les hanches, souriante. Derrière elle, une licorne en bois à moitié sculptée sur un établi, des copeaux au sol, un ciseau à la main.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img92 : Van dans la rue
@@ -431,6 +463,7 @@ Le petit neveu à gauche devant sa pile de coussins, comme sur l'image jointe im
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Un grand papier orange scotché au mur avec deux bandes de scotch, divisé en six cases (2 colonnes × 3 lignes). Chaque case contient une illustration de la décoration dans sa couleur et son texte exact : rose, guirlande de fanions, « 2 guirlandes pour 3 portes » ; vert, lampion, « 1 lampion pour 5 chaises » ; jaune, banderole, « 1 banderole pour 2 murs » ; orange, bouquet de ballons, « 1/2 bouquet par fenêtre » ; bleu, rouleau de serpentins, « 1 rouleau par table » ; violet, paquet de confettis, « 1 paquet pour 3 enfants ». Couleurs exactes : rose #F06292, vert #0c9411, jaune #fafa1e, orange #ff8d0d, bleu #0b30d9, violet #7B1FA2.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img205 : Post-it de Mika (énigme des couleurs)
@@ -468,6 +501,7 @@ Utilise exactement les mêmes personnages que sur la planche de personnages join
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Une photo polaroïd légèrement penchée : le jeune Papi Jack (image jointe P0bis) sur la plus haute marche d'un podium n° 1, il tient un trophée doré et des boules de pétanque, ciel bleu. Une banderole orange en haut avec le texte exact « CONCOURS NATIONAL DE PÉTANQUE 1978 ». L'année 1978 doit être parfaitement lisible.
+Décor : c'est la maison de Papi Jack (75 ans) : mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne.
 ```
 
 ### img48 : Bracelet de festival

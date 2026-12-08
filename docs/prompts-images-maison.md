@@ -88,6 +88,8 @@
 
 ## Prompts
 
+> **Décor commun à toutes les scènes d'intérieur** : c'est la maison de Papi Jack (75 ans). Mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne. Josette et Aude dorment dans des chambres d'amis.
+
 ### P0. Planche de personnages (à générer en premier)
 
 ```
@@ -116,7 +118,7 @@ Chaque personnage doit rester parfaitement reconnaissable (visage, coiffure, vê
 
 ### Scènes et personnages (1000 × 707)
 
-**img0, hall d'entrée.** [STYLE] Hall d'entrée d'une maison de famille chaleureuse, vue de face : porte d'entrée en bois avec vitrage, porte-manteaux mural, meuble à chaussures, tapis, miroir, une guirlande de fête et quelques ballons. Personne. Lumière du soir.
+**img0, hall d'entrée.** [STYLE] Hall d'entrée de la maison d'un grand-père de 75 ans, vue de face : porte d'entrée en bois avec vitrage, porte-manteaux mural (béret, vieux manteau), canne dans un porte-parapluie, étagère avec un petit trophée de pétanque et des photos de famille, meuble à chaussures, tapis, miroir, une guirlande de fête et quelques ballons. Personne. Lumière du soir.
 
 **img1, salon, coin d'Hamlet.** [STYLE] Coin d'un salon familial : au milieu d'un tapis rond, une grande place vide avec quatre empreintes d'appui de patins de cheval à bascule, un fauteuil, une plante, un cadre au mur, une étagère, de la poussière dorée dans un rayon de soleil. Ni cheval, ni personne.
 
@@ -126,7 +128,7 @@ Chaque personnage doit rester parfaitement reconnaissable (visage, coiffure, vê
 
 **img4, Jack dans la salle de bain.** [STYLE] Papi Jack (barbe blanche fournie, gilet bleu canard) debout dans une salle de bain carrelée (baignoire, vasque, miroir, serviettes), serpillière dans une main et seau jaune à ses pieds, l'autre main ouverte vers l'avant en s'adressant au visiteur, souriant. Personnage conforme à la planche jointe.
 
-**img5, chambre de Josette.** [STYLE] Chambre d'adulte très ordonnée, au décor classique et intemporel (maison de famille, sans aucun appareil électronique moderne : ni ordinateur, ni écran, ni télévision), papier peint à motifs, couvre-lit en crochet, tapis : lit fait au carré, secrétaire en bois ancien avec une lampe de bureau à abat-jour en tissu, un buvard, un téléphone filaire à cadran et un classeur, grand tableau mural de planning de repas (sans texte lisible), étagère de romans, fenêtre, horloge. Personne.
+**img5, chambre de Josette.** [STYLE] Chambre d'amis très ordonnée dans la maison d'un grand-père, au décor classique et intemporel (maison de famille, sans aucun appareil électronique moderne : ni ordinateur, ni écran, ni télévision), papier peint à motifs, couvre-lit en crochet, tapis : lit fait au carré, secrétaire en bois ancien avec une lampe de bureau à abat-jour en tissu, un buvard, un téléphone filaire à cadran et un classeur, grand tableau mural de planning de repas (sans texte lisible), étagère de romans, fenêtre, horloge. Personne.
 
 **img6, Mika et Ruf au garage.** [STYLE] Même garage que img3, même cadrage. Mika (longs cheveux châtains, bandeau bleu, lunettes rondes vertes, t-shirt turquoise à fleur rose, pantalon à pattes d'éléphant), adossé à l'établi, un tournevis à la main, souriant, et Ruf (chien gris bleuté, poitrail blanc, collier bleu) assis à ses pieds. Personnages conformes à la planche jointe.
 
