@@ -187,7 +187,7 @@
     },
     {
       "stepId": 15,
-      "note": "Compagnon de Mika, à scanner dans son lieu (3). Il guide dans le labyrinthe de cartons : le rescanner à chaque étape.",
+      "note": "Compagnon de Mika, à scanner dans son lieu (3). Il guide dans le cabane de coussins : le rescanner à chaque étape.",
       "location": ""
     },
     {
@@ -197,17 +197,17 @@
     },
     {
       "stepId": 28,
-      "note": "Labyrinthe-1 : rescanner Ruf (chien).",
+      "note": "Cabane-1 : rescanner Ruf (chien).",
       "location": ""
     },
     {
       "stepId": 34,
-      "note": "Labyrinthe-2 : rescanner Ruf (chien).",
+      "note": "Cabane-2 : rescanner Ruf (chien).",
       "location": ""
     },
     {
       "stepId": 40,
-      "note": "Labyrinthe-3 : rescanner Ruf (chien).",
+      "note": "Cabane-3 : rescanner Ruf (chien).",
       "location": ""
     },
     {
