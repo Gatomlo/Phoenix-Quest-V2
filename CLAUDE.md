@@ -20,6 +20,13 @@ Node >= 22.5 (`node:sqlite` intégré, pas de dépendance native), Express 4, SQ
 - Heartbeat = événement `type: 'heartbeat'` (met à jour `last_seen_at`, filtré de l'historique admin).
 - Reprise d'équipe : `GET /api/teams/resume?token=` (QR admin) ou `/join` avec le même nom d'équipe.
 
+## Codes de jeu (vente aux particuliers) et marque
+- Tables `code_batches` (lots : scénario, validité, nb d'équipes, réglages JSON, archivage) et `play_codes` (code unique, statut `unused|active|ended|expired|revoked`, snapshot des réglages figé à l'activation). Sessions issues d'un code : `sessions.origin='code'`, `expires_at`, `max_teams` ; masquées de la liste « Parties » (`/api/admin/sessions?origin=all` pour tout voir).
+- `src/playCodes.js` (logique : activation à la 1re connexion, expiration paresseuse + balayage 30 s, archivage horaire à 90 j, `guideFor`), `src/sessionOps.js` (close/reactivate), `src/rateLimit.js` (429 après 25 échecs/10 min/IP), `codeAdminRoutes.js` (lots, codes, extend/revoke/restore/reset, export CSV Odoo), `brandRoutes.js` (marque).
+- Public : `POST /api/codes/check`, `GET /api/guide?code=` (solutions verrouillées côté serveur jusqu'à 30 min de jeu ; accès 30 j après la fin) → page `game/guide.html`. Admin : `codes.html`, `kit.html` (fiche de mise en place + QR d'étapes + cartes-code, jamais les solutions), `brand.html`.
+- Marque par déploiement : réglage `brand` + fichiers `DATA_DIR/brand/` ; `game/scripts/brand.js` pose les variables CSS `--brand-*`, `[data-brand-*]`, cache `phoenixBrand` ; `/manifest.json` dynamique.
+- Joueur : `?code=` pré-remplit la saisie, confirmation avant démarrage du chrono, compte à rebours de validité, écran « temps écoulé » + lien guide, SSE `reset` efface la progression.
+
 ## Commandes
 - Lancer : `npm start` (port 4000, `PORT` surchargeable ; `DATA_DIR` pour une base de test séparée). Mot de passe admin : `npm run set-password -- "mdp"`.
 - Test : par API (fetch/curl) puis navigateur ; pas de suite de tests automatisés.
