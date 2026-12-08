@@ -1,0 +1,78 @@
+# Scénario Maison pas à pas
+
+- 0 · Le hall d'entrée (location) — Départ. Scanner le QR de la photo de famille (2) pour ouvrir les lieux.
+- 2 · Photo de famille (object) — Ajoute les lieux 1, 3, 5, 7, 8, 11, 20.
+- 1 · Le salon : le coin d'Hamlet (location) — Salon (coin d'Hamlet) : 4 objets à scanner sur place — livre (10), polaroïd de Jack (18), bracelet de Julian (48), empreintes (97).
+- 10 · Un livre (object) [narr.] — Roman d'amour. Sert à confronter Josette (avec la collection de livres 19).
+- 18 · Polaroïd de Jack (object) — Année de la photo = 1978 : code du carnet de Jack (76).
+- 48 · Un bracelet de festival (object) [facult.] — Bracelet de Julian. À lui rendre (9) : il est innocent.
+- 97 · Des empreintes (object) [facult.] — Empreintes de bottes de cow-boy. À montrer à Mika (144) : il est innocent.
+- 11 · Les toilettes (WC) (location) — Toilettes (WC) : Jack (4) ; le trousseau de clés (12) s'y trouve.
+- 12 · Trousseau de clés (object) — Trousseau : ouvre la cuisine (52), la chambre d'Aude (71) et la buanderie (42).
+- 4 · Jack Lay (person) [narr.] — Jack se retire après avoir donné le trousseau (il revient via sa boîte à souvenirs, 38).
+- 3 · Le garage (location) — Garage : Mika (6).
+- 6 · Mika Nard (person) — Mika envoie chercher la caisse de piles dans la cuisine.
+- 52 · La cuisine (location) — Cadenas « avec objet » : associer le trousseau (12).
+- 53 · Dans la cuisine (location) — Débloque la réserve (54).
+- 13 · Affiche des jouets bruyants (object) — Affiche des jouets bruyants : nombre de piles par jouet, un code couleur par jouet. Indice du cadenas de couleurs.
+- 205 · Un post-it (object) — Indice du cadenas de couleurs (ordre de la tournée).
+- 54 · La réserve (location) — CADENAS COULEURS : rose, rose, vert, vert, vert, jaune, orange, bleu, bleu, violet (F06292, F06292, 0c9411, 0c9411, 0c9411, fafa1e, ff8d0d, 0b30d9, 0b30d9, 7B1FA2). Logique : affiche des jouets bruyants (13) × ordre de la tournée du post-it (205).
+- 55 · La réserve (location) — Dans la réserve : scanner la caisse de piles (44) et la caisse de chips (17).
+- 44 · Caisse de piles (object) [facult.] — À associer à Mika (6) pour débloquer son vrai dialogue (144).
+- 144 · Mika Nard (person) [facult.] — Mika : innocent. Associer les empreintes (97) pour le dialogue final (47).
+- 47 · Mika Nard (person) [facult.] — Mika sincère : piste suivante.
+- 20 · La salle à manger (location) — Salle à manger : Gérard (23).
+- 23 · Gérard Manswaf (person) — Gérard refuse de parler sans ses chips : associer la caisse (17).
+- 17 · Une caisse de chips (object) — Chips à rapporter à Gérard.
+- 21 · Gérard Manswaf (person) — Gérard remercie. Associer l'affiche du spectacle (14) pour qu'il parle (24).
+- 24 · Gérard Manswaf (person) — Gérard clame son innocence ; ouvre devant la maison (25) et le chemin vers la buanderie (26). Lettre de refus dans sa boîte à souvenirs (31).
+- 7 · Le salon : le canapé (location) — Salon (canapé) : Julian (9).
+- 9 · Julian Immator (person) — Julian donne l'indice du code (date) et ouvre 71. Lui associer le bracelet (48) pour 56.
+- 56 · Julian Immator (person) [facult.] — Julian sincère : piste suivante.
+- 71 · La chambre d'Aude (location) — Cadenas « avec objet » : associer le trousseau (12).
+- 83 · La chambre d'Aude (location) — Chambre d'Aude : calendrier des fêtes de famille (27) et journal d'Aude (35).
+- 27 · Un calendrier des fêtes de famille (object) — Indice du mois.
+- 35 · Le journal d'Aude (object) — Indice du jour et de l'année.
+- 8 · Derrière la maison (location) — Derrière la maison (accès verrouillé) : CADENAS DATE : 04/04/2019 (format mm/jj/aaaa). Le journal (35) donne le jour (04) et l'année (2019) du premier événement d'Aude avec la famille (chasse aux œufs de Pâques) ; le calendrier (27) place la chasse aux œufs en avril.
+- 79 · Derrière la maison (location) — Derrière la maison : Débloque Aude (80).
+- 80 · Aude Hergine (person) — Aude donne l'affiche du spectacle (14) et renvoie vers Gérard.
+- 14 · Affiche du spectacle (object) — À montrer à Gérard (21).
+- 15 · Ruf le chien (object) — Compagnon de Mika, à scanner dans son lieu (3). Il guide dans la cabane de coussins : le rescanner à chaque étape.
+- 26 · Chemin vers la buanderie (location) — Chemin vers la buanderie : associer Ruf (chien) (15).
+- 28 · Cabane-1 (location) — Cabane-1 : rescanner Ruf (chien).
+- 34 · Cabane-2 (location) — Cabane-2 : rescanner Ruf (chien).
+- 40 · Cabane-3 (location) — Cabane-3 : rescanner Ruf (chien).
+- 41 · Chemin vers la buanderie (location) — CADENAS DIRECTIONNEL : Nord, Est, Ouest, Est, Nord, Ouest, Ouest (n, e, o, e, n, o, o) — c'est le chemin parcouru avec Ruf.
+- 42 · La buanderie (location) — Buanderie verrouillée : associer le trousseau (12).
+- 43 · La buanderie (location) — CADENAS SÉLECTEUR : cliquer sur une boîte à souvenirs pour le fouiller (31 Gérard, 38 Jack, 39 Mika, 45 Josette).
+- 31 · Boîte à souvenirs de Gérard (location) [facult.] — Lettre de refus : confirme l'innocence de Gérard.
+- 39 · Boîte à souvenirs de Mika (location) [facult.] — Chapeau et bottes de cow-boy : explique les empreintes de Mika.
+- 38 · Boîte à souvenirs de Jack (location) — Carnet de Jack (76) ; retire Jack (4).
+- 76 · Le carnet de Papi (object) — CADENAS CHIFFRES : 1978 (année de la photo 18). Donne la facture de location (72).
+- 72 · Facture de location (object) — Preuve : facture de location d'un van. Débloque le lieu de Jack (73).
+- 73 · Les toilettes de Papi (location) [narr.] — Toilettes de Papi : le coin tranquille de Jack (74).
+- 74 · Jack Lay (person) [narr.] — Associer la facture (72) pour obtenir son explication (75).
+- 75 · Jack Lay (person) [narr.] — Jack : c'est Josette qui lui a demandé de louer le van.
+- 45 · Boîte à souvenirs de Josette (location) [narr.] — Boîte à souvenirs de Josette : photo de Mika (91) et collection de livres (19).
+- 91 · Une photo de Mika (object) [narr.] — Josette est amoureuse de Mika.
+- 19 · Une collection de livres (object) [narr.] — À associer à Josette avec le livre (10).
+- 5 · La chambre de Josette (location) [narr.] — Chambre de Josette : Josette (16).
+- 16 · Josette Fruisec (person) [narr.] — Josette : associer le livre (10) ou la collection (19) ET la facture (72) pour obtenir les aveux (58).
+- 57 · Josette Fruisec (person) [narr.] — Premier aveu partiel : associer la facture (72).
+- 59 · Josette Fruisec (person) [narr.] — Réaction à la facture : associer le livre/la collection (10, 19).
+- 58 · Josette Fruisec (person) [narr.] — AVEUX de Josette : il est temps d'aller voir le petit neveu déguisé en policier.
+- 25 · Devant la maison (location) — Devant la maison : le petit neveu déguisé en policier.
+- 149 · Le petit neveu policier (person) — CADENAS SÉLECTEUR : cliquer sur le visage de Josette.
+- 151 · Accuser Josette ! (person) — Accuser Josette : associer la facture (72) comme preuve.
+- 150 · Accuser Aude ! (person) [facult.] — Fausse piste : accuser Aude, Julian, Gérard, Jack ou Mika (150, 152-155) ne mène à rien.
+- 156 · Le petit neveu policier (location) — Josette arrêtée ; la partie repart avec : plan (81), smartphone (82), clé (90), agenda (77).
+- 81 · Plan de la maison (object) — Plan : les 9 pièces forment une figure = code du smartphone.
+- 77 · L'agenda de Josette (object) — Agenda de Josette : indice sur son trajet (confirme la rue).
+- 82 · Un smartphone (object) — CADENAS SCHÉMA (diagramme) : 1-4-7-8-9-6-2-3 (points numérotés de 1 en haut à gauche à 9 en bas à droite).
+- 84 · Un smartphone (object) — Smartphone déverrouillé : localisation du van = dans la rue (92).
+- 90 · Une clé (object) — Clé du van, à associer à la rue (92).
+- 92 · Dans la rue (location) — Dans la rue : associer la clé (90).
+- 93 · Dans la rue (location) — La clé grille les fusibles : scanner le boîtier (94) et le mode d'emploi (98).
+- 98 · Mode d'emploi du van (object) — Mode d'emploi : combiner Manuel + Ouvert + Passerelle arrière.
+- 94 · Le boîtier de fusible (object) — CADENAS FUSIBLES (grille 4×4, ligne par ligne) : ON ON OFF OFF / OFF ON ON ON / ON ON OFF OFF / OFF ON OFF OFF = Manuel + Ouvert + arrière.
+- 99 · Dans la rue (location) — FIN : Hamlet est retrouvé.
