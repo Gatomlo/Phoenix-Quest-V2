@@ -53,14 +53,14 @@ Intérieur d'un garage de famille, vue de face : établi en bois chargé d'outil
 Décor : maison de famille d'un grand-père, sobre et actuelle (mobilier simple des années 2010, couleurs chaudes, quelques touches de vieux souvenirs), pièce aérée et peu chargée : peu d'objets, surfaces dégagées, uniquement les éléments utiles à la scène.
 ```
 
-### img4 : Jack dans la salle de bain
-Étape(s) : 4 · Taille finale : 1000 × 707 · Joindre : planche
+### img4 : Jack dans la salle de bain (à faire APRÈS img11)
+Étape(s) : 4 · Taille finale : 1000 × 707 · Joindre : planche + img11
 
 ```
 Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Papi Jack debout dans une salle de bain carrelée (baignoire, vasque, miroir, serviettes), une serpillière dans une main, un seau jaune à ses pieds, l'autre main ouverte vers l'avant comme s'il s'adressait au visiteur, souriant.
+Même salle de bain que l'image jointe img11 (même pièce, mêmes meubles, même carrelage), vue plus rapprochée sur Papi Jack. Il est debout au premier plan, une serpillière dans une main, un seau jaune à ses pieds, l'autre main ouverte vers l'avant comme s'il s'adressait au visiteur, souriant.
 Décor : maison de famille d'un grand-père, sobre et actuelle (mobilier simple des années 2010, couleurs chaudes, quelques touches de vieux souvenirs), pièce aérée et peu chargée : peu d'objets, surfaces dégagées, uniquement les éléments utiles à la scène.
 ```
 
@@ -135,7 +135,7 @@ Décor : maison de famille d'un grand-père, sobre et actuelle (mobilier simple 
 Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Salle de bain familiale carrelée, vue de face : baignoire, vasque, miroir, serviettes. Tout au fond, minuscule, Papi Jack passe la serpillière, un seau jaune à côté de lui.
+Salle de bain familiale, vue de face, la même salle de bain : carrelage blanc et bleu-gris, baignoire à gauche, vasque avec miroir rond au fond, serviettes bleues sur un porte-serviettes, tapis de bain, porte à droite. Tout au fond, minuscule, Papi Jack passe la serpillière, un seau jaune à côté de lui.
 Décor : maison de famille d'un grand-père, sobre et actuelle (mobilier simple des années 2010, couleurs chaudes, quelques touches de vieux souvenirs), pièce aérée et peu chargée : peu d'objets, surfaces dégagées, uniquement les éléments utiles à la scène.
 ```
 

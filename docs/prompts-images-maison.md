@@ -126,7 +126,7 @@ Chaque personnage doit rester parfaitement reconnaissable (visage, coiffure, vê
 
 **img3, garage.** [STYLE] Intérieur de garage de famille : établi en bois chargé d'outils, panneau d'outils au mur, boîtes en désordre, vélo, échelle, grande porte de garage entrouverte, une machine à café en réparation sur l'établi. Personne.
 
-**img4, Jack dans la salle de bain.** [STYLE] Papi Jack (barbe blanche fournie, gilet bleu canard) debout dans une salle de bain carrelée (baignoire, vasque, miroir, serviettes), serpillière dans une main et seau jaune à ses pieds, l'autre main ouverte vers l'avant en s'adressant au visiteur, souriant. Personnage conforme à la planche jointe.
+**img4, Jack dans la salle de bain (à faire APRÈS img11, joindre img11).** [STYLE] Même salle de bain que l'image jointe img11 (même pièce, mêmes meubles, même carrelage), vue plus rapprochée : Papi Jack (barbe blanche fournie, gilet bleu canard) au premier plan, serpillière dans une main, seau jaune à ses pieds, l'autre main ouverte vers l'avant en s'adressant au visiteur, souriant. Personnage conforme à la planche jointe.
 
 **img5, chambre de Josette.** [STYLE] Chambre d'amis très ordonnée dans la maison d'un grand-père, au décor classique et intemporel (maison de famille, sans aucun appareil électronique moderne : ni ordinateur, ni écran, ni télévision), papier peint à motifs, couvre-lit en crochet, tapis : lit fait au carré, secrétaire en bois ancien avec une lampe de bureau à abat-jour en tissu, un buvard, un téléphone filaire à cadran et un classeur, grand tableau mural de planning de repas (sans texte lisible), étagère de romans, fenêtre, horloge. Personne.
 
@@ -140,7 +140,7 @@ Chaque personnage doit rester parfaitement reconnaissable (visage, coiffure, vê
 
 **img9bis, Julian et son bracelet.** [STYLE] Même scène que img9. Julian porte un bracelet de festival en papier jaune au poignet gauche qu'il montre avec un grand soulagement.
 
-**img11, salle de bain.** [STYLE] Salle de bain familiale carrelée vue de face : baignoire, vasque, miroir, serviettes. Tout au fond, minuscule, Papi Jack (barbe blanche, gilet bleu canard) qui passe la serpillière, seau jaune à côté.
+**img11, salle de bain (à faire AVANT img4).** [STYLE] Salle de bain familiale, vue de face, la même salle de bain : carrelage blanc et bleu-gris, baignoire à gauche, vasque avec miroir rond au fond, serviettes bleues sur un porte-serviettes, tapis de bain, porte à droite. Tout au fond, minuscule, Papi Jack passe la serpillière, un seau jaune à côté de lui. Personnage conforme à la planche jointe.
 
 **img16, Josette.** [STYLE] Même chambre que img5. Josette (chignon noir avec frange, lunettes noires, blazer rouge à revers bleus) debout au centre, souriante, les mains le long du corps. Personnage conforme à la planche jointe.
 
