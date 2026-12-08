@@ -61,6 +61,7 @@
   <button data-v="kit">4 · Kit imprimable</button>
   <button data-v="player">5 · Côté joueur</button>
   <button data-v="guide">6 · Guide de solution (lecture)</button>
+  <button data-v="brand">7 · Marque</button>
   <span class="note">Maquette statique — rien n'est enregistré</span>
 </div>
 
@@ -72,6 +73,7 @@
     <a class="nv" href="#">▶ Parties</a>
     <a class="nv" href="#">🗺 Scénarios</a>
     <a class="nv on" href="#">🎟 Codes</a>
+    <a class="nv" href="#">🎨 Marque</a>
     <div class="side-spacer"></div>
     <a class="nv dim" href="#">Déconnexion</a>
   </aside>
@@ -200,6 +202,37 @@
   </div>
 </main></div>
 
+
+<!-- ============ 7 · MARQUE ============ -->
+<div class="view" id="v-brand"><main>
+  <div class="anno"><b>Nouvelle entrée « Marque »</b> (réglages propres à chaque déploiement, stockés en base). L'aperçu à droite se met à jour en direct ; les variantes claire/sombre sont dérivées des couleurs choisies.</div>
+  <div class="page-head"><h1>Marque</h1><div style="margin-left:auto" class="row"><button class="btn btn-ghost">Rétablir Phoenix</button><button class="btn btn-primary">Enregistrer</button></div></div>
+  <div class="split">
+    <div class="card">
+      <div class="form-grid">
+        <label class="span-2">Nom de l'application<input type="text" value="Les Enquêtes du Phoenix"></label>
+        <label>Logo (clair)<input type="file"><small class="muted">SVG ou PNG, fond transparent</small></label>
+        <label>Logo (sombre, optionnel)<input type="file"></label>
+        <label>Icône de l'app (PWA)<input type="file"><small class="muted">512×512, carré</small></label>
+        <label>Couleur principale<input type="text" value="#FF934F"></label>
+        <label>Couleur secondaire<input type="text" value="#4B967D"></label>
+        <label>Fond / cuir<input type="text" value="#2A1D15"></label>
+        <label>Police des titres<select><option>Amatic SC</option><option>Playfair Display</option><option>Bebas Neue</option><option>Téléverser un fichier…</option></select></label>
+        <label>Police du texte<select><option>Figtree</option><option>Inter</option><option>Lato</option><option>Téléverser un fichier…</option></select></label>
+        <label class="span-2">Site web imprimé sur les cartes<input type="text" value="https://jouer.exemple.com"></label>
+        <label class="span-2">Email de support<input type="text" value="support@exemple.com"></label>
+      </div>
+      <p class="muted">Les polices téléversées sont servies par l'app elle-même (aucun appel à Google côté joueur).</p>
+    </div>
+    <div>
+      <div class="card"><h3>Aperçu admin</h3>
+        <div style="display:flex;border-radius:.8rem;overflow:hidden;border:1px solid var(--border)"><div style="background:#2a1d15;color:#f1e4c8;padding:.8rem;width:110px;font:700 1.3rem var(--font-display)">Phoenix<br><span style="font:600 .7rem var(--font-text);color:#ff934f">▶ Parties</span></div><div style="padding:.8rem;flex:1"><b style="font:700 1.5rem var(--font-display)">Parties</b><br><button class="btn btn-sm btn-primary">Action</button> <span class="badge active">Actif</span></div></div></div>
+      <div class="card"><h3>Aperçu joueur</h3>
+        <div class="phone" style="width:100%;height:240px;border-width:5px;border-radius:1.2rem;padding:1rem"><h1 style="font-size:1.8rem">Les Enquêtes du Phoenix</h1><button class="btn btn-primary">Lancer l'enquête</button></div></div>
+      <div class="card"><h3>Aperçu carte-code</h3><div class="gcard"><div class="qr" style="background:repeating-conic-gradient(#000 0 25%,#fff 0 50%) 0 0/8px 8px"></div><div><h4>Les Enquêtes du Phoenix</h4><span class="code">HAM-7K4M-QX9D</span><small>jouer.exemple.com</small></div></div></div>
+    </div>
+  </div>
+</main></div>
 <script>
 document.getElementById('tabs').addEventListener('click',function(e){var b=e.target.closest('button[data-v]');if(!b)return;
   document.querySelectorAll('.mock-tabs button').forEach(function(x){x.classList.toggle('on',x===b)});
