@@ -9,6 +9,8 @@ const auth = require('./auth');
 const publicRoutes = require('./routes/publicRoutes');
 const adminRoutes = require('./routes/adminRoutes');
 const scenarioAdminRoutes = require('./routes/scenarioAdminRoutes');
+const codeAdminRoutes = require('./routes/codeAdminRoutes');
+const playCodes = require('./playCodes');
 
 auth.ensureAdminPassword();
 
@@ -21,12 +23,22 @@ app.use(express.json());
 app.use('/api', publicRoutes);
 app.use('/api/admin', adminRoutes);
 app.use('/api/admin', scenarioAdminRoutes);
+app.use('/api/admin', codeAdminRoutes);
 
 // Jeu (app joueur) à la racine et tableau de bord admin sous /admin : un
 // seul process Node sert les deux, plus de second site ni de CORS entre eux
 // (même origine). L'ordre compte : /admin doit être vérifié avant la racine.
 app.use('/admin', express.static(path.join(__dirname, '..', 'public')));
 app.use(express.static(path.join(__dirname, '..', 'game')));
+
+// Codes de jeu : expiration des sessions échues (30 s) et archivage des codes
+// terminés depuis plus longtemps que le délai de leur lot (1 h). Les routes
+// joueur appellent aussi expireDue() : le balayage sert surtout à fermer les
+// parties dont plus personne n'interroge le serveur.
+setInterval(() => { try { playCodes.expireDue(); } catch (err) { console.error('expireDue', err); } }, 30 * 1000).unref();
+setInterval(() => { try { playCodes.archiveDue(); } catch (err) { console.error('archiveDue', err); } }, 60 * 60 * 1000).unref();
+playCodes.expireDue();
+playCodes.archiveDue();
 
 app.listen(PORT, () => {
   console.log(`Backend admin Phoenix en écoute sur http://localhost:${PORT}`);

@@ -119,4 +119,49 @@ if (!teamColumns.includes('local_state')) {
   db.exec('ALTER TABLE teams ADD COLUMN local_state TEXT');
 }
 
+// --- Codes de jeu (vente de scénarios) ---------------------------------------
+// Un lot = un scénario + des réglages ; chaque code du lot crée, à sa première
+// utilisation, une session classique (table sessions) avec ces réglages figés.
+db.exec(`
+  CREATE TABLE IF NOT EXISTS code_batches (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    scenario_code TEXT NOT NULL,
+    prefix TEXT NOT NULL,
+    quantity INTEGER NOT NULL,
+    validity_hours REAL NOT NULL DEFAULT 24,
+    max_teams INTEGER NOT NULL DEFAULT 1,
+    activate_before TEXT,
+    settings TEXT,
+    archive_after_days INTEGER NOT NULL DEFAULT 90,
+    guide_days_after_end INTEGER NOT NULL DEFAULT 30,
+    odoo_ref TEXT,
+    modified_note TEXT,
+    created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now'))
+  );
+
+  CREATE TABLE IF NOT EXISTS play_codes (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    batch_id INTEGER NOT NULL REFERENCES code_batches(id) ON DELETE CASCADE,
+    code TEXT NOT NULL UNIQUE,
+    status TEXT NOT NULL DEFAULT 'unused',
+    session_id INTEGER REFERENCES sessions(id) ON DELETE SET NULL,
+    activated_at TEXT,
+    expires_at TEXT,
+    ended_at TEXT,
+    snapshot TEXT,
+    archived_at TEXT
+  );
+  CREATE INDEX IF NOT EXISTS idx_play_codes_batch ON play_codes(batch_id);
+  CREATE INDEX IF NOT EXISTS idx_play_codes_status ON play_codes(status);
+`);
+
+// Sessions créées par un code : origine, expiration, nombre d'équipes max.
+// Une session animée (créée depuis l'admin) garde origin = 'admin'.
+['origin TEXT NOT NULL DEFAULT \'admin\'', 'expires_at TEXT', 'max_teams INTEGER', 'archived_at TEXT'].forEach((def) => {
+  const col = def.split(' ')[0];
+  const cols = db.prepare('PRAGMA table_info(sessions)').all().map((c) => c.name);
+  if (!cols.includes(col)) db.exec(`ALTER TABLE sessions ADD COLUMN ${def}`);
+});
+
 module.exports = db;

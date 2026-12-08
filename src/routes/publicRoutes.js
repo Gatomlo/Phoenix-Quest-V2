@@ -2,7 +2,12 @@ const express = require('express');
 const db = require('../db');
 const { generateTeamToken } = require('../codes');
 const { computeScore } = require('../scoring');
+const scenarios = require('../scenarios');
 const sse = require('../sse');
+const playCodes = require('../playCodes');
+const { failLimiter } = require('../rateLimit');
+
+const codeLimiter = failLimiter({ max: 25, windowMs: 10 * 60 * 1000 });
 
 // Un scenario.json peut être surchargé par certains réglages propres à une
 // session (ex : deux sessions du même scénario, l'une avec minuteur, l'autre
@@ -51,6 +56,8 @@ function publicSession(session) {
     scenarioCode: session.scenario_code,
     name: session.name,
     status: session.status,
+    origin: session.origin,
+    expiresAt: session.expires_at,
     settingsOverride: parseSettingsOverride(session.settings_override)
   };
 }
@@ -76,13 +83,70 @@ function publicTeam(team) {
 // pas terminé, on la reprend au lieu d'en créer une nouvelle — sert de repli
 // au transfert par QR code (voir /teams/resume) quand celui-ci n'est pas
 // accessible (animateur non disponible, appareil sans caméra...).
-router.post('/sessions/:code/join', (req, res) => {
+// Un code de vente (voir playCodes.js) est utilisable ou non selon son
+// statut ; retourne l'erreur à renvoyer, ou null s'il est utilisable.
+function playCodeGate(pc) {
+  if (pc.status === 'revoked') return { status: 403, error: 'Ce code a été désactivé. Contactez le support.' };
+  if (pc.status === 'expired') return { status: 409, error: 'Le temps de jeu de ce code est écoulé.' };
+  if (pc.status === 'ended') return { status: 409, error: 'Cette enquête est terminée. Merci d\'avoir joué !' };
+  if (pc.status === 'unused') {
+    const batch = playCodes.batchRow(pc.batch_id);
+    if (batch.activate_before && new Date(batch.activate_before + 'T23:59:59').getTime() < Date.now()) {
+      return { status: 410, error: `Ce code devait être activé avant le ${batch.activate_before.split('-').reverse().join('/')}.` };
+    }
+  }
+  return null;
+}
+
+// Vérification avant de rejoindre : permet à l'app joueur d'afficher
+// « Le chrono de 24 h démarre maintenant » AVANT la première activation d'un
+// code de vente. Un code de session animée répond simplement kind 'session'.
+router.post('/codes/check', codeLimiter, (req, res) => {
+  const code = String(req.body?.code || '').trim().toUpperCase();
+  if (!code) return res.status(400).json({ error: 'Code requis' });
+  playCodes.expireDue();
+  const pc = playCodes.playCodeByCode(code);
+  if (!pc) {
+    const session = db.prepare('SELECT 1 FROM sessions WHERE code = ?').get(code);
+    if (session) return res.json({ kind: 'session' });
+    return res.status(404).json({ error: 'Code inconnu. Vérifiez la saisie.' });
+  }
+  const gate = playCodeGate(pc);
+  if (gate) return res.status(gate.status).json({ error: gate.error });
+  const batch = playCodes.batchRow(pc.batch_id);
+  const scenario = scenarios.getScenario(batch.scenario_code);
+  res.json({
+    kind: 'play',
+    status: pc.status,
+    scenarioName: scenario?.nameStory || batch.scenario_code,
+    validityHours: batch.validity_hours,
+    expiresAt: pc.expires_at
+  });
+});
+
+// Rejoindre une session avec le code communiqué par l'admin — ou avec un code
+// de vente, qui crée la session à sa première utilisation. Si une équipe
+// du même nom (insensible à la casse) existe déjà dans cette session et n'a
+// pas terminé, on la reprend au lieu d'en créer une nouvelle — sert de repli
+// au transfert par QR code (voir /teams/resume) quand celui-ci n'est pas
+// accessible (animateur non disponible, appareil sans caméra...).
+router.post('/sessions/:code/join', codeLimiter, (req, res) => {
   const code = req.params.code.trim().toUpperCase();
   const { teamName } = req.body || {};
   if (!teamName || !teamName.trim()) {
     return res.status(400).json({ error: 'Nom d\'équipe requis' });
   }
-  const session = db.prepare('SELECT * FROM sessions WHERE code = ?').get(code);
+  playCodes.expireDue();
+
+  let session;
+  const pc = playCodes.playCodeByCode(code);
+  if (pc) {
+    const gate = playCodeGate(pc);
+    if (gate) return res.status(gate.status).json({ error: gate.error });
+    session = pc.status === 'unused' ? playCodes.activate(pc) : db.prepare('SELECT * FROM sessions WHERE id = ?').get(pc.session_id);
+  } else {
+    session = db.prepare('SELECT * FROM sessions WHERE code = ?').get(code);
+  }
   if (!session) return res.status(404).json({ error: 'Session introuvable' });
   if (session.status !== 'active') return res.status(409).json({ error: 'Cette session est terminée' });
 
@@ -90,6 +154,15 @@ router.post('/sessions/:code/join', (req, res) => {
   const existing = db.prepare(
     'SELECT * FROM teams WHERE session_id = ? AND finished_at IS NULL AND LOWER(name) = LOWER(?)'
   ).get(session.id, trimmedName);
+
+  if (!existing && session.max_teams) {
+    const { n } = db.prepare('SELECT COUNT(*) AS n FROM teams WHERE session_id = ?').get(session.id);
+    if (n >= session.max_teams) {
+      return res.status(409).json({
+        error: 'Ce code est déjà utilisé par une autre équipe. Pour reprendre votre partie, saisissez exactement le même nom d\'équipe.'
+      });
+    }
+  }
 
   let team;
   if (existing) {
@@ -110,6 +183,19 @@ router.post('/sessions/:code/join', (req, res) => {
     localState: team.local_state ? JSON.parse(team.local_state) : null,
     session: publicSession(session)
   });
+});
+
+// Guide de solution en lecture seule, accessible avec un code de vente (voir
+// playCodes.guideFor pour les règles de verrouillage).
+router.get('/guide', codeLimiter, (req, res) => {
+  const code = String(req.query.code || '').trim().toUpperCase();
+  if (!code) return res.status(400).json({ error: 'Code requis' });
+  playCodes.expireDue();
+  const pc = playCodes.playCodeByCode(code);
+  if (!pc) return res.status(404).json({ error: 'Code inconnu.' });
+  const guide = playCodes.guideFor(pc);
+  if (guide.error) return res.status(guide.status).json({ error: guide.error });
+  res.json(guide);
 });
 
 // Reprendre une équipe existante à partir de son jeton (transfert vers un
@@ -196,6 +282,8 @@ router.post('/teams/:teamId/finish', requireTeam, requireActiveSession, (req, re
     WHERE id = ?
   `).run(elapsedMs ?? null, hintsUsed ?? null, progressPercent ?? null, finalScore, finalOutcome, req.team.id);
 
+  playCodes.onTeamFinished(req.team.id);
+
   const team = db.prepare('SELECT * FROM teams WHERE id = ?').get(req.team.id);
   sse.publish(`admin-session-${req.team.session_id}`, 'team-update', publicTeam(team));
 
@@ -238,13 +326,15 @@ router.get('/teams/:teamId/stream', requireTeam, (req, res) => {
   // l'ouverture (ou la réouverture) du flux : si un ajustement ou une
   // clôture a eu lieu pendant une coupure (téléphone en veille, réseau...),
   // rien n'est perdu.
-  const session = db.prepare('SELECT status, pause_message, paused_at, total_paused_ms FROM sessions WHERE id = ?').get(req.team.session_id);
+  const session = db.prepare('SELECT status, pause_message, paused_at, total_paused_ms, origin, expires_at FROM sessions WHERE id = ?').get(req.team.session_id);
   res.write(`event: sync\ndata: ${JSON.stringify({
     hintsCount: req.team.hints_used,
     sessionStatus: session?.status,
     pauseMessage: session?.pause_message,
     pausedAt: session?.paused_at,
-    totalPausedMs: session?.total_paused_ms || 0
+    totalPausedMs: session?.total_paused_ms || 0,
+    origin: session?.origin,
+    expiresAt: session?.expires_at
   })}\n\n`);
 });
 
