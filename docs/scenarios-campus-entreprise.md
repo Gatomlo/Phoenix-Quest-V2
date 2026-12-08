@@ -52,12 +52,13 @@ Hamlet est ici **le vieux cheval à bascule de la famille**, qui trône dans le 
 | Zone pique-nique (20) | La salle à manger (le buffet sert de bar) | Salle à manger |
 | Zone de rassemblement (25) | Devant la maison | Extérieur avant |
 | Labyrinthe de maïs (26, 28, 34, 40, 41) | Chemin vers la buanderie : la cabane de coussins des cousins (parcours à quatre pattes) | Passage |
-| Vestiaire (42, 43) et casiers (31, 38, 39, 45) | La buanderie et un placard par personne | Buanderie |
+| Vestiaire (42, 43) et casiers (31, 38, 39, 45) | La buanderie et une boîte à souvenirs au nom de chaque membre de la famille | Buanderie |
 | Cuisine (52, 53) | La cuisine (fermée à clé) | Cuisine |
 | Réserve (54, 55) | La réserve (au fond de la cuisine) | Réserve |
 | Serre (71, 83) | La chambre d'Aude | Chambre 2 |
 | Canopée (73) | Les toilettes de Papi (« son petit coin tranquille ») | WC |
 | Parking (92, 93, 99) | Dans la rue (le van de location) | Extérieur avant |
+| Le policier (25, 149, 156) | Le petit neveu déguisé en policier (badge, menottes en plastique, beaucoup de sérieux) | Devant la maison |
 | Jack Lay, concierge | Papi Jack, grand-père, ex-champion de pétanque (1978) | |
 | Mika Nard, soigneur | Mika, le voisin bricoleur (et son chien Ruf) | |
 | Julian Immator | Le cousin qui organise toutes les fêtes | |
@@ -71,7 +72,7 @@ Visuels particuliers pour la maison :
 - **`img13.png` et `img205.png`** : lots de piles de rechange par type d'appareil. Les quantités doivent donner la séquence 2, 3, 1, 1, 2, 1 (rose, vert, jaune, orange, bleu, violet). Exemple : rose = 3 télécommandes à 2 lots pour 3 ; vert = 6 ampoules à 1 lot pour 2 ; jaune = 2 réveils à 1 lot pour 2 ; orange = 2 détecteurs de fumée à 1/2 lot chacun ; bleu = 2 manettes de jeu à 1 lot chacune ; violet = 3 lampes de poche à 1 lot pour 3. Le post-it donne l'ordre de la tournée : 3 télécommandes, 6 ampoules, 2 réveils, 2 détecteurs, 2 manettes, 3 lampes.
 - **`img35.png` et `img27.png`** : journal d'Aude avec « 04 », « 2019 » et la chasse aux œufs de Pâques dans le jardin, mois effacé ; calendrier des fêtes de famille avec la chasse aux œufs en **avril**.
 - **`img18.png`** : Papi Jack jeune, victoire à un tournoi de pétanque, année **1978** lisible.
-- **`img43.png`** : buanderie avec 4 placards cliquables aux positions des casiers d'Hamlet (un par personne : Gérard, Jack, Mika, Josette).
+- **`img43.png`** : buanderie avec 4 boîtes à souvenirs cliquables sur une étagère, aux positions des casiers d'Hamlet (une par personne : Gérard, Jack, Mika, Josette).
 - **`img28.png`** : vue du dessus de la cabane de coussins, couvertures et chaises construite par les cousins, avec ses embranchements ; elle mène à la buanderie (trajet nord, est, ouest, est, nord, ouest, ouest).
 - **`img81.png`** (plan) : 9 pièces de la maison en grille 3×3 (par exemple hall, salon, salle à manger, cuisine, salle de bain, WC, chambre 1, chambre 2, garage) ; le tracé relie les cases dans l'ordre 1-4-7-8-9-6-2-3.
 
@@ -150,17 +151,17 @@ Les images de personnages (`img4`, `img6`, `img6B`, `img9`, `img9bis`, `img16`, 
 | `img26.png` | 26 | location | Chemin vers le vestiaire | Chemin vers le vestiaire | Chemin vers le vestiaire | Chemin vers la buanderie |
 | `img27.png` | 27 | object | Un calendrier de plantations | Un calendrier des événements | Un calendrier des salons | Un calendrier des fêtes de famille |
 | `img28.png` | 28 | location | Labyrinthe-1 | Labyrinthe-1 | Labyrinthe-1 | Cabane-1 |
-| `img31.png` | 31 | location | Casier de Gérard | Casier de Gérard | Casier de Gérard | Placard de Gérard |
+| `img31.png` | 31 | location | Casier de Gérard | Casier de Gérard | Casier de Gérard | Boîte à souvenirs de Gérard |
 | `img34.png` | 34 | location | Labyrinthe-2 | Labyrinthe-2 | Labyrinthe-2 | Cabane-2 |
 | `img35.png` | 35 | object | Le journal d'Aude | Le journal d'Aude | Le cahier d'Aude | Le journal d'Aude |
-| `img38.png` | 38 | location | Casier de Jack | Casier de Jack | Casier de Jack | Placard de Jack |
-| `img39.png` | 39 | location | Casier de Mika | Casier de Mika | Casier de Mika | Placard de Mika |
+| `img38.png` | 38 | location | Casier de Jack | Casier de Jack | Casier de Jack | Boîte à souvenirs de Jack |
+| `img39.png` | 39 | location | Casier de Mika | Casier de Mika | Casier de Mika | Boîte à souvenirs de Mika |
 | `img28.png` | 40 | location | Labyrinthe-3 | Labyrinthe-3 | Labyrinthe-3 | Cabane-3 |
 | `img28.png` | 41 | location | Chemin vers Le vestiaire | Chemin vers Le vestiaire | Chemin vers Le vestiaire | Chemin vers la buanderie |
 | `img42.png` | 42 | location | Le vestiaire | Le vestiaire | Le vestiaire | La buanderie |
 | `img43.png` | 43 | location | Le vestiaire | Le vestiaire | Le vestiaire | La buanderie |
 | `img44.png` | 44 | object | Nourriture pour animaux | Caisse de matériel | Caisse de matériel | Caisse de piles |
-| `img45.png` | 45 | location | Casier de Josette | Casier de Josette | Casier de Josette | Placard de Josette |
+| `img45.png` | 45 | location | Casier de Josette | Casier de Josette | Casier de Josette | Boîte à souvenirs de Josette |
 | `img6B.png` | 47 | person | Mika Nard | Mika Nard | Mika Nard | Mika Nard |
 | `img48.png` | 48 | object | Un badge | Un badge | Un badge | Un bracelet de festival |
 | `img52.png` | 52 | location | Cuisine | Cuisine | Cuisine | La cuisine |
@@ -192,11 +193,11 @@ Les images de personnages (`img4`, `img6`, `img6B`, `img9`, `img9bis`, `img16`, 
 | `img98.png` | 98 | object | Mode d'emploi du van | Mode d'emploi du van | Mode d'emploi du van | Mode d'emploi du van |
 | `img99.png` | 99 | location | Parking | Parking | Parking | Dans la rue |
 | `img6B.png` | 144 | person | Mika Nard | Mika Nard | Mika Nard | Mika Nard |
-| `img149.png` | 149 | person | Le policier | Le policier | Le policier | Le policier |
+| `img149.png` | 149 | person | Le policier | Le policier | Le policier | Le petit neveu policier |
 | `img150.png` | 150 | person | Accuser Aude ! | Accuser Aude ! | Accuser Aude ! | Accuser Aude ! |
 | `img151.png` | 151 | person | Accuser Josette ! | Accuser Josette ! | Accuser Josette ! | Accuser Josette ! |
 | `img152.png` | 152 | person | Accuser Julian ! | Accuser Julian ! | Accuser Julian ! | Accuser Julian ! |
 | `img153.png` | 153 | person | Accuser Gérard ! | Accuser Gérard ! | Accuser Gérard ! | Accuser Gérard ! |
 | `img154.png` | 154 | person | Accuser Jack ! | Accuser Jack ! | Accuser Jack ! | Accuser Jack ! |
 | `img155.png` | 155 | person | Accuser Mika ! | Accuser Mika ! | Accuser Mika ! | Accuser Mika ! |
-| `img156.png` | 156 | location | Le policier | Le policier | Le policier | Le policier |
+| `img156.png` | 156 | location | Le policier | Le policier | Le policier | Le petit neveu policier |
