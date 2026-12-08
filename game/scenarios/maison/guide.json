@@ -37,7 +37,7 @@
     },
     {
       "stepId": 11,
-      "note": "Toilettes (WC) : Jack (4) ; le trousseau de clés (12) s'y trouve.",
+      "note": "Salle de bain : Jack (4) ; le trousseau de clés (12) s'y trouve.",
       "location": ""
     },
     {
@@ -57,7 +57,7 @@
     },
     {
       "stepId": 6,
-      "note": "Mika envoie chercher la caisse de piles dans la cuisine.",
+      "note": "Mika envoie chercher la caisse de décorations dans la cuisine.",
       "location": ""
     },
     {
@@ -67,12 +67,12 @@
     },
     {
       "stepId": 53,
-      "note": "Débloque la réserve (54).",
+      "note": "Débloque le grand placard (54).",
       "location": ""
     },
     {
       "stepId": 13,
-      "note": "Affiche des jouets bruyants : nombre de piles par jouet, un code couleur par jouet. Indice du cadenas de couleurs.",
+      "note": "Affiche des décorations : nombre par type de décoration, un code couleur par type. Indice du cadenas de couleurs.",
       "location": ""
     },
     {
@@ -82,12 +82,12 @@
     },
     {
       "stepId": 54,
-      "note": "CADENAS COULEURS : rose, rose, vert, vert, vert, jaune, orange, bleu, bleu, violet (F06292, F06292, 0c9411, 0c9411, 0c9411, fafa1e, ff8d0d, 0b30d9, 0b30d9, 7B1FA2). Logique : affiche des jouets bruyants (13) × ordre de la tournée du post-it (205).",
+      "note": "CADENAS COULEURS : rose, rose, vert, vert, vert, jaune, orange, bleu, bleu, violet (F06292, F06292, 0c9411, 0c9411, 0c9411, fafa1e, ff8d0d, 0b30d9, 0b30d9, 7B1FA2). Logique : affiche des décorations (13) × ordre de la tournée du post-it (205).",
       "location": ""
     },
     {
       "stepId": 55,
-      "note": "Dans la réserve : scanner la caisse de piles (44) et la caisse de chips (17).",
+      "note": "Dans le grand placard : scanner la caisse de décorations (44) et la caisse de chips (17).",
       "location": ""
     },
     {
@@ -107,7 +107,7 @@
     },
     {
       "stepId": 20,
-      "note": "Salle à manger : Gérard (23).",
+      "note": "Salle à manger (buffet) : Gérard (23).",
       "location": ""
     },
     {
@@ -127,7 +127,7 @@
     },
     {
       "stepId": 24,
-      "note": "Gérard clame son innocence ; ouvre devant la maison (25) et le chemin vers la buanderie (26). Lettre de refus dans sa boîte à souvenirs (31).",
+      "note": "Gérard clame son innocence ; ouvre le coin coloriage (25) et le chemin vers la buanderie (26). Lettre de refus dans sa boîte à souvenirs (31).",
       "location": ""
     },
     {
@@ -167,7 +167,7 @@
     },
     {
       "stepId": 8,
-      "note": "Derrière la maison (accès verrouillé) : CADENAS DATE : 04/04/2019 (format mm/jj/aaaa). Le journal (35) donne le jour (04) et l'année (2019) du premier événement d'Aude avec la famille (chasse aux œufs de Pâques) ; le calendrier (27) place la chasse aux œufs en avril.",
+      "note": "Derrière la maison (accès verrouillé) : CADENAS DATE : 04/04/2019 (format mm/jj/aaaa). Le journal (35) donne le jour (04) et l'année (2019) de la plus belle victoire d'Aude à la chasse aux œufs de Pâques ; le calendrier (27) place la chasse aux œufs en avril.",
       "location": ""
     },
     {
@@ -307,7 +307,7 @@
     },
     {
       "stepId": 25,
-      "note": "Devant la maison : le petit neveu déguisé en policier.",
+      "note": "Salle à manger (coin coloriage) : le petit neveu déguisé en policier.",
       "location": ""
     },
     {
