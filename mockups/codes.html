@@ -98,7 +98,9 @@
       <button class="btn btn-primary" id="newLot">+ Nouveau lot</button></div></div>
     <div id="searchRes" class="card" hidden></div>
     <div class="kpis" id="kpis"></div>
-    <div class="card tw"><table class="t" id="lotsTable"></table></div>
+    <div class="row" style="margin-bottom:.75rem"><button class="btn btn-sm btn-primary" data-view="lots">Lots</button><button class="btn btn-sm btn-ghost" data-view="all">Tous les codes</button></div>
+    <div id="v-lots"><div class="card tw"><table class="t" id="lotsTable"></table></div></div>
+    <div id="v-all" style="display:none"><div class="card tw"><table class="t" id="allTable"></table></div><p class="muted" id="allNote"></p></div>
   </section>
 
   <!-- détail lot -->
@@ -106,7 +108,6 @@
     <div class="page-head"><div><div class="crumb"><a href="#" data-nav="codes" style="color:inherit">Codes</a> › Lots</div><h1 id="lotTitle"></h1></div>
       <div style="margin-left:auto" class="row"><button class="btn btn-secondary" id="csv">⬇ CSV (Odoo)</button><button class="btn btn-secondary" id="toKit">🖨 Kit imprimable</button></div></div>
     <div class="row muted" id="lotMeta" style="margin-bottom:1rem"></div>
-    <div class="row" id="filters" style="margin-bottom:.75rem"></div>
     <div class="card tw" style="min-height:260px"><table class="t" id="codesTable"></table></div>
     <p class="muted" id="lotNote"></p>
   </section>
@@ -271,46 +272,70 @@ document.addEventListener('click',function(e){
 $('#reset').onclick=function(){clearInterval(S.game.t);seed();setPhone('home');go('codes');toast('Démo réinitialisée')};
 
 /* ---------- rendu admin ---------- */
-function renderAll(){renderLots();renderLot();renderKit();brandCard()}
+function renderAll(){renderLots();renderLot();renderCodes('all');renderKit();brandCard()}
 function renderLots(){
   var tot=0,un=0,ac=0,fin=0;S.lots.forEach(function(l){tot+=l.qty;l.codes.forEach(function(c){if(c.status==='active')ac++;});});
   var usedAll=S.lots.reduce(function(a,l){return a+l.used},0);un=tot-usedAll;fin=usedAll-ac;
   $('#kpis').innerHTML='<div class="kpi"><span class="muted">Codes générés</span><b>'+tot+'</b></div><div class="kpi"><span class="muted">Inutilisés</span><b>'+un+'</b></div><div class="kpi"><span class="muted">En cours</span><b style="color:var(--success-text)">'+ac+'</b></div><div class="kpi"><span class="muted">Terminés / expirés</span><b>'+fin+'</b></div>';
   $('#lotsTable').innerHTML='<tr><th>Lot</th><th>Scénario</th><th>Durée</th><th>Équipes/code</th><th>Utilisation</th><th>Activer avant</th><th></th></tr>'+S.lots.map(function(l,i){
     return '<tr><td><b>'+l.name+'</b><br><span class="muted">créé le '+l.created+'</span></td><td>'+l.scn+'</td><td>'+(l.dur>=168?'7 j':l.dur+' h')+'</td><td>'+l.teams+'</td><td><div class="bar"><i style="width:'+Math.round(l.used/l.qty*100)+'%"></i></div><span class="muted">'+l.used+' / '+l.qty+'</span></td><td>'+l.exp+'</td><td><button class="btn btn-sm btn-secondary" data-open="'+i+'">Ouvrir</button></td></tr>'}).join('')}
-$('#lotsTable').addEventListener('click',function(e){var b=e.target.closest('[data-open]');if(b){S.sel=+b.dataset.open;S.filter='all';go('lot')}});
+$('#lotsTable').addEventListener('click',function(e){var b=e.target.closest('[data-open]');if(b){S.sel=+b.dataset.open;CF.lot={};go('lot')}});
 $('#search').oninput=function(){var v=this.value.trim().toUpperCase(),r=$('#searchRes');if(v.length<3){r.hidden=true;return}
   var f=allCodes().filter(function(x){return x.c.code.indexOf(v)>-1||(x.c.team||'').toUpperCase().indexOf(v)>-1}).slice(0,6);
   r.hidden=false;r.innerHTML=f.length?f.map(function(x){return '<div class="row" style="padding:.3rem 0"><code class="c">'+x.c.code+'</code>'+badge(x.c)+'<span class="muted">'+(x.c.team||'')+' · '+x.l.name+'</span><button class="btn btn-sm btn-ghost" style="margin-left:auto" data-open="'+x.i+'">Ouvrir le lot</button></div>'}).join(''):'<span class="muted">Aucun résultat</span>'};
 $('#searchRes').addEventListener('click',function(e){var b=e.target.closest('[data-open]');if(b){S.sel=+b.dataset.open;go('lot')}});
 
+var CF={lot:{},all:{}},SORT={lot:null,all:null};
+var COLS=[['code','Code',''],['lot','Lot','all'],['scn','Scénario',''],['status','Statut',''],['team','Équipe',''],['act','Activé le',''],['rem','Temps restant',''],['prog','Progression','']];
+function durTxt(l){return l.dur>=168?'7 jours':l.dur+' h'}
+function rowsFor(sc){return sc==='lot'?S.lots[S.sel].codes.map(function(c,ci){return {l:S.lots[S.sel],li:S.sel,c:c,ci:ci}}):allCodes().map(function(x){return {l:x.l,li:x.i,c:x.c,ci:x.l.codes.indexOf(x.c)}})}
+function remB(r){var c=r.c;if(c.status!=='active')return 'none';return c.rem<1?'lt1':c.rem<6?'lt6':'gt6'}
+function progB(r){var p=r.c.prog;return p==null?'none':p===0?'zero':p>=100?'full':'mid'}
+function val(r,k){var c=r.c;return {code:c.code,lot:r.l.name,scn:r.l.scn,status:c.status,team:c.team||'',act:c.act||'',rem:c.status==='active'?c.rem:-1,prog:c.prog==null?-1:c.prog}[k]}
+function matchRow(r,f){var s=function(k){return String(val(r,k)).toLowerCase().indexOf((f[k]||'').toLowerCase())>-1};
+  return (!f.code||s('code'))&&(!f.lot||s('lot'))&&(!f.scn||r.l.scn===f.scn)&&(!f.status||r.c.status===f.status)&&(!f.team||s('team'))&&(!f.act||s('act'))&&(!f.rem||remB(r)===f.rem)&&(!f.prog||progB(r)===f.prog)}
+function rowHtml(r,sc){var c=r.c,l=r.l,i=r.ci,d=' data-l="'+r.li+'" data-i="'+i+'"',act='';
+  if(c.status==='expired')act='<button class="btn btn-sm btn-secondary" data-a="reopen"'+d+'>Rouvrir +24 h</button>';
+  else if(c.status==='revoked')act='<button class="btn btn-sm btn-secondary" data-a="restore"'+d+'>Rétablir</button>';
+  else act='<div class="menu"><button class="btn btn-sm btn-secondary">⋯</button><div class="pop">'+
+    (c.status==='active'?'<button data-a="live"'+d+'>Voir la partie en direct<small>Ouvre la vue d\'équipe existante</small></button><div class="inl"><button class="btn btn-sm btn-ghost" data-a="ext" data-h="1"'+d+'>+1 h</button><button class="btn btn-sm btn-ghost" data-a="ext" data-h="6"'+d+'>+6 h</button><button class="btn btn-sm btn-ghost" data-a="ext" data-h="24"'+d+'>+24 h</button></div><button data-a="unblock"'+d+'>Débloquer l\'étape en cours<small>Valide l\'étape à la place de l\'équipe</small></button><button data-a="msg"'+d+'>Envoyer un message<small>Visible dans le chat du joueur</small></button><button data-a="qr"'+d+'>Lien de reprise / QR<small>Pour changer de téléphone</small></button><button class="d" data-a="reset"'+d+'>Réinitialiser la progression</button>':'')+
+    (c.status!=='revoked'?'<button class="d" data-a="revoke"'+d+'>Révoquer le code</button>':'')+'</div></div>';
+  return '<tr><td><code class="c">'+c.code+'</code></td>'+(sc==='all'?'<td>'+l.name+'</td>':'')+'<td><b>'+l.scn+'</b></td><td>'+badge(c)+'</td><td>'+(c.team||'—')+'</td><td>'+(c.act||'—')+'</td><td>'+(c.status==='active'?hh(c.rem):c.status==='unused'?hh(l.dur)+' (au 1er usage)':'—')+'</td><td>'+(c.prog!=null?'<div class="bar"><i style="width:'+c.prog+'%"></i></div>':'—')+'</td><td>'+act+'</td></tr>'}
+function selF(sc,k,opts){return '<select data-sc="'+sc+'" data-k="'+k+'" style="padding:.3rem;font-size:.78rem"><option value="">Tous</option>'+opts.map(function(o){return '<option value="'+o[0]+'"'+(CF[sc][k]===o[0]?' selected':'')+'>'+o[1]+'</option>'}).join('')+'</select>'}
+function txtF(sc,k){return '<input type="text" data-sc="'+sc+'" data-k="'+k+'" placeholder="Filtrer…" value="'+(CF[sc][k]||'')+'" style="padding:.3rem .45rem;font-size:.78rem;min-width:80px">'}
+function renderCodes(sc){var tb=$(sc==='lot'?'#codesTable':'#allTable'),cols=COLS.filter(function(c){return !c[2]||c[2]===sc});
+  var fl={code:txtF(sc,'code'),lot:txtF(sc,'lot'),scn:selF(sc,'scn',Object.keys(SCN).map(function(k){return [k,k]})),status:selF(sc,'status',[['unused','Inutilisé'],['active','En cours'],['ended','Terminé'],['expired','Expiré'],['revoked','Révoqué']]),team:txtF(sc,'team'),act:txtF(sc,'act'),rem:selF(sc,'rem',[['lt1','< 1 h'],['lt6','< 6 h'],['gt6','≥ 6 h']]),prog:selF(sc,'prog',[['zero','0 %'],['mid','En cours'],['full','100 %']])};
+  var so=SORT[sc];
+  tb.innerHTML='<thead><tr>'+cols.map(function(c){return '<th data-sort="'+c[0]+'" data-sc="'+sc+'" style="cursor:pointer;user-select:none">'+c[1]+(so&&so.k===c[0]?(so.d>0?' ▲':' ▼'):' <span style="opacity:.3">↕</span>')+'</th>'}).join('')+'<th></th></tr><tr>'+cols.map(function(c){return '<th style="padding-top:0">'+fl[c[0]]+'</th>'}).join('')+'<th style="padding-top:0"><button class="btn btn-sm btn-ghost" data-clear="'+sc+'">Effacer</button></th></tr></thead><tbody></tbody>';
+  fillBody(sc)}
+function fillBody(sc){var tb=$(sc==='lot'?'#codesTable':'#allTable'),all=rowsFor(sc),rows=all.filter(function(r){return matchRow(r,CF[sc])}),so=SORT[sc],n=sc==='all'?9:8;
+  if(so)rows.sort(function(a,b){var x=val(a,so.k),y=val(b,so.k);return (x>y?1:x<y?-1:0)*so.d});
+  tb.querySelector('tbody').innerHTML=rows.map(function(r){return rowHtml(r,sc)}).join('')||'<tr><td colspan="'+n+'" class="muted">Aucun code ne correspond aux filtres</td></tr>';
+  var note=rows.length+' code'+(rows.length>1?'s':'')+' affiché'+(rows.length>1?'s':'')+' sur '+all.length+(sc==='lot'?' (aperçu des premiers codes du lot, liste complète dans le CSV)':'');
+  $(sc==='lot'?'#lotNote':'#allNote').textContent=note}
+function bindCodes(id){var t=$(id);
+  t.addEventListener('input',function(e){var k=e.target.dataset.k,sc=e.target.dataset.sc;if(!k)return;CF[sc][k]=e.target.value;fillBody(sc)});
+  t.addEventListener('click',function(e){var h=e.target.closest('[data-sort]');
+    if(h){var sc=h.dataset.sc,k=h.dataset.sort,o=SORT[sc];SORT[sc]=o&&o.k===k?(o.d>0?{k:k,d:-1}:null):{k:k,d:1};renderCodes(sc);return}
+    var c=e.target.closest('[data-clear]');if(c){CF[c.dataset.clear]={};renderCodes(c.dataset.clear);return}
+    rowAction(e)})}
+function refresh(){renderLots();renderLot();renderCodes('all')}
 function renderLot(){var l=S.lots[S.sel];if(!l)return;
   $('#lotTitle').textContent=l.name;
-  $('#lotMeta').innerHTML='<span>Scénario : <b>'+l.scn+'</b></span><span>·</span><span>Durée : <b>'+(l.dur>=168?'7 jours':l.dur+' h')+'</b></span><span>·</span><span>'+l.teams+' équipe(s) / code</span><span>·</span><span>Activer avant le '+l.exp+'</span>';
-  var f=[['all','Tous'],['unused','Inutilisés'],['active','En cours'],['ended','Terminés'],['expired','Expirés'],['revoked','Révoqués']];
-  $('#filters').innerHTML=f.map(function(x){var n=x[0]==='all'?l.codes.length:l.codes.filter(function(c){return c.status===x[0]}).length;return '<button class="btn btn-sm '+(S.filter===x[0]?'btn-primary':'btn-ghost')+'" data-f="'+x[0]+'">'+x[1]+' ('+n+')</button>'}).join('');
-  var rows=l.codes.filter(function(c){return S.filter==='all'||c.status===S.filter});
-  $('#codesTable').innerHTML='<tr><th>Code</th><th>Statut</th><th>Équipe</th><th>Activé le</th><th>Temps restant</th><th>Progression</th><th></th></tr>'+(rows.map(function(c){
-    var i=l.codes.indexOf(c),act='';
-    if(c.status==='expired')act='<button class="btn btn-sm btn-secondary" data-a="reopen" data-i="'+i+'">Rouvrir +24 h</button>';
-    else if(c.status==='revoked')act='<button class="btn btn-sm btn-secondary" data-a="restore" data-i="'+i+'">Rétablir</button>';
-    else act='<div class="menu"><button class="btn btn-sm btn-secondary">⋯</button><div class="pop">'+
-      (c.status==='active'?'<button data-a="live" data-i="'+i+'">Voir la partie en direct<small>Ouvre la vue d\'équipe existante</small></button><div class="inl"><button class="btn btn-sm btn-ghost" data-a="ext" data-h="1" data-i="'+i+'">+1 h</button><button class="btn btn-sm btn-ghost" data-a="ext" data-h="6" data-i="'+i+'">+6 h</button><button class="btn btn-sm btn-ghost" data-a="ext" data-h="24" data-i="'+i+'">+24 h</button></div><button data-a="unblock" data-i="'+i+'">Débloquer l\'étape en cours<small>Valide l\'étape à la place de l\'équipe</small></button><button data-a="msg" data-i="'+i+'">Envoyer un message<small>Visible dans le chat du joueur</small></button><button data-a="qr" data-i="'+i+'">Lien de reprise / QR<small>Pour changer de téléphone</small></button><button class="d" data-a="reset" data-i="'+i+'">Réinitialiser la progression</button>':'')+
-      (c.status!=='revoked'?'<button class="d" data-a="revoke" data-i="'+i+'">Révoquer le code</button>':'')+'</div></div>';
-    return '<tr><td><code class="c">'+c.code+'</code></td><td>'+badge(c)+'</td><td>'+(c.team||'—')+'</td><td>'+(c.act||'—')+'</td><td>'+(c.status==='active'?hh(c.rem):c.status==='unused'?hh(l.dur)+' (au 1er usage)':'—')+'</td><td>'+(c.prog!=null?'<div class="bar"><i style="width:'+c.prog+'%"></i></div>':'—')+'</td><td>'+act+'</td></tr>'}).join('')||'<tr><td colspan="7" class="muted">Aucun code dans ce filtre</td></tr>');
-  $('#lotNote').textContent='Aperçu des '+l.codes.length+' premiers codes sur '+l.qty+' (liste complète dans le CSV).'}
-$('#filters').addEventListener('click',function(e){var b=e.target.closest('[data-f]');if(b){S.filter=b.dataset.f;renderLot()}});
+  $('#lotMeta').innerHTML='<span>Scénario : <b>'+l.scn+'</b></span><span>·</span><span>Durée : <b>'+durTxt(l)+'</b></span><span>·</span><span>'+l.teams+' équipe(s) / code</span><span>·</span><span>Activer avant le '+l.exp+'</span>';
+  renderCodes('lot')}
+$$('[data-view]').forEach(function(b){b.onclick=function(){$$('[data-view]').forEach(function(x){x.classList.toggle('btn-primary',x===b);x.classList.toggle('btn-ghost',x!==b)});$('#v-lots').style.display=b.dataset.view==='lots'?'':'none';$('#v-all').style.display=b.dataset.view==='all'?'':'none'}});
 function ask(t,p,fn){$('#cf-t').textContent=t;$('#cf-p').textContent=p;$('#ov-confirm').classList.add('on');$('#cf-ok').onclick=function(){$('#ov-confirm').classList.remove('on');fn()}}
-$('#codesTable').addEventListener('click',function(e){var b=e.target.closest('[data-a]');if(!b)return;var l=S.lots[S.sel],c=l.codes[+b.dataset.i],a=b.dataset.a;
-  if(a==='ext'){c.rem+=+b.dataset.h;if(S.game.code===c.code)S.game.left=c.rem*3600;toast('+'+b.dataset.h+' h ajoutées à '+c.team);renderLot()}
-  else if(a==='reopen'){c.status='active';c.rem=24;toast('Code rouvert pour 24 h');renderLot()}
-  else if(a==='restore'){c.status='unused';toast('Code rétabli');renderLot()}
+function rowAction(e){var b=e.target.closest('[data-a]');if(!b)return;var l=S.lots[+b.dataset.l],c=l.codes[+b.dataset.i],a=b.dataset.a;
+  if(a==='ext'){c.rem+=+b.dataset.h;if(S.game.code===c.code)S.game.left=c.rem*3600;toast('+'+b.dataset.h+' h ajoutées à '+c.team);refresh()}
+  else if(a==='reopen'){c.status='active';c.rem=24;toast('Code rouvert pour 24 h');refresh()}
+  else if(a==='restore'){c.status='unused';toast('Code rétabli');refresh()}
   else if(a==='unblock'){toast('Étape en cours validée pour '+c.team+' (le joueur voit la suite)')}
   else if(a==='live')toast('Ouvre la vue d\'équipe existante (non maquettée)');
   else if(a==='msg')toast('Message envoyé à '+c.team);
   else if(a==='qr'){$('#qrBox').innerHTML=qr(c.code.length*13);$('#qrTeam').textContent=c.team;$('#ov-qr').classList.add('on')}
-  else if(a==='reset')ask('Réinitialiser la progression ?','L\'équipe '+c.team+' repartira de la première étape. Le temps restant ne change pas.',function(){c.prog=0;toast('Progression réinitialisée');renderLot()});
-  else if(a==='revoke')ask('Révoquer '+c.code+' ?','Le code ne sera plus utilisable'+(c.team?' et la partie de '+c.team+' sera fermée':'')+'.',function(){c.status='revoked';toast('Code révoqué');renderLot()})});
+  else if(a==='reset')ask('Réinitialiser la progression ?','L\'équipe '+c.team+' repartira de la première étape. Le temps restant ne change pas.',function(){c.prog=0;toast('Progression réinitialisée');refresh()});
+  else if(a==='revoke')ask('Révoquer '+c.code+' ?','Le code ne sera plus utilisable'+(c.team?' et la partie de '+c.team+' sera fermée':'')+'.',function(){c.status='revoked';toast('Code révoqué');refresh()})}
 $('#csv').onclick=function(){toast('CSV téléchargé : '+S.lots[S.sel].qty+' codes (simulé)')};
 $('#toKit').onclick=function(){go('kit')};
 $('#print').onclick=function(){toast('Ouverture de l\'impression… (simulé)')};
@@ -322,7 +347,7 @@ $('#n-scn').onchange=function(){$('#n-pre').value=this.value.slice(0,3).toUpperC
 $('#n-ok').onclick=function(){var q=Math.max(1,Math.min(2000,+$('#n-qty').value||1)),pre=($('#n-pre').value||'PHX').toUpperCase(),cs=[];
   for(var i=0;i<Math.min(q,12);i++)cs.push({code:pre+'-'+rnd(4)+'-'+rnd(4),status:'unused'});
   S.lots.unshift({name:$('#n-name').value||'Nouveau lot',scn:$('#n-scn').value,qty:q,dur:+$('#n-dur').value,teams:+$('#n-teams').value||1,pre:pre,exp:$('#n-exp').value||'—',created:'08/12/2026',used:0,codes:cs});
-  S.sel=0;S.filter='all';$('#ov-new').classList.remove('on');go('lot');toast(q+' codes générés — téléchargez le CSV ou le kit')};
+  S.sel=0;CF.lot={};$('#ov-new').classList.remove('on');go('lot');toast(q+' codes générés — téléchargez le CSV ou le kit')};
 
 /* kit */
 function renderKit(){var l=S.lots[S.sel];if(!l)return;var d=SCN[l.scn]||SCN.Hamlet;
@@ -382,6 +407,6 @@ function brandCard(){var l=S.lots[S.sel]||S.lots[0];$('#brandCard').innerHTML='<
 $('#b-logo').onchange=function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){logoUrl=r.result;applyBrand()};r.readAsDataURL(f)};
 $('#brandReset').onclick=function(){var m={'b-name':B0.name,'b-primary':B0.primary,'b-second':B0.second,'b-cuir':B0.cuir,'b-fd':B0.fd,'b-ft':B0.ft,'b-site':B0.site};for(var k in m)$('#'+k).value=m[k];logoUrl=null;applyBrand();renderKit();toast('Marque Phoenix rétablie')};
 $('#brandSave').onclick=function(){toast('Marque enregistrée (simulé) — appliquée à jeu, admin, PWA et kit')};
-seed();applyBrand();renderAll();
+bindCodes('#codesTable');bindCodes('#allTable');seed();applyBrand();renderAll();
 </script>
 </body></html>
