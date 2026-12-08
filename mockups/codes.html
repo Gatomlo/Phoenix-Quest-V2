@@ -106,8 +106,9 @@
   <!-- détail lot -->
   <section class="scr" id="s-lot">
     <div class="page-head"><div><div class="crumb"><a href="#" data-nav="codes" style="color:inherit">Codes</a> › Lots</div><h1 id="lotTitle"></h1></div>
-      <div style="margin-left:auto" class="row"><button class="btn btn-secondary" id="csv">⬇ CSV (Odoo)</button><button class="btn btn-secondary" id="toKit">🖨 Kit imprimable</button></div></div>
-    <div class="row muted" id="lotMeta" style="margin-bottom:1rem"></div>
+      <div style="margin-left:auto" class="row"><button class="btn btn-secondary" id="csv">⬇ CSV (Odoo)</button><button class="btn btn-secondary" id="toKit">🖨 Kit imprimable</button><button class="btn btn-ghost" id="archiveNow">🗄 Archiver maintenant</button></div></div>
+    <div class="row muted" id="lotMeta" style="margin-bottom:.75rem"></div>
+    <div class="card" id="lotSet" style="padding:.8rem 1rem"></div>
     <div class="card tw" style="min-height:260px"><table class="t" id="codesTable"></table></div>
     <p class="muted" id="lotNote"></p>
   </section>
@@ -162,8 +163,8 @@
      <button class="btn btn-primary" id="pStart">Oui, démarrer</button><button class="btn btn-ghost" id="pBack" style="color:#f1e4c8">Plus tard</button></div>
    <div class="ps" id="p-game" style="justify-content:flex-start;padding:0;gap:0;text-align:left">
      <div class="ghead"><b data-brand-short>Phoenix</b><span class="tm" id="pTimer">--</span></div>
-     <div class="gbody"><div class="st"><b>Étape 2 — Le salon</b><p class="hint" style="margin-top:.4rem">Une lampe éclaire un coin de la pièce. Quelque chose est collé dessous… Scannez le QR trouvé pour avancer.</p></div>
-       <div class="st"><b>Indices</b><p class="hint" style="margin-top:.4rem" id="pHint">Regardez du côté de la fenêtre.</p></div>
+     <div class="gbody"><p class="hint" id="pValid" style="margin:0 0 .6rem"></p><div class="st"><b>Étape 2 — Le salon</b><p class="hint" style="margin-top:.4rem">Une lampe éclaire un coin de la pièce. Quelque chose est collé dessous… Scannez le QR trouvé pour avancer.</p></div>
+       <div class="st" id="pHintCard"><b>Indices</b><p class="hint" style="margin-top:.4rem" id="pHint">Regardez du côté de la fenêtre.</p></div>
        <p class="hint" style="text-align:center"><a id="pHelp2">Besoin d'aide ?</a></p></div>
      <div class="gnav"><span>📍<br>Lieux</span><span>🎒<br>Sac</span><span>📷<br>Scan</span><span>💡<br>Indices</span><span>🗺<br>Carte</span></div></div>
    <div class="ps" id="p-end"><h1 id="eTitle"></h1><p id="eText"></p><button class="btn btn-secondary" id="toGuide">Voir le guide de solution</button><button class="btn btn-ghost" id="eBack" style="color:#f1e4c8">Retour à l'accueil</button></div>
@@ -203,12 +204,22 @@
     <label>Scénario<select id="n-scn"><option>Hamlet</option><option selected>Maison</option><option>Entreprise</option><option>Campus</option></select></label>
     <label>Quantité<input type="number" id="n-qty" value="50" min="1" max="2000"></label>
     <label>Préfixe<input type="text" id="n-pre" value="MAI" maxlength="4"></label>
-    <label>Durée max après 1ère connexion<select id="n-dur"><option value="24">24 heures</option><option value="48">48 heures</option><option value="168">7 jours</option></select></label>
+    <label>Validité du code (dès la 1ère connexion)<select id="n-dur"><option value="24">24 heures</option><option value="48">48 heures</option><option value="168">7 jours</option></select></label>
     <label>Équipes par code<input type="number" id="n-teams" value="1" min="1"><small class="muted">1 = usage unique strict</small></label>
     <label>À activer avant le<input type="text" id="n-exp" value="31/12/2027"></label>
     <label class="span-2">Référence Odoo (optionnel)<input type="text" placeholder="ex. produit MAI-PRINT"></label>
+    <h3 class="span-2" style="margin:.6rem 0 0;border-top:1px solid var(--border);padding-top:.8rem">Paramètres de la partie</h3>
+    <label>Indices<select id="n-hints"><option value="1">Activés</option><option value="0">Désactivés</option></select></label>
+    <label>Barre de progression<select id="n-prog"><option value="1">Affichée</option><option value="0">Masquée</option></select></label>
+    <label>Carte<select id="n-map"><option value="1">Activée</option><option value="0">Désactivée</option></select></label>
+    <label>Chat avec l'animateur<select id="n-chat"><option value="0">Désactivé (pas d'animateur)</option><option value="1">Activé</option></select></label>
+    <label>Chrono de jeu<select id="n-tt"><option value="free">Chronomètre libre</option><option value="down">Compte à rebours</option><option value="none">Aucun</option></select></label>
+    <label>Durée du compte à rebours (min)<input type="number" id="n-tp" value="60" min="5" disabled></label>
+    <h3 class="span-2" style="margin:.6rem 0 0;border-top:1px solid var(--border);padding-top:.8rem">Cycle de vie</h3>
+    <label>Archivage automatique (jours après la fin)<input type="number" id="n-arch" value="90" min="7"><small class="muted">Supprime l'historique détaillé et le chat ; scores conservés</small></label>
+    <label>Guide de solution accessible (jours après la fin)<input type="number" id="n-guide" value="30" min="0"></label>
   </div>
-  <p class="muted">Le compte à rebours démarre à la 1ère connexion, pas à la génération ni à la vente.</p>
+  <p class="muted"><b>Validité</b> = fenêtre pendant laquelle la session reste ouverte (coupure nette, démarre à la 1ère connexion, pas à la vente). <b>Chrono de jeu</b> = ce que le joueur voit à l'écran ; les deux sont indépendants. Ces réglages sont copiés dans chaque session créée.</p>
   <div class="row" style="justify-content:flex-end"><button class="btn btn-ghost" data-close>Annuler</button><button class="btn btn-primary" id="n-ok">Générer</button></div></div></div>
 <div class="ov" id="ov-confirm"><div class="card"><h2 id="cf-t"></h2><p id="cf-p"></p><div class="row" style="justify-content:flex-end"><button class="btn btn-ghost" data-close>Annuler</button><button class="btn btn-danger" id="cf-ok">Confirmer</button></div></div></div>
 <div class="ov" id="ov-qr"><div class="card" style="text-align:center;max-width:360px"><h2>Lien de reprise</h2><div id="qrBox" style="width:200px;margin:0 auto"></div><p class="muted">Scanner avec le nouveau téléphone pour reprendre la partie de <b id="qrTeam"></b>.</p><button class="btn btn-secondary" data-close>Fermer</button></div></div>
@@ -248,6 +259,7 @@ function seed(){
    ]};
   S.lots[0].codes=gen('HAM',12,[{code:'HAM-5PLM-8RTE',status:'ended',team:'Les Lynx',act:'04/12 18:00',prog:100},{code:'HAM-2CWN-KV7A',status:'active',team:'Les Fous',act:'08/12 09:10',rem:13.5,prog:30}]);
   S.lots[2].codes=gen('ENT',10,[{code:'ENT-4HJQ-6MBD',status:'ended',team:'Équipe RH',act:'20/11 10:00',prog:100}]);
+  S.lots.forEach(function(l){l.set=Object.assign({},DEF)});S.lots[2].set.tt='down';S.lots[2].set.tp=90;
   S.game={lot:null,code:null,team:null,left:0,t:null,unlocked:false,won:false};
 }
 function allCodes(){var o=[];S.lots.forEach(function(l,i){l.codes.forEach(function(c){o.push({l:l,i:i,c:c})})});return o}
@@ -287,6 +299,14 @@ $('#searchRes').addEventListener('click',function(e){var b=e.target.closest('[da
 
 var CF={lot:{},all:{}},SORT={lot:null,all:null};
 var COLS=[['code','Code',''],['lot','Lot','all'],['scn','Scénario',''],['status','Statut',''],['team','Équipe',''],['act','Activé le',''],['rem','Temps restant',''],['prog','Progression','']];
+var DEF={hints:1,prog:1,map:1,chat:0,tt:'free',tp:60,arch:90,guide:30};
+function chip(k,v,on){return '<span class="badge '+(on===false?'unused':'active')+'" style="margin:0 .3rem .3rem 0">'+k+' : '+v+'</span>'}
+function setHtml(l){var t=l.set||DEF;
+  return '<div class="muted" style="font-size:.75rem;margin-bottom:.4rem"><b>PARAMÈTRES DE LA PARTIE</b> — copiés dans chaque session créée par ce lot</div>'+
+  chip('Indices',t.hints?'activés':'désactivés',!!t.hints)+chip('Progression',t.prog?'affichée':'masquée',!!t.prog)+chip('Carte',t.map?'activée':'désactivée',!!t.map)+chip('Chat',t.chat?'activé':'désactivé',!!t.chat)+
+  chip('Chrono',t.tt==='free'?'chronomètre libre':t.tt==='down'?'compte à rebours '+t.tp+' min':'aucun',t.tt!=='none')+
+  '<br>'+chip('Validité',durTxt(l))+chip('Archivage auto',t.arch+' j après la fin')+chip('Guide de solution',t.guide+' j après la fin')}
+function readSet(){return {hints:+$('#n-hints').value,prog:+$('#n-prog').value,map:+$('#n-map').value,chat:+$('#n-chat').value,tt:$('#n-tt').value,tp:+$('#n-tp').value||60,arch:+$('#n-arch').value||90,guide:+$('#n-guide').value||0}}
 function durTxt(l){return l.dur>=168?'7 jours':l.dur+' h'}
 function rowsFor(sc){return sc==='lot'?S.lots[S.sel].codes.map(function(c,ci){return {l:S.lots[S.sel],li:S.sel,c:c,ci:ci}}):allCodes().map(function(x){return {l:x.l,li:x.i,c:x.c,ci:x.l.codes.indexOf(x.c)}})}
 function remB(r){var c=r.c;if(c.status!=='active')return 'none';return c.rem<1?'lt1':c.rem<6?'lt6':'gt6'}
@@ -322,7 +342,7 @@ function bindCodes(id){var t=$(id);
 function refresh(){renderLots();renderLot();renderCodes('all')}
 function renderLot(){var l=S.lots[S.sel];if(!l)return;
   $('#lotTitle').textContent=l.name;
-  $('#lotMeta').innerHTML='<span>Scénario : <b>'+l.scn+'</b></span><span>·</span><span>Durée : <b>'+durTxt(l)+'</b></span><span>·</span><span>'+l.teams+' équipe(s) / code</span><span>·</span><span>Activer avant le '+l.exp+'</span>';
+  $('#lotSet').innerHTML=setHtml(l);$('#lotMeta').innerHTML='<span>Scénario : <b>'+l.scn+'</b></span><span>·</span><span>Durée : <b>'+durTxt(l)+'</b></span><span>·</span><span>'+l.teams+' équipe(s) / code</span><span>·</span><span>Activer avant le '+l.exp+'</span>';
   renderCodes('lot')}
 $$('[data-view]').forEach(function(b){b.onclick=function(){$$('[data-view]').forEach(function(x){x.classList.toggle('btn-primary',x===b);x.classList.toggle('btn-ghost',x!==b)});$('#v-lots').style.display=b.dataset.view==='lots'?'':'none';$('#v-all').style.display=b.dataset.view==='all'?'':'none'}});
 function ask(t,p,fn){$('#cf-t').textContent=t;$('#cf-p').textContent=p;$('#ov-confirm').classList.add('on');$('#cf-ok').onclick=function(){$('#ov-confirm').classList.remove('on');fn()}}
@@ -343,10 +363,12 @@ $$('[data-kit]').forEach(function(c){c.onchange=function(){$('#'+c.dataset.kit).
 
 /* nouveau lot */
 $('#newLot').onclick=function(){$('#ov-new').classList.add('on')};
+$('#n-tt').onchange=function(){$('#n-tp').disabled=this.value!=='down'};
+$('#archiveNow').onclick=function(){ask('Archiver ce lot ?','Les historiques détaillés et le chat des sessions terminées ou expirées sont supprimés ; équipes et scores sont conservés. Les codes en cours ne sont pas touchés.',function(){toast('Sessions terminées archivées (simulé)')})};
 $('#n-scn').onchange=function(){$('#n-pre').value=this.value.slice(0,3).toUpperCase()};
 $('#n-ok').onclick=function(){var q=Math.max(1,Math.min(2000,+$('#n-qty').value||1)),pre=($('#n-pre').value||'PHX').toUpperCase(),cs=[];
   for(var i=0;i<Math.min(q,12);i++)cs.push({code:pre+'-'+rnd(4)+'-'+rnd(4),status:'unused'});
-  S.lots.unshift({name:$('#n-name').value||'Nouveau lot',scn:$('#n-scn').value,qty:q,dur:+$('#n-dur').value,teams:+$('#n-teams').value||1,pre:pre,exp:$('#n-exp').value||'—',created:'08/12/2026',used:0,codes:cs});
+  S.lots.unshift({name:$('#n-name').value||'Nouveau lot',scn:$('#n-scn').value,qty:q,dur:+$('#n-dur').value,teams:+$('#n-teams').value||1,pre:pre,exp:$('#n-exp').value||'—',created:'08/12/2026',used:0,set:readSet(),codes:cs});
   S.sel=0;CF.lot={};$('#ov-new').classList.remove('on');go('lot');toast(q+' codes générés — téléchargez le CSV ou le kit')};
 
 /* kit */
@@ -361,8 +383,12 @@ function setPhone(p){$$('.ps').forEach(function(e){e.classList.toggle('on',e.id=
 function err(m){var e=$('#pErr');e.textContent=m;e.hidden=false}
 $$('[data-try]').forEach(function(b){b.onclick=function(){var m={valid:['HAM-ZR6P-4JTA','Les Aigles'],resume:['HAM-7K4M-QX9D','Les Corbeaux'],used:['HAM-7K4M-QX9D','Les Intrus'],expired:['HAM-9XWD-52HC','Les Zèbres'],revoked:['HAM-K8DV-1CYW','Les Fantômes'],unknown:['HAM-0000-0000','Les Perdus']}[b.dataset.try];setPhone('home');$('#pCode').value=m[0];$('#pTeam').value=m[1]}});
 function endScreen(t,x){$('#eTitle').textContent=t;$('#eText').innerHTML=x;setPhone('end')}
-function startTimer(){clearInterval(S.game.t);S.game.t=setInterval(function(){S.game.left--;if(S.game.left<=0){expireGame();return}tick()},1000);tick()}
-function tick(){var s=Math.max(0,Math.floor(S.game.left)),el=$('#pTimer');el.textContent=('0'+Math.floor(s/3600)).slice(-2)+':'+('0'+Math.floor(s%3600/60)).slice(-2)+':'+('0'+s%60).slice(-2);el.classList.toggle('low',s<3600)}
+function applyGame(){var st=S.lots[S.game.lot].set||DEF;$('#pHintCard').style.display=st.hints?'':'none'}
+function startTimer(){applyGame();clearInterval(S.game.t);S.game.t=setInterval(function(){S.game.left--;if(S.game.left<=0){expireGame();return}tick()},1000);tick()}
+function fmt(v){v=Math.max(0,Math.floor(v));return ('0'+Math.floor(v/3600)).slice(-2)+':'+('0'+Math.floor(v%3600/60)).slice(-2)+':'+('0'+v%60).slice(-2)}
+function tick(){var g=S.game,l=S.lots[g.lot],st=l.set||DEF,left=Math.max(0,g.left),used=Math.max(0,l.dur*3600-left),el=$('#pTimer'),pv=$('#pValid');
+  if(st.tt==='none')el.style.display='none';else{el.style.display='';var v=st.tt==='down'?Math.max(0,st.tp*60-used):used;el.textContent=fmt(v);el.classList.toggle('low',st.tt==='down'&&v<300)}
+  pv.textContent='Code valable encore '+fmt(left);pv.style.color=left<3600?'var(--primary)':''}
 function curCode(){var g=S.game;return g.code&&find(g.code)}
 function expireGame(){clearInterval(S.game.t);var x=curCode();if(x){x.c.status='expired';x.c.rem=0}S.game.unlocked=true;endScreen('Session terminée','Le temps de jeu ('+(x?(x.l.dur>=168?'7 jours':x.l.dur+' h'):'')+') est écoulé.<br><span class="hint">Un souci technique ? Contactez le support avec votre code.</span>')}
 $('#pGo').onclick=function(){var code=$('#pCode').value.trim().toUpperCase(),team=$('#pTeam').value.trim(),x=find(code);
@@ -390,6 +416,7 @@ function renderGuide(){var x=S.game.code&&find(S.game.code)||{l:S.lots[1],c:S.lo
   $('#gScn').textContent=x.l.scn;$('#gCode').textContent=x.c.code;
   var un=S.game.unlocked||x.c.status==='ended'||x.c.status==='expired';
   $('#gLock').innerHTML=un?'🔓 Solutions complètes disponibles.':'🔒 Les indices sont accessibles. Les <b>solutions complètes</b> se débloquent après 30 min de jeu (ou à la fin de la partie).';
+  $('#gLock').innerHTML+='<br><span class="muted">Accès au guide : encore '+((x.l.set||DEF).guide)+' jours après la fin de la partie.</span>';
   $('#gSteps').innerHTML=d.steps.map(function(s,i){return '<details class="card" style="margin:.5rem 0"'+(i===0?' open':'')+'><summary><b>Étape '+(i+1)+' — '+s.split(' — ')[0]+'</b></summary><p><b>Indice 1 :</b> <span class="muted">Observez attentivement l\'endroit indiqué.</span></p><p><b>Indice 2 :</b> <button class="btn btn-sm btn-ghost" data-r="Cherchez un objet collé ou caché à cet endroit.">Afficher</button></p><p><b>Solution :</b> '+(un?'<button class="btn btn-sm btn-ghost" data-r="Scanner le QR posé ici : '+s.split(' — ')[1]+'.">Révéler</button>':'<span class="muted">🔒 verrouillée</span>')+'</p></details>'}).join('')}
 $('#gSteps').addEventListener('click',function(e){var b=e.target.closest('[data-r]');if(b)b.outerHTML='<span>'+b.dataset.r+'</span>'});
 
