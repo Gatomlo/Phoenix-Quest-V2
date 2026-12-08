@@ -3,16 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Maquettes — Codes de jeu</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Figtree:wght@400;500;600;700&display=swap">
+<title>Maquette interactive — Codes de jeu et Marque</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Bebas+Neue&family=Figtree:wght@400;500;600;700&family=Inter:wght@400;600;700&family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap">
 <link rel="stylesheet" href="../public/admin.css">
 <style>
-  .mock-tabs{position:sticky;top:0;z-index:50;display:flex;gap:.4rem;flex-wrap:wrap;padding:.6rem 1rem;background:var(--cuir);}
-  .mock-tabs button{font:600 .8rem var(--font-text);border:0;border-radius:.6rem;padding:.45rem .8rem;cursor:pointer;background:rgba(241,228,200,.1);color:#d8c6a8}
-  .mock-tabs button.on{background:var(--primary);color:var(--on-primary)}
-  .mock-tabs .note{margin-left:auto;color:#a8977c;font-size:.75rem;align-self:center}
-  .view{display:none}.view.on{display:block}
-  .anno{background:var(--alert-bg);border:1px dashed var(--alert-border);border-radius:.8rem;padding:.6rem .9rem;font-size:.82rem;margin:0 0 1rem}
+  .top{position:sticky;top:0;z-index:60;display:flex;gap:.4rem;flex-wrap:wrap;align-items:center;padding:.55rem 1rem;background:#17100b;color:#d8c6a8;font-size:.78rem}
+  .top button{font:600 .8rem var(--font-text);border:0;border-radius:.6rem;padding:.45rem .8rem;cursor:pointer;background:rgba(241,228,200,.1);color:#d8c6a8}
+  .top button.on{background:var(--primary);color:var(--on-primary)}
+  .top .sp{margin-left:auto}
+  .scr{display:none}.scr.on{display:block}
+  .stage{display:none;padding:1.2rem}.stage.on{display:block}
+  #admin{display:none}#admin.on{display:grid}
   .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.75rem;margin-bottom:1rem}
   .kpi{background:var(--card-bg);border:1px solid var(--border);border-radius:1rem;padding:.8rem 1rem}
   .kpi b{display:block;font:700 2rem var(--font-display);line-height:1}
@@ -20,232 +21,367 @@
   table.t th{text-align:left;font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding:.4rem .5rem;border-bottom:1px solid var(--border)}
   table.t td{padding:.55rem .5rem;border-bottom:1px solid var(--soft);vertical-align:middle}
   table.t tr:hover td{background:var(--soft)}
+  .tw{overflow-x:auto}
   code.c{font:600 .85rem ui-monospace,Menlo,monospace;background:var(--soft);padding:.15rem .4rem;border-radius:.4rem}
   .bar{height:6px;background:var(--soft);border-radius:4px;overflow:hidden;min-width:70px}.bar i{display:block;height:100%;background:var(--success)}
   .row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
-  .badge.unused{background:var(--soft);color:var(--muted)}
-  .badge.revoked{background:rgba(215,38,61,.14);color:var(--danger)}
-  .modal{max-width:560px;margin:0 auto}
+  .badge.unused{background:var(--soft);color:var(--muted)}.badge.revoked{background:rgba(215,38,61,.14);color:var(--danger)}
   .menu{position:relative;display:inline-block}
-  .menu .pop{display:none;position:absolute;right:0;top:110%;z-index:5;background:var(--card-bg);border:1px solid var(--border);border-radius:.8rem;box-shadow:0 8px 24px rgba(0,0,0,.18);min-width:250px;padding:.3rem}
+  .menu .pop{display:none;position:absolute;right:0;top:100%;z-index:5;background:var(--card-bg);border:1px solid var(--border);border-radius:.8rem;box-shadow:0 8px 24px rgba(0,0,0,.2);min-width:260px;padding:.3rem}
   .menu:hover .pop,.menu:focus-within .pop{display:block}
-  .pop button{display:block;width:100%;text-align:left;background:none;border:0;font:500 .85rem var(--font-text);color:var(--text);padding:.5rem .7rem;border-radius:.5rem;cursor:pointer}
+  .pop button{display:block;width:100%;text-align:left;background:none;border:0;font:500 .85rem var(--font-text);color:var(--text);padding:.45rem .7rem;border-radius:.5rem;cursor:pointer}
   .pop button:hover{background:var(--soft)}.pop button.d{color:var(--danger)}.pop small{display:block;color:var(--muted);font-size:.72rem}
+  .pop .inl{display:flex;gap:.3rem;padding:.2rem .5rem .5rem}
   .split{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:1rem}
   @media(max-width:900px){.split{grid-template-columns:1fr}}
-  /* Feuilles A4 */
-  .sheet{background:#fff;color:#222;width:210mm;max-width:100%;min-height:150mm;margin:0 auto 1rem;padding:12mm;box-shadow:0 2px 12px rgba(0,0,0,.2);font-family:var(--font-text)}
-  .sheet h2{font-size:2.2rem;color:#2a1d15}.sheet h3{font:700 1rem var(--font-text);margin:1rem 0 .3rem;color:#e0701f}
+  .ov{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:100;display:none;align-items:center;justify-content:center;padding:1rem}.ov.on{display:flex}
+  .ov .card{width:100%;max-width:560px;max-height:92vh;overflow:auto;margin:0}
+  #toast{position:fixed;bottom:1.2rem;left:50%;transform:translateX(-50%) translateY(120%);background:#17100b;color:#f1e4c8;padding:.7rem 1.1rem;border-radius:.8rem;z-index:200;transition:transform .25s;font-size:.88rem;max-width:90vw}
+  #toast.on{transform:translateX(-50%)}
+  .sheet{background:#fff;color:#222;width:210mm;max-width:100%;margin:0 auto 1rem;padding:12mm;box-shadow:0 2px 12px rgba(0,0,0,.2)}
+  .sheet h2{font-size:2.2rem;color:#2a1d15}.sheet h3{font:700 1rem var(--font-text);margin:1rem 0 .3rem;color:var(--primary-dark)}
   .sheet ol{padding-left:1.2rem;margin:.3rem 0}.sheet li{margin:.25rem 0;font-size:.92rem}
   .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:6mm}
-  .gcard{border:1.5px dashed #999;border-radius:4mm;padding:5mm;display:flex;gap:4mm;align-items:center;background:#fbf3e2;color:#2a1d15}
-  .gcard .qr{width:34mm;height:34mm;flex:none;background:#fff;padding:1.5mm}
+  .gcard{border:1.5px dashed #999;border-radius:4mm;padding:5mm;display:flex;gap:4mm;align-items:center;background:#fbf3e2;color:#2a1d15;text-align:left;font-family:var(--font-text)}
+  .gcard.click{cursor:pointer}.gcard.click:hover{outline:2px solid var(--primary)}
+  .gcard .qr{width:30mm;height:30mm;flex:none;background:#fff;padding:1.5mm}
   .gcard h4{font:700 1.5rem var(--font-display);margin:0;line-height:1}
-  .gcard .code{font:700 1rem ui-monospace,Menlo,monospace;letter-spacing:.05em;margin:.3rem 0;background:#fff;padding:.2rem .4rem;border-radius:2mm;display:inline-block}
+  .gcard .code{font:700 .95rem ui-monospace,Menlo,monospace;margin:.3rem 0;background:#fff;padding:.2rem .4rem;border-radius:2mm;display:inline-block}
   .gcard small{display:block;font-size:.68rem;color:#6b5a48}
-  /* Téléphone */
-  .phones{display:flex;gap:1.5rem;flex-wrap:wrap;justify-content:center}
-  .phone{width:360px;height:640px;border-radius:2rem;border:8px solid #17100b;overflow:hidden;background:#1b1410;color:#f1e4c8;display:flex;flex-direction:column;justify-content:center;padding:1.5rem;gap:.8rem;text-align:center;position:relative}
-  .phone h1{font-size:2.6rem;color:#ff934f}
-  .phone input{text-align:center;font:700 1.3rem ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;background:#261c14;color:#f1e4c8;border:1.5px solid rgba(241,228,200,.25)}
-  .phone .btn{width:100%;justify-content:center}.phone .hint{font-size:.78rem;color:#b09d84}
-  .phone .cap{position:absolute;top:.5rem;left:0;right:0;font-size:.65rem;color:#6b5a48}
-  .tl{display:flex;gap:.4rem;align-items:center;justify-content:center;font:700 2rem var(--font-display);color:#ff934f}
+  .logo{height:30px;max-width:120px;object-fit:contain}
+  /* téléphone */
+  .pwrap{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;align-items:flex-start}
+  .phone{width:360px;height:640px;border-radius:2rem;border:8px solid #17100b;overflow:hidden;background:#1b1410;color:#f1e4c8;display:flex;flex-direction:column;position:relative;font-family:var(--font-text)}
+  .ps{display:none;flex:1;flex-direction:column;justify-content:center;padding:1.3rem;gap:.7rem;text-align:center;overflow:auto}.ps.on{display:flex}
+  .phone h1{font-size:2.5rem;color:var(--primary)}
+  .phone input{text-align:center;font:700 1.15rem ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;background:#261c14;color:#f1e4c8;border:1.5px solid rgba(241,228,200,.25)}
+  .phone input.team{font:600 1rem var(--font-text);letter-spacing:0;text-transform:none}
+  .phone .btn{width:100%;justify-content:center}.phone .hint{font-size:.78rem;color:#b09d84;margin:0}.phone .err{color:#ff8d9a;font-size:.85rem;margin:0}
+  .phone a{color:var(--primary);cursor:pointer;font-size:.8rem}
+  .ghead{display:flex;align-items:center;gap:.6rem;padding:.6rem .8rem;background:#17100b;flex:none}
+  .ghead b{font:700 1.4rem var(--font-display);color:var(--primary)}.ghead .tm{margin-left:auto;font:700 .95rem ui-monospace,Menlo,monospace;background:#261c14;padding:.25rem .55rem;border-radius:.6rem}
+  .ghead .tm.low{background:var(--primary);color:#2a1d15}
+  .gbody{flex:1;padding:1rem;text-align:left;overflow:auto}
+  .gbody .st{background:#261c14;border-radius:1rem;padding:.9rem;margin-bottom:.7rem}
+  .gnav{display:grid;grid-template-columns:repeat(5,1fr);background:#17100b;flex:none}.gnav span{padding:.6rem 0;font-size:.62rem;text-align:center;color:#b09d84}
+  .demo{width:300px;display:flex;flex-direction:column;gap:.5rem}.demo h3{margin:0}.demo .btn{justify-content:center}
+  .demo small{color:var(--muted)}
+  .gw{max-width:760px;margin:0 auto}
 </style>
 </head>
 <body>
-<div class="mock-tabs" id="tabs">
-  <button data-v="list" class="on">1 · Codes (lots)</button>
-  <button data-v="new">2 · Nouveau lot</button>
-  <button data-v="lot">3 · Détail d'un lot + dépannage</button>
-  <button data-v="kit">4 · Kit imprimable</button>
-  <button data-v="player">5 · Côté joueur</button>
-  <button data-v="guide">6 · Guide de solution (lecture)</button>
-  <button data-v="brand">7 · Marque</button>
-  <span class="note">Maquette statique — rien n'est enregistré</span>
+<div class="top">
+  <button data-mode="admin" class="on">🖥 Back-office</button>
+  <button data-mode="player">📱 Joueur (téléphone)</button>
+  <button data-mode="guide">📖 Guide de solution public</button>
+  <span class="sp">Maquette interactive — données fictives</span>
+  <button id="reset">↺ Réinitialiser</button>
 </div>
 
-<!-- ============ 1 · LISTE ============ -->
-<div class="view on" id="v-list">
-<div class="app-shell">
+<!-- ================= BACK-OFFICE ================= -->
+<div id="admin" class="app-shell on">
   <aside class="side">
-    <div class="brand"><b style="font-size:1.45rem">Phoenix</b></div>
-    <a class="nv" href="#">▶ Parties</a>
-    <a class="nv" href="#">🗺 Scénarios</a>
-    <a class="nv on" href="#">🎟 Codes</a>
-    <a class="nv" href="#">🎨 Marque</a>
+    <div class="brand"><span id="sideLogo" style="font-size:1.6rem">🔥</span><div><b data-brand-short>Phoenix</b><small>Animateur</small></div></div>
+    <button class="nv" data-nav="stub">▶ Parties</button>
+    <button class="nv" data-nav="stub">🗺 Scénarios</button>
+    <button class="nv on" data-nav="codes">🎟 Codes</button>
+    <button class="nv" data-nav="brand">🎨 Marque</button>
     <div class="side-spacer"></div>
-    <a class="nv dim" href="#">Déconnexion</a>
+    <button class="nv dim" data-nav="stub">Déconnexion</button>
   </aside>
   <div class="app-main"><main>
-    <div class="anno"><b>Nouvelle entrée de menu « Codes ».</b> Vue d'ensemble des lots commerciaux : chaque ligne est un lot (un scénario, une durée, une quantité). Le bouton « Nouveau lot » ouvre le formulaire (écran 2).</div>
+
+  <!-- liste -->
+  <section class="scr on" id="s-codes">
     <div class="page-head"><h1>Codes de jeu</h1><div style="margin-left:auto" class="row">
-      <input type="text" placeholder="Rechercher un code…" style="width:220px">
-      <button class="btn btn-primary">+ Nouveau lot</button></div></div>
-    <div class="kpis">
-      <div class="kpi"><span class="muted">Codes générés</span><b>480</b></div>
-      <div class="kpi"><span class="muted">Inutilisés</span><b>312</b></div>
-      <div class="kpi"><span class="muted">En cours</span><b style="color:var(--success-text)">27</b></div>
-      <div class="kpi"><span class="muted">Terminés / expirés</span><b>141</b></div>
-    </div>
-    <div class="card"><table class="t">
-      <tr><th>Lot</th><th>Scénario</th><th>Durée</th><th>Équipes/code</th><th>Utilisation</th><th>Valide jusqu'au</th><th></th></tr>
-      <tr><td><b>Salon Noël 2026</b><br><span class="muted">créé le 02/12/2026</span></td><td>Hamlet</td><td>24 h</td><td>1</td><td><div class="bar"><i style="width:34%"></i></div><span class="muted">34 / 100</span></td><td>31/12/2027</td><td><button class="btn btn-sm btn-secondary">Ouvrir</button></td></tr>
-      <tr><td><b>Odoo — boutique</b><br><span class="muted">créé le 20/11/2026</span></td><td>Maison</td><td>48 h</td><td>4</td><td><div class="bar"><i style="width:61%"></i></div><span class="muted">61 / 100</span></td><td>—</td><td><button class="btn btn-sm btn-secondary">Ouvrir</button></td></tr>
-      <tr><td><b>Entreprise — test client</b><br><span class="muted">créé le 05/11/2026</span></td><td>Entreprise</td><td>7 j</td><td>1</td><td><div class="bar"><i style="width:80%"></i></div><span class="muted">8 / 10</span></td><td>—</td><td><button class="btn btn-sm btn-secondary">Ouvrir</button></td></tr>
-    </table></div>
+      <input type="text" id="search" placeholder="Rechercher un code…" style="width:220px">
+      <button class="btn btn-primary" id="newLot">+ Nouveau lot</button></div></div>
+    <div id="searchRes" class="card" hidden></div>
+    <div class="kpis" id="kpis"></div>
+    <div class="card tw"><table class="t" id="lotsTable"></table></div>
+  </section>
+
+  <!-- détail lot -->
+  <section class="scr" id="s-lot">
+    <div class="page-head"><div><div class="crumb"><a href="#" data-nav="codes" style="color:inherit">Codes</a> › Lots</div><h1 id="lotTitle"></h1></div>
+      <div style="margin-left:auto" class="row"><button class="btn btn-secondary" id="csv">⬇ CSV (Odoo)</button><button class="btn btn-secondary" id="toKit">🖨 Kit imprimable</button></div></div>
+    <div class="row muted" id="lotMeta" style="margin-bottom:1rem"></div>
+    <div class="row" id="filters" style="margin-bottom:.75rem"></div>
+    <div class="card tw" style="min-height:260px"><table class="t" id="codesTable"></table></div>
+    <p class="muted" id="lotNote"></p>
+  </section>
+
+  <!-- kit -->
+  <section class="scr" id="s-kit">
+    <div class="page-head"><div><div class="crumb"><a href="#" data-nav="lot" style="color:inherit">‹ Retour au lot</a></div><h1>Kit imprimable</h1></div></div>
+    <div class="row" style="justify-content:center;margin-bottom:1rem"><button class="btn btn-primary" id="print">🖨 Imprimer / PDF</button>
+      <label class="row"><input type="checkbox" checked data-kit="k1" style="width:auto"> Fiche de mise en place</label>
+      <label class="row"><input type="checkbox" checked data-kit="k2" style="width:auto"> QR d'étapes</label>
+      <label class="row"><input type="checkbox" checked data-kit="k3" style="width:auto"> Cartes-code</label></div>
+    <div class="sheet" id="k1"></div>
+    <div class="sheet" id="k2"><h2>QR d'étapes</h2><p class="muted" style="color:#777">Un QR par étape, à découper et poser aux emplacements indiqués dans la fiche.</p><div class="cards" id="stepQr"></div></div>
+    <div class="sheet" id="k3"><h2>Cartes-code</h2><p class="muted" style="color:#777">💡 Dans la maquette : cliquez une carte pour simuler le scan côté joueur.</p><div class="cards" id="cards"></div></div>
+  </section>
+
+  <!-- marque -->
+  <section class="scr" id="s-brand">
+    <div class="page-head"><h1>Marque</h1><div style="margin-left:auto" class="row"><button class="btn btn-ghost" id="brandReset">Rétablir Phoenix</button><button class="btn btn-primary" id="brandSave">Enregistrer</button></div></div>
+    <p class="muted">Les changements s'appliquent en direct à <b>toute la maquette</b> (menu, boutons, téléphone, cartes).</p>
+    <div class="split"><div class="card"><div class="form-grid">
+      <label class="span-2">Nom de l'application<input type="text" id="b-name" value="Les Enquêtes du Phoenix"></label>
+      <label>Logo<input type="file" id="b-logo" accept="image/*"></label>
+      <label>Icône PWA<input type="file" accept="image/*"></label>
+      <label>Couleur principale<input type="color" id="b-primary" value="#ff934f" style="height:42px;padding:2px"></label>
+      <label>Couleur secondaire<input type="color" id="b-second" value="#4b967d" style="height:42px;padding:2px"></label>
+      <label>Fond / cuir<input type="color" id="b-cuir" value="#2a1d15" style="height:42px;padding:2px"></label>
+      <label>Police des titres<select id="b-fd"><option>Amatic SC</option><option>Playfair Display</option><option>Bebas Neue</option></select></label>
+      <label>Police du texte<select id="b-ft"><option>Figtree</option><option>Inter</option><option>Lato</option></select></label>
+      <label class="span-2">Site imprimé sur les cartes<input type="text" id="b-site" value="jouer.ranchduphoenix.be"></label>
+      <label class="span-2">Email de support<input type="text" value="support@ranchduphoenix.be"></label>
+    </div></div>
+    <div>
+      <div class="card"><h3>Aperçu admin</h3><div style="display:flex;border-radius:.8rem;overflow:hidden;border:1px solid var(--border)"><div style="background:var(--cuir);color:#f1e4c8;padding:.8rem;width:120px;font:700 1.3rem var(--font-display)"><span data-brand-short>Phoenix</span><br><span style="font:600 .7rem var(--font-text);color:var(--primary)">▶ Parties</span></div><div style="padding:.8rem;flex:1"><b style="font:700 1.5rem var(--font-display)">Parties</b><br><button class="btn btn-sm btn-primary">Action</button> <span class="badge active">Actif</span></div></div></div>
+      <div class="card"><h3>Aperçu carte-code</h3><div id="brandCard"></div></div>
+      <button class="btn btn-secondary" data-mode="player">Voir côté joueur →</button>
+    </div></div>
+  </section>
+
   </main></div>
+</div>
+
+<!-- ================= JOUEUR ================= -->
+<div id="player" class="stage">
+ <div class="pwrap">
+  <div class="phone">
+   <div class="ps on" id="p-home"><div id="pLogo"></div><h1 data-brand-name>Les Enquêtes du Phoenix</h1><p class="hint">Entrez le code de votre carte</p>
+     <input type="text" id="pCode" placeholder="XXX-XXXX-XXXX"><input class="team" type="text" id="pTeam" placeholder="Nom de votre équipe">
+     <p class="err" id="pErr" hidden></p><button class="btn btn-primary" id="pGo">Continuer</button><a id="pHelp">Besoin d'aide ?</a></div>
+   <div class="ps" id="p-confirm"><h1>Prêt ?</h1><p>Scénario <b id="cScn"></b><br>Durée : <b id="cDur"></b> dès maintenant</p>
+     <p class="hint">Le chrono ne peut pas être arrêté. Vous pourrez vous reconnecter avec ce code et le même nom d'équipe.</p>
+     <button class="btn btn-primary" id="pStart">Oui, démarrer</button><button class="btn btn-ghost" id="pBack" style="color:#f1e4c8">Plus tard</button></div>
+   <div class="ps" id="p-game" style="justify-content:flex-start;padding:0;gap:0;text-align:left">
+     <div class="ghead"><b data-brand-short>Phoenix</b><span class="tm" id="pTimer">--</span></div>
+     <div class="gbody"><div class="st"><b>Étape 2 — Le salon</b><p class="hint" style="margin-top:.4rem">Une lampe éclaire un coin de la pièce. Quelque chose est collé dessous… Scannez le QR trouvé pour avancer.</p></div>
+       <div class="st"><b>Indices</b><p class="hint" style="margin-top:.4rem" id="pHint">Regardez du côté de la fenêtre.</p></div>
+       <p class="hint" style="text-align:center"><a id="pHelp2">Besoin d'aide ?</a></p></div>
+     <div class="gnav"><span>📍<br>Lieux</span><span>🎒<br>Sac</span><span>📷<br>Scan</span><span>💡<br>Indices</span><span>🗺<br>Carte</span></div></div>
+   <div class="ps" id="p-end"><h1 id="eTitle"></h1><p id="eText"></p><button class="btn btn-secondary" id="toGuide">Voir le guide de solution</button><button class="btn btn-ghost" id="eBack" style="color:#f1e4c8">Retour à l'accueil</button></div>
+  </div>
+  <div class="demo card">
+    <h3>Tester les cas</h3><small>Remplissent le code, puis cliquez « Continuer ».</small>
+    <button class="btn btn-sm btn-secondary" data-try="valid">✅ Code valide (inutilisé)</button>
+    <button class="btn btn-sm btn-secondary" data-try="resume">🔁 Reprise (même équipe)</button>
+    <button class="btn btn-sm btn-secondary" data-try="used">⛔ Déjà utilisé (autre équipe)</button>
+    <button class="btn btn-sm btn-secondary" data-try="expired">⌛ Code expiré</button>
+    <button class="btn btn-sm btn-secondary" data-try="revoked">🚫 Code révoqué</button>
+    <button class="btn btn-sm btn-secondary" data-try="unknown">❓ Code inconnu</button>
+    <hr style="width:100%;border:0;border-top:1px solid var(--border)">
+    <h3>En partie</h3>
+    <button class="btn btn-sm btn-ghost" id="sim1h">⏱ Simuler : reste 1 h</button>
+    <button class="btn btn-sm btn-ghost" id="sim30">🔓 Simuler : 30 min de jeu écoulées</button>
+    <button class="btn btn-sm btn-ghost" id="simEnd">⌛ Simuler : temps écoulé</button>
+    <button class="btn btn-sm btn-ghost" id="simWin">🏁 Terminer l'enquête</button>
+    <small>Puis retournez au back-office : le statut du code a changé.</small>
+  </div>
+ </div>
+</div>
+
+<!-- ================= GUIDE ================= -->
+<div id="guide" class="stage"><div class="gw card">
+  <div class="row"><h2 style="margin:0">Guide de résolution — <span id="gScn">Hamlet</span></h2><span class="badge" style="margin-left:auto">Lecture seule</span></div>
+  <p class="muted">Accès lié au code <code class="c" id="gCode">HAM-7K4M-QX9D</code> · expire avec lui.</p>
+  <div class="anno" id="gLock" style="background:var(--alert-bg);border:1px dashed var(--alert-border);border-radius:.8rem;padding:.6rem .9rem;font-size:.85rem"></div>
+  <div id="gSteps"></div>
+  <div class="row" style="margin-top:1rem"><button class="btn btn-ghost" data-mode="player">‹ Retour au jeu</button></div>
 </div></div>
 
-<!-- ============ 2 · NOUVEAU LOT ============ -->
-<div class="view" id="v-new"><main>
-  <div class="anno">Fenêtre « Nouveau lot ». Le bouton final génère les codes et propose directement le <b>CSV</b> (pour import dans Odoo) et le <b>kit imprimable</b> (écran 4).</div>
-  <div class="card modal">
-    <h2>Nouveau lot de codes</h2>
-    <div class="form-grid">
-      <label class="span-2">Nom du lot<input type="text" value="Boutique Odoo — Hamlet"></label>
-      <label>Scénario<select><option>Hamlet</option><option>Maison</option><option>Entreprise</option><option>Campus</option></select></label>
-      <label>Quantité<input type="number" value="100"></label>
-      <label>Préfixe du code<input type="text" value="HAM"><small class="muted">→ HAM-7K4M-QX9D</small></label>
-      <label>Durée de jeu max (après 1ère connexion)<select><option>24 heures</option><option>48 heures</option><option>7 jours</option><option>Personnalisée…</option></select></label>
-      <label>Équipes par code<input type="number" value="1"><small class="muted">1 = usage unique strict</small></label>
-      <label>À activer avant le<input type="text" value="31/12/2027"><small class="muted">vide = sans limite</small></label>
-      <label class="span-2">Référence Odoo (optionnel)<input type="text" placeholder="ex. produit HAM-PRINT"></label>
-    </div>
-    <p class="muted">Le compte à rebours démarre à la première connexion, pas à la génération ni à la vente.</p>
-    <div class="row" style="justify-content:flex-end"><button class="btn btn-ghost">Annuler</button><button class="btn btn-primary">Générer 100 codes</button></div>
+<!-- modales -->
+<div class="ov" id="ov-new"><div class="card"><h2>Nouveau lot de codes</h2>
+  <div class="form-grid">
+    <label class="span-2">Nom du lot<input type="text" id="n-name" value="Boutique Odoo — Maison"></label>
+    <label>Scénario<select id="n-scn"><option>Hamlet</option><option selected>Maison</option><option>Entreprise</option><option>Campus</option></select></label>
+    <label>Quantité<input type="number" id="n-qty" value="50" min="1" max="2000"></label>
+    <label>Préfixe<input type="text" id="n-pre" value="MAI" maxlength="4"></label>
+    <label>Durée max après 1ère connexion<select id="n-dur"><option value="24">24 heures</option><option value="48">48 heures</option><option value="168">7 jours</option></select></label>
+    <label>Équipes par code<input type="number" id="n-teams" value="1" min="1"><small class="muted">1 = usage unique strict</small></label>
+    <label>À activer avant le<input type="text" id="n-exp" value="31/12/2027"></label>
+    <label class="span-2">Référence Odoo (optionnel)<input type="text" placeholder="ex. produit MAI-PRINT"></label>
   </div>
-</main></div>
+  <p class="muted">Le compte à rebours démarre à la 1ère connexion, pas à la génération ni à la vente.</p>
+  <div class="row" style="justify-content:flex-end"><button class="btn btn-ghost" data-close>Annuler</button><button class="btn btn-primary" id="n-ok">Générer</button></div></div></div>
+<div class="ov" id="ov-confirm"><div class="card"><h2 id="cf-t"></h2><p id="cf-p"></p><div class="row" style="justify-content:flex-end"><button class="btn btn-ghost" data-close>Annuler</button><button class="btn btn-danger" id="cf-ok">Confirmer</button></div></div></div>
+<div class="ov" id="ov-qr"><div class="card" style="text-align:center;max-width:360px"><h2>Lien de reprise</h2><div id="qrBox" style="width:200px;margin:0 auto"></div><p class="muted">Scanner avec le nouveau téléphone pour reprendre la partie de <b id="qrTeam"></b>.</p><button class="btn btn-secondary" data-close>Fermer</button></div></div>
+<div id="toast"></div>
 
-<!-- ============ 3 · DETAIL LOT ============ -->
-<div class="view" id="v-lot"><main>
-  <div class="anno">Détail d'un lot. Menu <b>« ⋯ »</b> par code (survolez-le) = outils de <b>dépannage</b> sans animateur : prolonger, rouvrir, réinitialiser, remplacer le code, ouvrir la partie en direct (vue d'équipe existante) ou débloquer une étape.</div>
-  <div class="page-head"><div><div class="crumb">Codes › Lots</div><h1>Boutique Odoo — Hamlet</h1></div>
-    <div style="margin-left:auto" class="row"><button class="btn btn-secondary">⬇ CSV (Odoo)</button><button class="btn btn-secondary">🖨 Kit imprimable</button><button class="btn btn-ghost">Modifier le lot</button></div></div>
-  <div class="row muted" style="margin-bottom:1rem"><span>Scénario : <b>Hamlet</b></span><span>·</span><span>Durée : <b>24 h</b></span><span>·</span><span>1 équipe / code</span><span>·</span><span>Activer avant le 31/12/2027</span></div>
-  <div class="row" style="margin-bottom:.75rem">
-    <button class="btn btn-sm btn-primary">Tous (100)</button><button class="btn btn-sm btn-ghost">Inutilisés (66)</button><button class="btn btn-sm btn-ghost">En cours (6)</button><button class="btn btn-sm btn-ghost">Terminés (26)</button><button class="btn btn-sm btn-ghost">Expirés (2)</button>
-  </div>
-  <div class="card"><table class="t">
-    <tr><th>Code</th><th>Statut</th><th>Équipe</th><th>Activé le</th><th>Temps restant</th><th>Progression</th><th></th></tr>
-    <tr><td><code class="c">HAM-7K4M-QX9D</code></td><td><span class="badge active">En cours</span></td><td>Les Corbeaux</td><td>08/12 19:42</td><td>21 h 10</td><td><div class="bar"><i style="width:45%"></i></div></td>
-      <td><div class="menu"><button class="btn btn-sm btn-secondary">⋯</button><div class="pop">
-        <button>Voir la partie en direct<small>Ouvre la vue d'équipe (étapes, indices, chat)</small></button>
-        <button>Prolonger de… <small>+1 h, +6 h, +24 h</small></button>
-        <button>Débloquer l'étape en cours<small>Valide l'étape à la place de l'équipe</small></button>
-        <button>Envoyer un message<small>Apparaît dans le chat du joueur</small></button>
-        <button>Lien de reprise / QR<small>Pour changer de téléphone</small></button>
-        <button class="d">Réinitialiser la progression</button>
-        <button class="d">Révoquer le code</button></div></div></td></tr>
-    <tr><td><code class="c">HAM-3FQ8-L2VR</code></td><td><span class="badge timeout">Expire dans 1 h</span></td><td>Team Pépin</td><td>07/12 20:15</td><td>0 h 58</td><td><div class="bar"><i style="width:88%"></i></div></td><td><button class="btn btn-sm btn-secondary">⋯</button></td></tr>
-    <tr><td><code class="c">HAM-9XWD-52HC</code></td><td><span class="badge closed">Expiré</span></td><td>Les Zèbres</td><td>05/12 14:00</td><td>—</td><td><div class="bar"><i style="width:62%"></i></div></td><td><button class="btn btn-sm btn-secondary">Rouvrir +24 h</button></td></tr>
-    <tr><td><code class="c">HAM-B2NT-8MKE</code></td><td><span class="badge">Terminé</span></td><td>Famille Dupont</td><td>03/12 10:30</td><td>—</td><td><div class="bar"><i style="width:100%"></i></div></td><td><button class="btn btn-sm btn-secondary">⋯</button></td></tr>
-    <tr><td><code class="c">HAM-ZR6P-4JTA</code></td><td><span class="badge unused">Inutilisé</span></td><td>—</td><td>—</td><td>24 h (au 1er usage)</td><td>—</td><td><button class="btn btn-sm btn-secondary">⋯</button></td></tr>
-    <tr><td><code class="c">HAM-K8DV-1CYW</code></td><td><span class="badge revoked">Révoqué</span></td><td>—</td><td>—</td><td>—</td><td>—</td><td><button class="btn btn-sm btn-secondary">Rétablir</button></td></tr>
-  </table></div>
-</main></div>
-
-<!-- ============ 4 · KIT ============ -->
-<div class="view" id="v-kit"><main>
-  <div class="anno"><b>Kit imprimable (PDF / impression navigateur)</b>, généré à partir du lot : (A) <b>fiche de mise en place</b> propre au scénario (où poser chaque QR, dans quel ordre, matériel), tirée du contenu du scénario ; (B) <b>planche de cartes-code</b> à découper (QR de lancement + code en clair) ; (C) QR d'étapes existants du scénario.</div>
-  <div class="row" style="justify-content:center;margin-bottom:1rem"><button class="btn btn-primary">🖨 Imprimer / Enregistrer en PDF</button><label class="row"><input type="checkbox" checked style="width:auto"> Fiche de mise en place</label><label class="row"><input type="checkbox" checked style="width:auto"> QR d'étapes</label><label class="row"><input type="checkbox" checked style="width:auto"> Cartes-code</label></div>
-
-  <div class="sheet"><h2>Hamlet — Guide de mise en place</h2>
-    <p>Durée de jeu : <b>24 h</b> à partir de la première connexion · 1 équipe · ≈ 1 h 30 de jeu · 6 lieux, 12 QR à poser</p>
-    <h3>Avant de commencer</h3>
-    <ol><li>Imprimez les pages « QR d'étapes » et découpez-les.</li><li>Munissez-vous d'un smartphone par équipe avec connexion internet.</li><li>Ne lancez le jeu qu'une fois les QR posés : le temps démarre à la saisie du code.</li></ol>
-    <h3>Où poser les QR</h3>
-    <ol><li><b>Étape 1 — L'entrée</b> : sur la porte d'entrée, hauteur des yeux.</li><li><b>Étape 2 — Le salon</b> : sous la lampe, côté fenêtre.</li><li><b>Étape 3 — La cuisine</b> : à l'intérieur du placard près de l'évier.</li><li><b>Étape 4 — Le jardin</b> : collé sur la boîte aux lettres.</li></ol>
-    <h3>Matériel annexe</h3><ol><li>1 cadenas à 4 chiffres (code fourni dans le guide organisateur).</li><li>Une enveloppe pour la carte du trésor (page 4).</li></ol>
-    <p class="muted" style="color:#777">Un problème ? Rendez-vous sur <b>phoenix…/aide</b> ou écrivez à support@…</p>
-  </div>
-
-  <div class="sheet"><h2>Cartes-code — Lot « Boutique Odoo — Hamlet »</h2>
-    <div class="cards" id="cards"></div></div>
-</main></div>
-
-<!-- ============ 5 · JOUEUR ============ -->
-<div class="view" id="v-player"><main>
-  <div class="anno">Côté joueur (360 px). Le <b>QR de la carte-code</b> ouvre directement le jeu avec le code pré-rempli ; sinon saisie manuelle. Après le démarrage : bandeau de temps restant dans l'en-tête du jeu, puis écran de fin à l'expiration.</div>
-  <div class="phones">
-    <div class="phone"><span class="cap">Accueil — saisie du code</span>
-      <h1>Les Enquêtes du Phoenix</h1><p class="hint">Entrez le code de votre carte</p>
-      <input type="text" value="HAM-7K4M-QX9D"><input type="text" placeholder="Nom de votre équipe" style="text-transform:none;font:600 1rem var(--font-text);letter-spacing:0">
-      <button class="btn btn-primary">Lancer l'enquête</button>
-      <p class="hint">⚠ Le chrono de 24 h démarre maintenant et ne peut pas être arrêté.</p></div>
-    <div class="phone"><span class="cap">Confirmation avant 1ère activation</span>
-      <h1>Prêt ?</h1><p>Scénario <b>Hamlet</b><br>Durée : <b>24 h</b> dès maintenant</p>
-      <p class="hint">Vous pourrez vous reconnecter avec ce même code et le même nom d'équipe jusqu'à la fin du temps imparti.</p>
-      <button class="btn btn-primary">Oui, démarrer</button><button class="btn btn-ghost" style="color:#f1e4c8">Plus tard</button></div>
-    <div class="phone"><span class="cap">Code expiré / invalide</span>
-      <h1>Session terminée</h1><p>Le temps de jeu de ce code (24 h) est écoulé.</p>
-      <p class="hint">Un souci technique ? Contactez le support en indiquant votre code.</p>
-      <button class="btn btn-secondary">Voir la solution</button>
-      <p class="hint">Autres messages : « Code inconnu », « Code déjà utilisé », « Code à activer avant le 31/12/2027 ».</p></div>
-  </div>
-  <div class="anno" style="margin-top:1.5rem">En jeu : un petit minuteur discret dans l'en-tête existant (<code class="c">#timer</code>) devient <b>« Reste 21 h 10 »</b>, et passe en orange sous 1 h.</div>
-</main></div>
-
-<!-- ============ 6 · GUIDE ============ -->
-<div class="view" id="v-guide"><main>
-  <div class="anno">Accès <b>lecture seule</b> au guide de résolution, sans mot de passe admin. Deux options à confirmer : (a) <b>lien secret par lot/par code</b> à mettre sur la carte (« bloqué ? voir l'aide »), (b) déblocage progressif : un indice à la fois, solution complète seulement après N minutes ou à la fin. Ci-dessous : la page publique.</div>
-  <div class="card modal" style="max-width:720px">
-    <div class="row"><h2 style="margin:0">Guide de résolution — Hamlet</h2><span class="badge" style="margin-left:auto">Lecture seule</span></div>
-    <p class="muted">Accès avec votre code <code class="c">HAM-7K4M-QX9D</code></p>
-    <details open class="card" style="margin:.5rem 0"><summary><b>Étape 1 — L'entrée</b></summary>
-      <p><b>Indice 1 :</b> <span class="muted">Regardez ce qui est gravé sur la plaque.</span></p>
-      <p><b>Indice 2 :</b> <button class="btn btn-sm btn-ghost">Afficher</button></p>
-      <p><b>Solution :</b> <button class="btn btn-sm btn-ghost">Révéler la solution</button></p></details>
-    <details class="card" style="margin:.5rem 0"><summary><b>Étape 2 — Le salon</b></summary></details>
-    <details class="card" style="margin:.5rem 0"><summary><b>Étape 3 — La cuisine</b></summary></details>
-    <p class="muted">Ce guide est lié à votre code et expire avec lui.</p>
-  </div>
-</main></div>
-
-
-<!-- ============ 7 · MARQUE ============ -->
-<div class="view" id="v-brand"><main>
-  <div class="anno"><b>Nouvelle entrée « Marque »</b> (réglages propres à chaque déploiement, stockés en base). L'aperçu à droite se met à jour en direct ; les variantes claire/sombre sont dérivées des couleurs choisies.</div>
-  <div class="page-head"><h1>Marque</h1><div style="margin-left:auto" class="row"><button class="btn btn-ghost">Rétablir Phoenix</button><button class="btn btn-primary">Enregistrer</button></div></div>
-  <div class="split">
-    <div class="card">
-      <div class="form-grid">
-        <label class="span-2">Nom de l'application<input type="text" value="Les Enquêtes du Phoenix"></label>
-        <label>Logo (clair)<input type="file"><small class="muted">SVG ou PNG, fond transparent</small></label>
-        <label>Logo (sombre, optionnel)<input type="file"></label>
-        <label>Icône de l'app (PWA)<input type="file"><small class="muted">512×512, carré</small></label>
-        <label>Couleur principale<input type="text" value="#FF934F"></label>
-        <label>Couleur secondaire<input type="text" value="#4B967D"></label>
-        <label>Fond / cuir<input type="text" value="#2A1D15"></label>
-        <label>Police des titres<select><option>Amatic SC</option><option>Playfair Display</option><option>Bebas Neue</option><option>Téléverser un fichier…</option></select></label>
-        <label>Police du texte<select><option>Figtree</option><option>Inter</option><option>Lato</option><option>Téléverser un fichier…</option></select></label>
-        <label class="span-2">Site web imprimé sur les cartes<input type="text" value="https://jouer.exemple.com"></label>
-        <label class="span-2">Email de support<input type="text" value="support@exemple.com"></label>
-      </div>
-      <p class="muted">Les polices téléversées sont servies par l'app elle-même (aucun appel à Google côté joueur).</p>
-    </div>
-    <div>
-      <div class="card"><h3>Aperçu admin</h3>
-        <div style="display:flex;border-radius:.8rem;overflow:hidden;border:1px solid var(--border)"><div style="background:#2a1d15;color:#f1e4c8;padding:.8rem;width:110px;font:700 1.3rem var(--font-display)">Phoenix<br><span style="font:600 .7rem var(--font-text);color:#ff934f">▶ Parties</span></div><div style="padding:.8rem;flex:1"><b style="font:700 1.5rem var(--font-display)">Parties</b><br><button class="btn btn-sm btn-primary">Action</button> <span class="badge active">Actif</span></div></div></div>
-      <div class="card"><h3>Aperçu joueur</h3>
-        <div class="phone" style="width:100%;height:240px;border-width:5px;border-radius:1.2rem;padding:1rem"><h1 style="font-size:1.8rem">Les Enquêtes du Phoenix</h1><button class="btn btn-primary">Lancer l'enquête</button></div></div>
-      <div class="card"><h3>Aperçu carte-code</h3><div class="gcard"><div class="qr" style="background:repeating-conic-gradient(#000 0 25%,#fff 0 50%) 0 0/8px 8px"></div><div><h4>Les Enquêtes du Phoenix</h4><span class="code">HAM-7K4M-QX9D</span><small>jouer.exemple.com</small></div></div></div>
-    </div>
-  </div>
-</main></div>
 <script>
-document.getElementById('tabs').addEventListener('click',function(e){var b=e.target.closest('button[data-v]');if(!b)return;
-  document.querySelectorAll('.mock-tabs button').forEach(function(x){x.classList.toggle('on',x===b)});
-  document.querySelectorAll('.view').forEach(function(v){v.classList.toggle('on',v.id==='v-'+b.dataset.v)});scrollTo(0,0)});
-// faux QR (illustratif)
+/* ---------- utilitaires ---------- */
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function toast(m){var t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(function(){t.classList.remove('on')},2600)}
 function qr(seed){var n=25,s=seed,r=function(){s=(s*1103515245+12345)&0x7fffffff;return s/0x7fffffff},p='';
-  function f(x,y){return (x<7&&y<7)||(x>=n-7&&y<7)||(x<7&&y>=n-7)}
-  for(var y=0;y<n;y++)for(var x=0;x<n;x++){var on;
-    if(f(x,y)){var lx=x%(n-7>x?100:1),ax=x>=n-7?x-(n-7):x,ay=y>=n-7?y-(n-7):y;on=(ax==0||ax==6||ay==0||ay==6||(ax>=2&&ax<=4&&ay>=2&&ay<=4))}
-    else on=r()>.5;
+  for(var y=0;y<n;y++)for(var x=0;x<n;x++){var on,fx=(x<7&&y<7)||(x>=n-7&&y<7)||(x<7&&y>=n-7);
+    if(fx){var ax=x>=n-7?x-(n-7):x,ay=y>=n-7?y-(n-7):y;on=(ax==0||ax==6||ay==0||ay==6||(ax>=2&&ax<=4&&ay>=2&&ay<=4))}else on=r()>.5;
     if(on)p+='<rect x="'+x+'" y="'+y+'" width="1" height="1"/>'}
   return '<svg class="qr" viewBox="0 0 '+n+' '+n+'" shape-rendering="crispEdges" fill="#000">'+p+'</svg>'}
-var codes=['7K4M-QX9D','3FQ8-L2VR','9XWD-52HC','B2NT-8MKE','ZR6P-4JTA','K8DV-1CYW'];
-document.getElementById('cards').innerHTML=codes.map(function(c,i){return '<div class="gcard">'+qr(i*77+5)+'<div><h4>Les Enquêtes du Phoenix</h4><b>Hamlet</b><br><span class="code">HAM-'+c+'</span><small>Scannez pour lancer, ou entrez le code sur phoenix…/jouer</small><small>Valable 24 h après la 1ère connexion · à activer avant le 31/12/2027</small></div></div>'}).join('');
+function hh(h){if(h==null)return '—';var m=Math.round(h*60);return Math.floor(m/60)+' h '+('0'+(m%60)).slice(-2)}
+function rnd(n){var a='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',s='';for(var i=0;i<n;i++)s+=a[Math.floor(Math.random()*a.length)];return s}
+var SCN={
+  Hamlet:{steps:['L\'entrée — sur la porte d\'entrée, hauteur des yeux','Le salon — sous la lampe, côté fenêtre','La cuisine — dans le placard près de l\'évier','Le jardin — collé sur la boîte aux lettres'],mat:['1 cadenas à 4 chiffres','Une enveloppe pour la carte du trésor'],time:'1 h 30'},
+  Maison:{steps:['Le couloir — derrière le miroir','La chambre — sous l\'oreiller','La salle de bain — sur le flacon bleu'],mat:['1 lampe UV','1 petite boîte à fermer'],time:'1 h'},
+  Entreprise:{steps:['L\'accueil — sous le comptoir','La salle de réunion — au dos du tableau','Le bureau du directeur — dans le tiroir de gauche','La salle de pause — sur la machine à café','Le local archives — sur la dernière étagère'],mat:['1 cadenas à 3 chiffres','Papier et stylos'],time:'2 h'},
+  Campus:{steps:['Le hall — près de l\'escalier','La bibliothèque — rayon « sciences »','L\'amphithéâtre — sous le 1er siège'],mat:['Un smartphone par équipe'],time:'1 h 15'}
+};
+/* ---------- données ---------- */
+var S;
+function seed(){
+  function gen(pre,n,list){var o=list.slice();while(o.length<n)o.push({code:pre+'-'+rnd(4)+'-'+rnd(4),status:'unused'});return o}
+  S={sel:0,filter:'all',
+   lots:[
+    {name:'Salon Noël 2026',scn:'Hamlet',qty:100,dur:24,teams:1,pre:'HAM',exp:'31/12/2027',created:'02/12/2026',used:34,codes:[]},
+    {name:'Boutique Odoo — Hamlet',scn:'Hamlet',qty:100,dur:24,teams:1,pre:'HAM',exp:'31/12/2027',created:'20/11/2026',used:34,codes:gen('HAM',12,[
+      {code:'HAM-7K4M-QX9D',status:'active',team:'Les Corbeaux',act:'08/12 19:42',rem:21.17,prog:45},
+      {code:'HAM-3FQ8-L2VR',status:'active',team:'Team Pépin',act:'07/12 20:15',rem:.97,prog:88},
+      {code:'HAM-9XWD-52HC',status:'expired',team:'Les Zèbres',act:'05/12 14:00',prog:62},
+      {code:'HAM-B2NT-8MKE',status:'ended',team:'Famille Dupont',act:'03/12 10:30',prog:100},
+      {code:'HAM-ZR6P-4JTA',status:'unused'},{code:'HAM-K8DV-1CYW',status:'revoked'}])},
+    {name:'Entreprise — test client',scn:'Entreprise',qty:10,dur:168,teams:1,pre:'ENT',exp:'—',created:'05/11/2026',used:8,codes:[]}
+   ]};
+  S.lots[0].codes=gen('HAM',12,[{code:'HAM-5PLM-8RTE',status:'ended',team:'Les Lynx',act:'04/12 18:00',prog:100},{code:'HAM-2CWN-KV7A',status:'active',team:'Les Fous',act:'08/12 09:10',rem:13.5,prog:30}]);
+  S.lots[2].codes=gen('ENT',10,[{code:'ENT-4HJQ-6MBD',status:'ended',team:'Équipe RH',act:'20/11 10:00',prog:100}]);
+  S.game={lot:null,code:null,team:null,left:0,t:null,unlocked:false,won:false};
+}
+function allCodes(){var o=[];S.lots.forEach(function(l,i){l.codes.forEach(function(c){o.push({l:l,i:i,c:c})})});return o}
+function find(code){code=code.trim().toUpperCase();return allCodes().filter(function(x){return x.c.code===code})[0]}
+var LBL={unused:'Inutilisé',active:'En cours',expired:'Expiré',ended:'Terminé',revoked:'Révoqué'};
+function badge(c){if(c.status==='active'&&c.rem<1)return '<span class="badge timeout">Expire dans 1 h</span>';
+  return '<span class="badge '+(c.status==='active'?'active':c.status==='expired'?'closed':c.status==='unused'?'unused':c.status==='revoked'?'revoked':'')+'">'+LBL[c.status]+'</span>'}
+
+/* ---------- navigation ---------- */
+function mode(m){['admin','player','guide'].forEach(function(k){var e=$('#'+k);e.classList.toggle('on',k===m)});
+  $$('.top button[data-mode]').forEach(function(b){b.classList.toggle('on',b.dataset.mode===m)});
+  if(m==='admin')renderAll();if(m==='guide')renderGuide();scrollTo(0,0)}
+function go(s){if(s==='stub'){toast('Existant : non repris dans la maquette');return}
+  mode('admin');$$('.scr').forEach(function(e){e.classList.toggle('on',e.id==='s-'+s)});
+  $$('.nv[data-nav]').forEach(function(b){b.classList.toggle('on',b.dataset.nav===s||(s==='lot'||s==='kit')&&b.dataset.nav==='codes')});
+  renderAll();scrollTo(0,0)}
+document.addEventListener('click',function(e){
+  var m=e.target.closest('[data-mode]');if(m){mode(m.dataset.mode);return}
+  var n=e.target.closest('[data-nav]');if(n){e.preventDefault();go(n.dataset.nav);return}
+  if(e.target.closest('[data-close]')||e.target.classList.contains('ov'))$$('.ov').forEach(function(o){o.classList.remove('on')});
+});
+$('#reset').onclick=function(){clearInterval(S.game.t);seed();setPhone('home');go('codes');toast('Démo réinitialisée')};
+
+/* ---------- rendu admin ---------- */
+function renderAll(){renderLots();renderLot();renderKit();brandCard()}
+function renderLots(){
+  var tot=0,un=0,ac=0,fin=0;S.lots.forEach(function(l){tot+=l.qty;l.codes.forEach(function(c){if(c.status==='active')ac++;});});
+  var usedAll=S.lots.reduce(function(a,l){return a+l.used},0);un=tot-usedAll;fin=usedAll-ac;
+  $('#kpis').innerHTML='<div class="kpi"><span class="muted">Codes générés</span><b>'+tot+'</b></div><div class="kpi"><span class="muted">Inutilisés</span><b>'+un+'</b></div><div class="kpi"><span class="muted">En cours</span><b style="color:var(--success-text)">'+ac+'</b></div><div class="kpi"><span class="muted">Terminés / expirés</span><b>'+fin+'</b></div>';
+  $('#lotsTable').innerHTML='<tr><th>Lot</th><th>Scénario</th><th>Durée</th><th>Équipes/code</th><th>Utilisation</th><th>Activer avant</th><th></th></tr>'+S.lots.map(function(l,i){
+    return '<tr><td><b>'+l.name+'</b><br><span class="muted">créé le '+l.created+'</span></td><td>'+l.scn+'</td><td>'+(l.dur>=168?'7 j':l.dur+' h')+'</td><td>'+l.teams+'</td><td><div class="bar"><i style="width:'+Math.round(l.used/l.qty*100)+'%"></i></div><span class="muted">'+l.used+' / '+l.qty+'</span></td><td>'+l.exp+'</td><td><button class="btn btn-sm btn-secondary" data-open="'+i+'">Ouvrir</button></td></tr>'}).join('')}
+$('#lotsTable').addEventListener('click',function(e){var b=e.target.closest('[data-open]');if(b){S.sel=+b.dataset.open;S.filter='all';go('lot')}});
+$('#search').oninput=function(){var v=this.value.trim().toUpperCase(),r=$('#searchRes');if(v.length<3){r.hidden=true;return}
+  var f=allCodes().filter(function(x){return x.c.code.indexOf(v)>-1||(x.c.team||'').toUpperCase().indexOf(v)>-1}).slice(0,6);
+  r.hidden=false;r.innerHTML=f.length?f.map(function(x){return '<div class="row" style="padding:.3rem 0"><code class="c">'+x.c.code+'</code>'+badge(x.c)+'<span class="muted">'+(x.c.team||'')+' · '+x.l.name+'</span><button class="btn btn-sm btn-ghost" style="margin-left:auto" data-open="'+x.i+'">Ouvrir le lot</button></div>'}).join(''):'<span class="muted">Aucun résultat</span>'};
+$('#searchRes').addEventListener('click',function(e){var b=e.target.closest('[data-open]');if(b){S.sel=+b.dataset.open;go('lot')}});
+
+function renderLot(){var l=S.lots[S.sel];if(!l)return;
+  $('#lotTitle').textContent=l.name;
+  $('#lotMeta').innerHTML='<span>Scénario : <b>'+l.scn+'</b></span><span>·</span><span>Durée : <b>'+(l.dur>=168?'7 jours':l.dur+' h')+'</b></span><span>·</span><span>'+l.teams+' équipe(s) / code</span><span>·</span><span>Activer avant le '+l.exp+'</span>';
+  var f=[['all','Tous'],['unused','Inutilisés'],['active','En cours'],['ended','Terminés'],['expired','Expirés'],['revoked','Révoqués']];
+  $('#filters').innerHTML=f.map(function(x){var n=x[0]==='all'?l.codes.length:l.codes.filter(function(c){return c.status===x[0]}).length;return '<button class="btn btn-sm '+(S.filter===x[0]?'btn-primary':'btn-ghost')+'" data-f="'+x[0]+'">'+x[1]+' ('+n+')</button>'}).join('');
+  var rows=l.codes.filter(function(c){return S.filter==='all'||c.status===S.filter});
+  $('#codesTable').innerHTML='<tr><th>Code</th><th>Statut</th><th>Équipe</th><th>Activé le</th><th>Temps restant</th><th>Progression</th><th></th></tr>'+(rows.map(function(c){
+    var i=l.codes.indexOf(c),act='';
+    if(c.status==='expired')act='<button class="btn btn-sm btn-secondary" data-a="reopen" data-i="'+i+'">Rouvrir +24 h</button>';
+    else if(c.status==='revoked')act='<button class="btn btn-sm btn-secondary" data-a="restore" data-i="'+i+'">Rétablir</button>';
+    else act='<div class="menu"><button class="btn btn-sm btn-secondary">⋯</button><div class="pop">'+
+      (c.status==='active'?'<button data-a="live" data-i="'+i+'">Voir la partie en direct<small>Ouvre la vue d\'équipe existante</small></button><div class="inl"><button class="btn btn-sm btn-ghost" data-a="ext" data-h="1" data-i="'+i+'">+1 h</button><button class="btn btn-sm btn-ghost" data-a="ext" data-h="6" data-i="'+i+'">+6 h</button><button class="btn btn-sm btn-ghost" data-a="ext" data-h="24" data-i="'+i+'">+24 h</button></div><button data-a="unblock" data-i="'+i+'">Débloquer l\'étape en cours<small>Valide l\'étape à la place de l\'équipe</small></button><button data-a="msg" data-i="'+i+'">Envoyer un message<small>Visible dans le chat du joueur</small></button><button data-a="qr" data-i="'+i+'">Lien de reprise / QR<small>Pour changer de téléphone</small></button><button class="d" data-a="reset" data-i="'+i+'">Réinitialiser la progression</button>':'')+
+      (c.status!=='revoked'?'<button class="d" data-a="revoke" data-i="'+i+'">Révoquer le code</button>':'')+'</div></div>';
+    return '<tr><td><code class="c">'+c.code+'</code></td><td>'+badge(c)+'</td><td>'+(c.team||'—')+'</td><td>'+(c.act||'—')+'</td><td>'+(c.status==='active'?hh(c.rem):c.status==='unused'?hh(l.dur)+' (au 1er usage)':'—')+'</td><td>'+(c.prog!=null?'<div class="bar"><i style="width:'+c.prog+'%"></i></div>':'—')+'</td><td>'+act+'</td></tr>'}).join('')||'<tr><td colspan="7" class="muted">Aucun code dans ce filtre</td></tr>');
+  $('#lotNote').textContent='Aperçu des '+l.codes.length+' premiers codes sur '+l.qty+' (liste complète dans le CSV).'}
+$('#filters').addEventListener('click',function(e){var b=e.target.closest('[data-f]');if(b){S.filter=b.dataset.f;renderLot()}});
+function ask(t,p,fn){$('#cf-t').textContent=t;$('#cf-p').textContent=p;$('#ov-confirm').classList.add('on');$('#cf-ok').onclick=function(){$('#ov-confirm').classList.remove('on');fn()}}
+$('#codesTable').addEventListener('click',function(e){var b=e.target.closest('[data-a]');if(!b)return;var l=S.lots[S.sel],c=l.codes[+b.dataset.i],a=b.dataset.a;
+  if(a==='ext'){c.rem+=+b.dataset.h;if(S.game.code===c.code)S.game.left=c.rem*3600;toast('+'+b.dataset.h+' h ajoutées à '+c.team);renderLot()}
+  else if(a==='reopen'){c.status='active';c.rem=24;toast('Code rouvert pour 24 h');renderLot()}
+  else if(a==='restore'){c.status='unused';toast('Code rétabli');renderLot()}
+  else if(a==='unblock'){toast('Étape en cours validée pour '+c.team+' (le joueur voit la suite)')}
+  else if(a==='live')toast('Ouvre la vue d\'équipe existante (non maquettée)');
+  else if(a==='msg')toast('Message envoyé à '+c.team);
+  else if(a==='qr'){$('#qrBox').innerHTML=qr(c.code.length*13);$('#qrTeam').textContent=c.team;$('#ov-qr').classList.add('on')}
+  else if(a==='reset')ask('Réinitialiser la progression ?','L\'équipe '+c.team+' repartira de la première étape. Le temps restant ne change pas.',function(){c.prog=0;toast('Progression réinitialisée');renderLot()});
+  else if(a==='revoke')ask('Révoquer '+c.code+' ?','Le code ne sera plus utilisable'+(c.team?' et la partie de '+c.team+' sera fermée':'')+'.',function(){c.status='revoked';toast('Code révoqué');renderLot()})});
+$('#csv').onclick=function(){toast('CSV téléchargé : '+S.lots[S.sel].qty+' codes (simulé)')};
+$('#toKit').onclick=function(){go('kit')};
+$('#print').onclick=function(){toast('Ouverture de l\'impression… (simulé)')};
+$$('[data-kit]').forEach(function(c){c.onchange=function(){$('#'+c.dataset.kit).style.display=c.checked?'':'none'}});
+
+/* nouveau lot */
+$('#newLot').onclick=function(){$('#ov-new').classList.add('on')};
+$('#n-scn').onchange=function(){$('#n-pre').value=this.value.slice(0,3).toUpperCase()};
+$('#n-ok').onclick=function(){var q=Math.max(1,Math.min(2000,+$('#n-qty').value||1)),pre=($('#n-pre').value||'PHX').toUpperCase(),cs=[];
+  for(var i=0;i<Math.min(q,12);i++)cs.push({code:pre+'-'+rnd(4)+'-'+rnd(4),status:'unused'});
+  S.lots.unshift({name:$('#n-name').value||'Nouveau lot',scn:$('#n-scn').value,qty:q,dur:+$('#n-dur').value,teams:+$('#n-teams').value||1,pre:pre,exp:$('#n-exp').value||'—',created:'08/12/2026',used:0,codes:cs});
+  S.sel=0;S.filter='all';$('#ov-new').classList.remove('on');go('lot');toast(q+' codes générés — téléchargez le CSV ou le kit')};
+
+/* kit */
+function renderKit(){var l=S.lots[S.sel];if(!l)return;var d=SCN[l.scn]||SCN.Hamlet;
+  $('#k1').innerHTML='<h2>'+l.scn+' — Guide de mise en place</h2><p>Durée de jeu : <b>'+(l.dur>=168?'7 jours':l.dur+' h')+'</b> à partir de la 1ère connexion · '+l.teams+' équipe(s) · ≈ '+d.time+' de jeu · '+d.steps.length+' QR à poser</p><h3>Avant de commencer</h3><ol><li>Imprimez et découpez les QR d\'étapes.</li><li>Un smartphone par équipe, avec internet.</li><li>Ne scannez la carte-code qu\'une fois les QR posés : le temps démarre à la saisie.</li></ol><h3>Où poser les QR</h3><ol>'+d.steps.map(function(s,i){return '<li><b>Étape '+(i+1)+' — '+s.split(' — ')[0]+'</b> : '+(s.split(' — ')[1]||'')+'</li>'}).join('')+'</ol><h3>Matériel annexe</h3><ol>'+d.mat.map(function(m){return '<li>'+m+'</li>'}).join('')+'</ol><p style="color:#777;font-size:.85rem">Un problème ? '+$('#b-site').value+' · support</p>';
+  $('#stepQr').innerHTML=d.steps.map(function(s,i){return '<div class="gcard">'+qr(i*31+3)+'<div><h4>Étape '+(i+1)+'</h4><small>'+s.split(' — ')[0]+'</small></div></div>'}).join('');
+  $('#cards').innerHTML=l.codes.slice(0,6).map(function(c,i){return '<div class="gcard click" data-c="'+c.code+'">'+qr(i*77+5)+'<div><h4 data-brand-name>'+$('#b-name').value+'</h4><b>'+l.scn+'</b><br><span class="code">'+c.code+'</span><small>Scannez ou entrez le code sur '+$('#b-site').value+'</small><small>'+(l.dur>=168?'7 jours':l.dur+' h')+' dès la 1ère connexion · à activer avant le '+l.exp+'</small></div></div>'}).join('')}
+$('#cards').addEventListener('click',function(e){var c=e.target.closest('[data-c]');if(c){setPhone('home');$('#pCode').value=c.dataset.c;$('#pTeam').value='';mode('player');toast('Carte scannée : code pré-rempli')}});
+
+/* ---------- joueur ---------- */
+function setPhone(p){$$('.ps').forEach(function(e){e.classList.toggle('on',e.id==='p-'+p)});if(p==='home'){$('#pErr').hidden=true}}
+function err(m){var e=$('#pErr');e.textContent=m;e.hidden=false}
+$$('[data-try]').forEach(function(b){b.onclick=function(){var m={valid:['HAM-ZR6P-4JTA','Les Aigles'],resume:['HAM-7K4M-QX9D','Les Corbeaux'],used:['HAM-7K4M-QX9D','Les Intrus'],expired:['HAM-9XWD-52HC','Les Zèbres'],revoked:['HAM-K8DV-1CYW','Les Fantômes'],unknown:['HAM-0000-0000','Les Perdus']}[b.dataset.try];setPhone('home');$('#pCode').value=m[0];$('#pTeam').value=m[1]}});
+function endScreen(t,x){$('#eTitle').textContent=t;$('#eText').innerHTML=x;setPhone('end')}
+function startTimer(){clearInterval(S.game.t);S.game.t=setInterval(function(){S.game.left--;if(S.game.left<=0){expireGame();return}tick()},1000);tick()}
+function tick(){var s=Math.max(0,Math.floor(S.game.left)),el=$('#pTimer');el.textContent=('0'+Math.floor(s/3600)).slice(-2)+':'+('0'+Math.floor(s%3600/60)).slice(-2)+':'+('0'+s%60).slice(-2);el.classList.toggle('low',s<3600)}
+function curCode(){var g=S.game;return g.code&&find(g.code)}
+function expireGame(){clearInterval(S.game.t);var x=curCode();if(x){x.c.status='expired';x.c.rem=0}S.game.unlocked=true;endScreen('Session terminée','Le temps de jeu ('+(x?(x.l.dur>=168?'7 jours':x.l.dur+' h'):'')+') est écoulé.<br><span class="hint">Un souci technique ? Contactez le support avec votre code.</span>')}
+$('#pGo').onclick=function(){var code=$('#pCode').value.trim().toUpperCase(),team=$('#pTeam').value.trim(),x=find(code);
+  if(!code)return err('Entrez le code de votre carte.');if(!x)return err('Code inconnu. Vérifiez la saisie (sans 0/O ni 1/I).');
+  var c=x.c;if(c.status==='revoked')return err('Ce code a été désactivé. Contactez le support.');
+  if(c.status==='expired'||c.status==='ended'){S.game.code=c.code;S.game.lot=x.i;S.game.unlocked=true;return endScreen(c.status==='expired'?'Session terminée':'Enquête terminée',c.status==='expired'?'Le temps de jeu de ce code est écoulé.':'Bravo, cette enquête est terminée !')}
+  if(c.status==='active'){if(!team||team.toLowerCase()!==c.team.toLowerCase())return err('Ce code est déjà utilisé par une autre équipe. Pour reprendre, saisissez le même nom d\'équipe.');
+    S.game={lot:x.i,code:c.code,team:c.team,left:c.rem*3600,t:null,unlocked:false};toast('Partie reprise');setPhone('game');startTimer();return}
+  if(!team)return err('Choisissez un nom d\'équipe.');
+  if(x.l.exp!=='—'&&false)return;
+  S.game.pending={x:x,team:team};$('#cScn').textContent=x.l.scn;$('#cDur').textContent=(x.l.dur>=168?'7 jours':x.l.dur+' h');setPhone('confirm')};
+$('#pBack').onclick=function(){setPhone('home')};
+$('#pStart').onclick=function(){var p=S.game.pending,c=p.x.c;c.status='active';c.team=p.team;c.act='08/12 '+new Date().toTimeString().slice(0,5);c.rem=p.x.l.dur;c.prog=0;p.x.l.used++;
+  S.game={lot:p.x.i,code:c.code,team:p.team,left:c.rem*3600,t:null,unlocked:false};setPhone('game');startTimer();toast('Chrono lancé !')};
+$('#sim1h').onclick=function(){if(!S.game.t)return toast('Lancez d\'abord une partie');S.game.left=3599;tick()};
+$('#sim30').onclick=function(){if(!S.game.code)return toast('Lancez d\'abord une partie');S.game.unlocked=true;toast('Solutions complètes débloquées dans le guide')};
+$('#simEnd').onclick=function(){if(!S.game.t)return toast('Lancez d\'abord une partie');expireGame()};
+$('#simWin').onclick=function(){var x=curCode();if(!S.game.t||!x)return toast('Lancez d\'abord une partie');clearInterval(S.game.t);x.c.status='ended';x.c.prog=100;x.c.rem=null;S.game.unlocked=true;endScreen('Bravo ! 🎉','Enquête résolue par <b>'+S.game.team+'</b>.')};
+$('#eBack').onclick=function(){setPhone('home')};
+$('#pHelp').onclick=$('#pHelp2').onclick=function(){if(!S.game.code){var x=find($('#pCode').value||'');if(!x)return toast('Entrez d\'abord votre code pour accéder à l\'aide');S.game.code=x.c.code;S.game.lot=x.i}mode('guide')};
+$('#toGuide').onclick=function(){mode('guide')};
+
+/* ---------- guide ---------- */
+function renderGuide(){var x=S.game.code&&find(S.game.code)||{l:S.lots[1],c:S.lots[1].codes[0]},d=SCN[x.l.scn]||SCN.Hamlet;
+  $('#gScn').textContent=x.l.scn;$('#gCode').textContent=x.c.code;
+  var un=S.game.unlocked||x.c.status==='ended'||x.c.status==='expired';
+  $('#gLock').innerHTML=un?'🔓 Solutions complètes disponibles.':'🔒 Les indices sont accessibles. Les <b>solutions complètes</b> se débloquent après 30 min de jeu (ou à la fin de la partie).';
+  $('#gSteps').innerHTML=d.steps.map(function(s,i){return '<details class="card" style="margin:.5rem 0"'+(i===0?' open':'')+'><summary><b>Étape '+(i+1)+' — '+s.split(' — ')[0]+'</b></summary><p><b>Indice 1 :</b> <span class="muted">Observez attentivement l\'endroit indiqué.</span></p><p><b>Indice 2 :</b> <button class="btn btn-sm btn-ghost" data-r="Cherchez un objet collé ou caché à cet endroit.">Afficher</button></p><p><b>Solution :</b> '+(un?'<button class="btn btn-sm btn-ghost" data-r="Scanner le QR posé ici : '+s.split(' — ')[1]+'.">Révéler</button>':'<span class="muted">🔒 verrouillée</span>')+'</p></details>'}).join('')}
+$('#gSteps').addEventListener('click',function(e){var b=e.target.closest('[data-r]');if(b)b.outerHTML='<span>'+b.dataset.r+'</span>'});
+
+/* ---------- marque ---------- */
+var B0={name:'Les Enquêtes du Phoenix',primary:'#ff934f',second:'#4b967d',cuir:'#2a1d15',fd:'Amatic SC',ft:'Figtree',site:'jouer.ranchduphoenix.be'},logoUrl=null;
+function applyBrand(){var r=document.documentElement.style,p=$('#b-primary').value;
+  r.setProperty('--primary',p);r.setProperty('--primary-dark','color-mix(in srgb,'+p+' 85%,#000)');r.setProperty('--success',$('#b-second').value);r.setProperty('--success-text',$('#b-second').value);r.setProperty('--cuir',$('#b-cuir').value);
+  r.setProperty('--font-display','"'+$('#b-fd').value+'",cursive');r.setProperty('--font-text','"'+$('#b-ft').value+'",system-ui,sans-serif');
+  var n=$('#b-name').value||'App',short=n.split(' ').pop();
+  $$('[data-brand-name]').forEach(function(e){e.textContent=n});$$('[data-brand-short]').forEach(function(e){e.textContent=short});
+  var lg=logoUrl?'<img class="logo" src="'+logoUrl+'" alt="">':'🔥';$('#sideLogo').innerHTML=lg;$('#pLogo').innerHTML=logoUrl?'<img src="'+logoUrl+'" style="max-height:60px;max-width:160px;margin:0 auto" alt="">':'';
+  brandCard()}
+function brandCard(){var l=S.lots[S.sel]||S.lots[0];$('#brandCard').innerHTML='<div class="gcard">'+qr(9)+'<div><h4>'+$('#b-name').value+'</h4><span class="code">'+l.pre+'-7K4M-QX9D</span><small>'+$('#b-site').value+'</small></div></div>'}
+['b-name','b-primary','b-second','b-cuir','b-fd','b-ft','b-site'].forEach(function(id){$('#'+id).oninput=$('#'+id).onchange=function(){applyBrand();renderKit()}});
+$('#b-logo').onchange=function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){logoUrl=r.result;applyBrand()};r.readAsDataURL(f)};
+$('#brandReset').onclick=function(){var m={'b-name':B0.name,'b-primary':B0.primary,'b-second':B0.second,'b-cuir':B0.cuir,'b-fd':B0.fd,'b-ft':B0.ft,'b-site':B0.site};for(var k in m)$('#'+k).value=m[k];logoUrl=null;applyBrand();renderKit();toast('Marque Phoenix rétablie')};
+$('#brandSave').onclick=function(){toast('Marque enregistrée (simulé) — appliquée à jeu, admin, PWA et kit')};
+seed();applyBrand();renderAll();
 </script>
 </body></html>
