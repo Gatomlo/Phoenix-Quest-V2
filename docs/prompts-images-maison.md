@@ -29,7 +29,7 @@
 
 ## Liste des images
 
-**À garder telles quelles (génériques)** : `img10` (livre), `img12` (trousseau), `img15` (Ruf), `img17` (caisse de chips), `img19` (livres), `img72` (facture), `img90` (clé), `img97` (empreintes), `img98` (mode d'emploi du van), `rules`, `addhint`, `removehint`, `noway`, `timeout`. `img14` (affiche « Hamlet, la comédie musicale ») peut rester, car la tête de cheval blanc convient.
+**À garder telles quelles (génériques)** : `img10` (livre), `img12` (trousseau), `img15` (Ruf), `img19` (livres), `img72` (facture), `img90` (clé), `img97` (empreintes), `img98` (mode d'emploi du van), `rules`, `addhint`, `removehint`, `noway`, `timeout`. `img14` (affiche « Hamlet, la comédie musicale ») peut rester, car la tête de cheval blanc convient.
 
 **À refaire** (nom du fichier, étape) :
 
