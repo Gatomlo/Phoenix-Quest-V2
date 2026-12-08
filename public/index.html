@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-brand-title="Administration">
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,12 +9,13 @@
 	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Figtree:wght@400;500;600;700&display=swap">
 	<script src="shell.js"></script>
 	<link rel="stylesheet" href="admin.css">
+	<script src="../scripts/brand.js"></script>
 </head>
 <body data-own-logout>
 	<div id="loginView" class="centered-view">
 		<form id="loginForm" class="card login-card">
 			<h1>Administration</h1>
-			<p>Les Enquêtes du Phoenix</p>
+			<p data-brand-name>Les Enquêtes du Phoenix</p>
 			<input type="password" id="passwordInput" placeholder="Mot de passe" autocomplete="current-password" required>
 			<button type="submit" class="btn btn-primary">Se connecter</button>
 			<p id="loginError" class="error-text" hidden></p>

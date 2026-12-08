@@ -5,7 +5,7 @@
    garde sa propre palette et ne reprend que la couleur d'accent. */
 
 :root {
-  --cuir: #2a1d15;
+  --cuir: var(--brand-cuir, #2a1d15);
   --encre: #2b2118;
   --muted: #7a6a58;
   --page: var(--color1, #f1e4c8);
@@ -13,35 +13,35 @@
   --chip: #e6d3ae;
   --line: rgba(43, 33, 24, .14);
   --soft: rgba(43, 33, 24, .08);
-  --accent: var(--color2, #ff934f);
+  --accent: var(--color2, var(--brand-primary, #ff934f));
   --accent-d: color-mix(in srgb, var(--accent) 78%, #000);
   --on-accent: #2a1d15;
   --danger: #d7263d;
-  --ok: #4b967d;
-  --nav-bg: #2a1d15;
+  --ok: var(--brand-secondary, #4b967d);
+  --nav-bg: var(--brand-cuir, #2a1d15);
   --nav-ink: #bfa98f;
-  --timer-bg: #2a1d15;
+  --timer-bg: var(--brand-cuir, #2a1d15);
   --timer-ink: #f1e4c8;
   --input-bg: #fffdf7;
-  --font-display: "Amatic SC", "Segoe Print", cursive;
-  --font-text: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--brand-font-display, "Amatic SC"), "Segoe Print", cursive;
+  --font-text: var(--brand-font-text, "Figtree"), system-ui, -apple-system, "Segoe UI", sans-serif;
   --nav-h: 78px;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --cuir: #17100b; --encre: #f1e4c8; --muted: #b09d84;
+    --cuir: color-mix(in srgb, var(--brand-cuir, #2a1d15) 56%, #000); --encre: #f1e4c8; --muted: #b09d84;
     --page: #1b1410; --carte: #261c14; --chip: #33261c;
     --line: rgba(241, 228, 200, .14); --soft: rgba(241, 228, 200, .08);
-    --nav-bg: #120c08; --timer-bg: #33261c; --input-bg: #1b1410;
+    --nav-bg: color-mix(in srgb, var(--brand-cuir, #2a1d15) 42%, #000); --timer-bg: #33261c; --input-bg: #1b1410;
     --danger: #ff6074; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --cuir: #17100b; --encre: #f1e4c8; --muted: #b09d84;
+  --cuir: color-mix(in srgb, var(--brand-cuir, #2a1d15) 56%, #000); --encre: #f1e4c8; --muted: #b09d84;
   --page: #1b1410; --carte: #261c14; --chip: #33261c;
   --line: rgba(241, 228, 200, .14); --soft: rgba(241, 228, 200, .08);
-  --nav-bg: #120c08; --timer-bg: #33261c; --input-bg: #1b1410;
+  --nav-bg: color-mix(in srgb, var(--brand-cuir, #2a1d15) 42%, #000); --timer-bg: #33261c; --input-bg: #1b1410;
   --danger: #ff6074; color-scheme: dark;
 }
 
