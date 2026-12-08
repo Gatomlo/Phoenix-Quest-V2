@@ -89,7 +89,27 @@
 ## Prompts
 
 ### P0. Planche de personnages (à générer en premier)
-> [STYLE] Planche de personnages (character sheet) sur fond blanc uni : huit personnages et un grand cheval à bascule alignés de face, de la tête aux pieds, avec leur prénom écrit sous chacun. De gauche à droite : Julian (casquette noire sans inscription, barbe brune courte, t-shirt violet foncé, pantalon orange), Aude (peau brune foncée, deux nattes noires avec nœuds orange, t-shirt orange, salopette vert-bleu), Josette (chignon noir avec frange, lunettes noires, blazer rouge à revers bleus, jupe rouge, escarpins bleus), Mika (longs cheveux châtains, bandeau bleu, petites lunettes rondes vertes, t-shirt turquoise avec fleur rose, pantalon à pattes d'éléphant marron), Hamlet (cheval à bascule blanc grandeur nature, peinture écaillée, crinière grise en laine, selle rouge), Papi Jack (75 ans, grosse barbe blanche, gilet bleu canard), Gérard (cheveux gris courts, gilet gris-marron, chemise blanche, cravate foncée). En avant-plan : le petit neveu de 6 ans (casquette de police trop grande, badge doré en carton, chemise bleue) et Ruf, un chien gris bleuté à poitrail blanc et collier bleu.
+
+```
+Crée une planche de personnages (character sheet) pour un jeu d'enquête familial humoristique, à utiliser ensuite comme référence visuelle unique pour toutes les illustrations du jeu.
+
+STYLE : illustration vectorielle 2D, style dessin animé « flat design », couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, proportions réalistes mais sympathiques (pas de caricature excessive), expressions souriantes. Aucun filigrane. Fond blanc uni. Format paysage 3:2.
+
+COMPOSITION : tous les personnages debout, de face, de la tête aux pieds, bien séparés les uns des autres, alignés sur une seule rangée de gauche à droite dans cet ordre : Julian, Aude, Josette, Mika, Hamlet (le cheval à bascule), Papi Jack, Gérard. Devant, au premier plan : le petit neveu et le chien Ruf. Le prénom de chaque personnage est écrit en petit sous lui, en police simple et lisible. Aucun autre texte.
+
+PERSONNAGES (ne rien inventer d'autre, respecter exactement ces descriptions) :
+- Julian : cousin d'environ 28 ans, casquette noire sans aucune inscription, barbe brune courte, t-shirt violet foncé, pantalon orange, baskets, sourire détendu.
+- Aude : cousine d'environ 30 ans, peau brune foncée, cheveux noirs coiffés en deux nattes avec de petits nœuds orange, t-shirt orange, salopette vert-bleu (teal), grand sourire, mains sur les hanches.
+- Josette : tante d'environ 50 ans qui dirige la famille, cheveux noirs en chignon haut avec frange droite, lunettes noires rectangulaires, boucles d'oreilles créoles dorées, rouge à lèvres, blazer rouge à revers bleus, chemisier blanc, jupe droite rouge, escarpins bleus, allure stricte mais souriante.
+- Mika : oncle bricoleur d'environ 45 ans, longs cheveux châtains lisses, bandeau bleu sur le front, petites lunettes rondes à monture verte, t-shirt turquoise avec une grande fleur rose, pantalon marron à pattes d'éléphant, style hippie décontracté.
+- Hamlet : cheval à bascule blanc, de la taille d'un adulte, en bois massif dont la peinture blanche s'écaille par endroits, crinière et queue grises en laine, selle rouge, grand œil rond bleu, deux patins courbes en bois, expression douce.
+- Papi Jack : grand-père d'environ 75 ans, cheveux blancs courts, grosse barbe blanche fournie, chemise crème, gilet tricoté bleu canard, pantalon marron, pantoufles, sourire chaleureux.
+- Gérard : oncle barman d'environ 60 ans, cheveux gris courts coiffés en arrière, visage rasé, grand sourire, gilet gris-marron sur chemise blanche, cravate foncée, pantalon noir.
+- Le petit neveu : garçon de 6 ans, cheveux bruns en bataille, casquette de police beaucoup trop grande pour lui, badge doré en carton sur la poitrine, chemise bleue, menottes en plastique à la ceinture, air très sérieux. Il est le plus petit de tous.
+- Ruf : chien de Mika, gris bleuté, poitrail blanc, collier bleu, oreilles rabattues, air content, assis à côté du petit neveu.
+
+Chaque personnage doit rester parfaitement reconnaissable (visage, coiffure, vêtements, couleurs), car cette planche servira de référence pour tous les dessins suivants.
+```
 
 ### P0bis. Papi Jack jeune (pour img18)
 > [STYLE] Même personnage que Papi Jack de la planche jointe, mais jeune (années 1970) : cheveux et barbe brun foncé, même visage. Il porte un polo bleu clair et un pantalon blanc, de face, debout, sur fond blanc.
