@@ -88,7 +88,7 @@
 
 ## Prompts
 
-> **Décor commun à toutes les scènes d'intérieur** : c'est la maison de Papi Jack (75 ans). Mobilier ancien et chaleureux, napperons, bibelots, photos encadrées, trophées de pétanque, rien de high-tech ni de moderne. Josette et Aude dorment dans des chambres d'amis.
+> **Décor commun à toutes les scènes d'intérieur** : c'est la maison de Papi Jack. Maison de famille sobre et actuelle (mobilier simple, couleurs chaudes, quelques touches de vieux souvenirs), pièces aérées et peu chargées : peu d'objets, surfaces dégagées, uniquement les éléments utiles à la scène. Josette et Aude dorment dans des chambres d'amis.
 
 ### P0. Planche de personnages (à générer en premier)
 
@@ -118,7 +118,7 @@ Chaque personnage doit rester parfaitement reconnaissable (visage, coiffure, vê
 
 ### Scènes et personnages (1000 × 707)
 
-**img0, hall d'entrée.** [STYLE] Hall d'entrée de la maison d'un grand-père de 75 ans, vue de face : porte d'entrée en bois avec vitrage, porte-manteaux mural (béret, vieux manteau), canne dans un porte-parapluie, étagère avec un petit trophée de pétanque et des photos de famille, meuble à chaussures, tapis, miroir, une guirlande de fête et quelques ballons. Personne. Lumière du soir.
+**img0, hall d'entrée.** [STYLE] Hall d'entrée sobre et lumineux, vue de face : porte d'entrée avec vitrage, porte-manteaux mural avec un seul manteau, petit meuble bas avec un trophée de pétanque, miroir simple, meuble à chaussures, tapis, miroir, une guirlande de fête et quelques ballons. Personne. Lumière du soir.
 
 **img1, salon, coin d'Hamlet.** [STYLE] Coin d'un salon familial : au milieu d'un tapis rond, une grande place vide avec quatre empreintes d'appui de patins de cheval à bascule, un fauteuil, une plante, un cadre au mur, une étagère, de la poussière dorée dans un rayon de soleil. Ni cheval, ni personne.
 
