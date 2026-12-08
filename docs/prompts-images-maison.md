@@ -126,7 +126,7 @@ Chaque personnage doit rester parfaitement reconnaissable (visage, coiffure, vê
 
 **img4, Jack dans la salle de bain.** [STYLE] Papi Jack (barbe blanche fournie, gilet bleu canard) debout dans une salle de bain carrelée (baignoire, vasque, miroir, serviettes), serpillière dans une main et seau jaune à ses pieds, l'autre main ouverte vers l'avant en s'adressant au visiteur, souriant. Personnage conforme à la planche jointe.
 
-**img5, chambre de Josette.** [STYLE] Chambre d'adulte très ordonnée : lit fait au carré, bureau avec ordinateur et lampe, grand tableau mural de planning de repas (sans texte lisible), étagère de romans, fenêtre, horloge. Personne.
+**img5, chambre de Josette.** [STYLE] Chambre d'adulte très ordonnée, au décor classique et intemporel (maison de famille, sans aucun appareil électronique moderne : ni ordinateur, ni écran, ni télévision), papier peint à motifs, couvre-lit en crochet, tapis : lit fait au carré, secrétaire en bois ancien avec une lampe de bureau à abat-jour en tissu, un buvard, un téléphone filaire à cadran et un classeur, grand tableau mural de planning de repas (sans texte lisible), étagère de romans, fenêtre, horloge. Personne.
 
 **img6, Mika et Ruf au garage.** [STYLE] Même garage que img3, même cadrage. Mika (longs cheveux châtains, bandeau bleu, lunettes rondes vertes, t-shirt turquoise à fleur rose, pantalon à pattes d'éléphant), adossé à l'établi, un tournevis à la main, souriant, et Ruf (chien gris bleuté, poitrail blanc, collier bleu) assis à ses pieds. Personnages conformes à la planche jointe.
 

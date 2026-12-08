@@ -65,7 +65,7 @@ Papi Jack debout dans une salle de bain carrelée (baignoire, vasque, miroir, se
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Chambre d'adulte très ordonnée, vue de face : lit fait au carré, bureau avec ordinateur et lampe, grand tableau mural de planning de repas (sans texte lisible), étagère de romans, fenêtre, horloge. Aucun personnage.
+Chambre d'adulte très ordonnée, au décor classique et intemporel (maison de famille, sans aucun appareil électronique moderne : ni ordinateur, ni écran, ni télévision), papier peint à motifs, couvre-lit en crochet, tapis, vue de face : lit fait au carré, secrétaire en bois ancien avec une lampe de bureau à abat-jour en tissu, un buvard, un téléphone filaire à cadran et un classeur, grand tableau mural de planning de repas (sans texte lisible), étagère de romans, fenêtre, horloge. Aucun personnage.
 ```
 
 ### img6 : Mika et Ruf au garage
