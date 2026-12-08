@@ -37,41 +37,43 @@ Mobile des aveux de Josette : campus = « un cheval blanc pour enlever l'amour d
 
 ## Variante « maison » (maison d'un particulier)
 
-Hamlet est ici **le vieux cheval à bascule de la famille**, qui trône dans le salon depuis trois générations et disparaît à quelques heures des retrouvailles familiales. Tout est pensé pour fonctionner dans n'importe quelle maison ou n'importe quel appartement : on colle les QR codes sur des meubles et des pièces que tout le monde possède.
+Hamlet est ici **le vieux cheval à bascule de la famille**, qui trône dans le salon depuis trois générations et disparaît à quelques heures des retrouvailles familiales. Chaque lieu du jeu correspond à **une pièce différente** d'une maison type (hall d'entrée, salle de bain, cuisine, salon, salle à manger, WC, deux chambres, extérieur avant et arrière, buanderie, réserve, garage). Les QR codes se collent dans ces pièces ; une maison qui n'a pas une de ces pièces la remplace par la plus proche (ex. balcon pour l'extérieur arrière, placard pour la buanderie). Seul le salon porte deux lieux (le coin d'Hamlet et le canapé).
 
-| Hamlet (ferme) | Maison |
-|---|---|
-| Hamlet, le cheval | Hamlet, le cheval à bascule de la famille |
-| Box d'Hamlet | Le coin d'Hamlet (dans le salon) |
-| Carte de voeux | Photo de famille |
-| Enclos des animaux | Le coin bricolage (placard ou tiroir à outils) |
-| Yourte | La chambre de Josette |
-| Plaine de jeux | Le canapé |
-| Forêt-jardin | La bibliothèque |
-| Serre | La chambre d'Aude |
-| Solarium | Le couloir |
-| Zone pique-nique | Le coin apéro |
-| Zone de rassemblement | Devant la maison |
-| Labyrinthe de maïs | Labyrinthe de cartons de déménagement dans le couloir |
-| Vestiaire et casiers | Placard à manteaux, un coin de placard par personne |
-| Cuisine et réserve | La cuisine (fermée à clé) et le garde-manger |
-| Canopée | Le fauteuil de Papi |
-| Parking | Dans la rue |
-| Jack Lay, concierge | Papi Jack, grand-père, ex-champion de pétanque (1978) |
-| Mika Nard, soigneur | Mika, le voisin bricoleur (et son chien Ruf) |
-| Julian Immator | Le cousin qui organise toutes les fêtes |
-| Josette Fruisec, directrice | La tante qui dirige la famille (la coupable, amoureuse de Mika) |
-| Gérard Manswaf, barman | L'oncle qui tient le bar des fêtes (spectacle refusé par le comité des fêtes) |
-| Aude Hergine, maraîchère | La cousine qui passe sa vie dans les livres |
+| Hamlet (ferme) | Maison | Pièce |
+|---|---|---|
+| Accueil (0) | Le hall d'entrée | Hall d'entrée |
+| Box d'Hamlet (1) | Le salon : le coin d'Hamlet | Salon |
+| Carte de voeux (2) | Photo de famille | Hall |
+| Enclos des animaux (3) | Le garage (établi de Mika) | Garage |
+| Yourte (5) | La chambre de Josette | Chambre 1 |
+| Plaine de jeux (7) | Le salon : le canapé | Salon |
+| Forêt-jardin (8, 79) | Derrière la maison (jardin, terrasse ou balcon, cadenas date) | Extérieur arrière |
+| Solarium (11) | Les toilettes (WC) | WC |
+| Zone pique-nique (20) | La salle à manger (le buffet sert de bar) | Salle à manger |
+| Zone de rassemblement (25) | Devant la maison | Extérieur avant |
+| Labyrinthe de maïs (26, 28, 34, 40, 41) | Chemin vers la buanderie : labyrinthe de cartons de déménagement | Passage |
+| Vestiaire (42, 43) et casiers (31, 38, 39, 45) | La buanderie et un placard par personne | Buanderie |
+| Cuisine (52, 53) | La cuisine (fermée à clé) | Cuisine |
+| Réserve (54, 55) | La réserve (au fond de la cuisine) | Réserve |
+| Serre (71, 83) | La chambre d'Aude | Chambre 2 |
+| Canopée (73) | Les toilettes de Papi (« son petit coin tranquille ») | WC |
+| Parking (92, 93, 99) | Dans la rue (le van de location) | Extérieur avant |
+| Jack Lay, concierge | Papi Jack, grand-père, ex-champion de pétanque (1978) | |
+| Mika Nard, soigneur | Mika, le voisin bricoleur (et son chien Ruf) | |
+| Julian Immator | Le cousin qui organise toutes les fêtes | |
+| Josette Fruisec, directrice | La tante qui dirige la famille (la coupable, amoureuse de Mika) | |
+| Gérard Manswaf, barman | L'oncle qui tient le bar des fêtes (spectacle refusé par le comité des fêtes) | |
+| Aude Hergine, maraîchère | La cousine qui passe sa vie dans les livres | |
 
 Le cheval à bascule permet de garder presque tous les gags de Hamlet : le cheval blanc pour enlever l'amour de sa vie, le cousin jeté à terre en jouant au chevalier, le rêve de match de boxe, le rêve de devenir cheval de carrousel. Les noms des six personnages sont conservés.
 
 Visuels particuliers pour la maison :
 - **`img13.png` et `img205.png`** : lots de piles de rechange par type d'appareil. Les quantités doivent donner la séquence 2, 3, 1, 1, 2, 1 (rose, vert, jaune, orange, bleu, violet). Exemple : rose = 3 télécommandes à 2 lots pour 3 ; vert = 6 ampoules à 1 lot pour 2 ; jaune = 2 réveils à 1 lot pour 2 ; orange = 2 détecteurs de fumée à 1/2 lot chacun ; bleu = 2 manettes de jeu à 1 lot chacune ; violet = 3 lampes de poche à 1 lot pour 3. Le post-it donne l'ordre de la tournée : 3 télécommandes, 6 ampoules, 2 réveils, 2 détecteurs, 2 manettes, 3 lampes.
-- **`img35.png` et `img27.png`** : journal d'Aude avec « 04 », « 2019 » et la chasse aux œufs de Pâques, mois effacé ; calendrier des fêtes de famille avec la chasse aux œufs en **avril**.
+- **`img35.png` et `img27.png`** : journal d'Aude avec « 04 », « 2019 » et la chasse aux œufs de Pâques dans le jardin, mois effacé ; calendrier des fêtes de famille avec la chasse aux œufs en **avril**.
 - **`img18.png`** : Papi Jack jeune, victoire à un tournoi de pétanque, année **1978** lisible.
-- **`img43.png`** : placard à manteaux avec 4 portes cliquables aux positions des casiers d'Hamlet (une par personne : Gérard, Jack, Mika, Josette).
-- **`img28.png`** : vue d'un labyrinthe de cartons dans un couloir (trajet nord, est, ouest, est, nord, ouest, ouest).
+- **`img43.png`** : buanderie avec 4 placards cliquables aux positions des casiers d'Hamlet (un par personne : Gérard, Jack, Mika, Josette).
+- **`img28.png`** : vue d'un labyrinthe de cartons de déménagement qui mène à la buanderie (trajet nord, est, ouest, est, nord, ouest, ouest).
+- **`img81.png`** (plan) : 9 pièces de la maison en grille 3×3 (par exemple hall, salon, salle à manger, cuisine, salle de bain, WC, chambre 1, chambre 2, garage) ; le tracé relie les cases dans l'ordre 1-4-7-8-9-6-2-3.
 
 ## Principe : déployable partout
 
@@ -121,17 +123,17 @@ Les images de personnages (`img4`, `img6`, `img6B`, `img9`, `img9bis`, `img16`, 
 
 | Fichier | Étape | Type | Hamlet | Campus | Entreprise | Maison |
 |---|---|---|---|---|---|---|
-| `img0.png` | 0 | location | Accueil | Accueil | Accueil | L'entrée |
-| `img1.png` | 1 | location | Box d'Hamlet | Loge de Pégase | Salle sécurisée | Le coin d'Hamlet |
+| `img0.png` | 0 | location | Accueil | Accueil | Accueil | Le hall d'entrée |
+| `img1.png` | 1 | location | Box d'Hamlet | Loge de Pégase | Salle sécurisée | Le salon : le coin d'Hamlet |
 | `img2.png` | 2 | object | Carte de voeux | Trombinoscope | Organigramme | Photo de famille |
-| `img3.png` | 3 | location | Enclos des animaux | Atelier technique | Local technique | Le coin bricolage |
+| `img3.png` | 3 | location | Enclos des animaux | Atelier technique | Local technique | Le garage |
 | `img4.png` | 4 | person | Jack Lay | Jack Lay | Jack Lay | Jack Lay |
 | `img5.png` | 5 | location | Yourte | Bureau de la direction | Bureau de la direction | La chambre de Josette |
 | `img6.png` | 6 | person | Mika Nard | Mika Nard | Mika Nard | Mika Nard |
-| `img7.png` | 7 | location | Plaine de jeux | Le foyer étudiant | Espace détente | Le canapé |
+| `img7.png` | 7 | location | Plaine de jeux | Le foyer étudiant | Espace détente | Le salon : le canapé |
 | `img9.png` | 9 | person | Julian Immator | Julian Immator | Julian Immator | Julian Immator |
 | `img10.png` | 10 | object | Un livre | Un livre | Un livre | Un livre |
-| `img11.png` | 11 | location | Solarium | Hall central | Hall central | Le couloir |
+| `img11.png` | 11 | location | Solarium | Hall central | Hall central | Les toilettes (WC) |
 | `img12.png` | 12 | object | Trousseau de clés | Trousseau de clés | Trousseau de clés | Trousseau de clés |
 | `img13.png` | 13 | object | Affiche | Affiche | Affiche | Affiche des piles |
 | `img14.png` | 14 | object | Affiche du spectacle | Affiche du spectacle | Affiche de la soirée pitch | Affiche du spectacle |
@@ -140,12 +142,12 @@ Les images de personnages (`img4`, `img6`, `img6B`, `img9`, `img9bis`, `img16`, 
 | `img17.png` | 17 | object | Une caisse de chips | Une caisse de chips | Une caisse de chips | Une caisse de chips |
 | `img18.png` | 18 | object | Polaroïd de Jack | Polaroïd de Jack | Polaroïd de Jack | Polaroïd de Jack |
 | `img19.png` | 19 | object | Une collection de livres | Une collection de livres | Une collection de livres | Une collection de livres |
-| `img20.png` | 20 | location | Zone Pique-Nique | La cafétéria | La cafétéria | Le coin apéro |
+| `img20.png` | 20 | location | Zone Pique-Nique | La cafétéria | La cafétéria | La salle à manger |
 | `img23B.png` | 21 | person | Gérard Manswaf | Gérard Manswaf | Gérard Manswaf | Gérard Manswaf |
 | `img23.png` | 23 | person | Gérard Manswaf | Gérard Manswaf | Gérard Manswaf | Gérard Manswaf |
 | `img23B.png` | 24 | person | Gérard Manswaf | Gérard Manswaf | Gérard Manswaf | Gérard Manswaf |
 | `img25.png` | 25 | location | Zone de rassemblement | Point de rassemblement | Point de rassemblement | Devant la maison |
-| `img26.png` | 26 | location | Chemin vers le vestiaire | Chemin vers le vestiaire | Chemin vers le vestiaire | Chemin vers le placard à manteaux |
+| `img26.png` | 26 | location | Chemin vers le vestiaire | Chemin vers le vestiaire | Chemin vers le vestiaire | Chemin vers la buanderie |
 | `img27.png` | 27 | object | Un calendrier de plantations | Un calendrier des événements | Un calendrier des salons | Un calendrier des fêtes de famille |
 | `img28.png` | 28 | location | Labyrinthe-1 | Labyrinthe-1 | Labyrinthe-1 | Labyrinthe-1 |
 | `img31.png` | 31 | location | Casier de Gérard | Casier de Gérard | Casier de Gérard | Placard de Gérard |
@@ -154,17 +156,17 @@ Les images de personnages (`img4`, `img6`, `img6B`, `img9`, `img9bis`, `img16`, 
 | `img38.png` | 38 | location | Casier de Jack | Casier de Jack | Casier de Jack | Placard de Jack |
 | `img39.png` | 39 | location | Casier de Mika | Casier de Mika | Casier de Mika | Placard de Mika |
 | `img28.png` | 40 | location | Labyrinthe-3 | Labyrinthe-3 | Labyrinthe-3 | Labyrinthe-3 |
-| `img28.png` | 41 | location | Chemin vers Le vestiaire | Chemin vers Le vestiaire | Chemin vers Le vestiaire | Chemin vers le placard à manteaux |
-| `img42.png` | 42 | location | Le vestiaire | Le vestiaire | Le vestiaire | Le placard à manteaux |
-| `img43.png` | 43 | location | Le vestiaire | Le vestiaire | Le vestiaire | Le placard à manteaux |
+| `img28.png` | 41 | location | Chemin vers Le vestiaire | Chemin vers Le vestiaire | Chemin vers Le vestiaire | Chemin vers la buanderie |
+| `img42.png` | 42 | location | Le vestiaire | Le vestiaire | Le vestiaire | La buanderie |
+| `img43.png` | 43 | location | Le vestiaire | Le vestiaire | Le vestiaire | La buanderie |
 | `img44.png` | 44 | object | Nourriture pour animaux | Caisse de matériel | Caisse de matériel | Caisse de piles |
 | `img45.png` | 45 | location | Casier de Josette | Casier de Josette | Casier de Josette | Placard de Josette |
 | `img6B.png` | 47 | person | Mika Nard | Mika Nard | Mika Nard | Mika Nard |
 | `img48.png` | 48 | object | Un badge | Un badge | Un badge | Un bracelet de festival |
 | `img52.png` | 52 | location | Cuisine | Cuisine | Cuisine | La cuisine |
 | `img53.png` | 53 | location | Dans la cuisine | Dans la cuisine | Dans la cuisine | Dans la cuisine |
-| `img43.png` | 54 | location | Réserve | Réserve | Réserve | Le garde-manger |
-| `img55.png` | 55 | location | Réserve | Réserve | Réserve | Le garde-manger |
+| `img43.png` | 54 | location | Réserve | Réserve | Réserve | La réserve |
+| `img55.png` | 55 | location | Réserve | Réserve | Réserve | La réserve |
 | `img9bis.png` | 56 | person | Julian Immator | Julian Immator | Julian Immator | Julian Immator |
 | `img16.png` | 57 | person | Josette Fruisec | Josette Fruisec | Josette Fruisec | Josette Fruisec |
 | `img58.png` | 58 | person | Josette Fruisec | Josette Fruisec | Josette Fruisec | Josette Fruisec |
@@ -172,12 +174,12 @@ Les images de personnages (`img4`, `img6`, `img6B`, `img9`, `img9bis`, `img16`, 
 | `img205.png` | 205 | object | Un post-it | Un post-it | Un post-it | Un post-it |
 | `img71.png` | 71 | location | Serre | Bureau d'Aude | Bureau d'Aude | La chambre d'Aude |
 | `img72.png` | 72 | object | Facture de location | Facture de location | Facture de location | Facture de location |
-| `img73.png` | 73 | location | Canopée | Le coin tranquille | Le coin tranquille | Le fauteuil de Papi |
+| `img73.png` | 73 | location | Canopée | Le coin tranquille | Le coin tranquille | Les toilettes de Papi |
 | `img74.png` | 74 | person | Jack Lay | Jack Lay | Jack Lay | Jack Lay |
 | `img74.png` | 75 | person | Jack Lay | Jack Lay | Jack Lay | Jack Lay |
 | `img76.png` | 76 | object | Le journal de Jack | Le journal de Jack | Le carnet de Jack | Le carnet de Papi |
 | `img77.png` | 77 | object | L'agenda de Josette | L'agenda de Josette | L'agenda de Josette | L'agenda de Josette |
-| `img79.png` | 79 | location | La forêt-jardin | La bibliothèque | Les archives | La bibliothèque |
+| `img79.png` | 79 | location | La forêt-jardin | La bibliothèque | Les archives | Derrière la maison |
 | `img80.png` | 80 | person | Aude Hergine | Aude Hergine | Aude Hergine | Aude Hergine |
 | `img81.png` | 81 | object | Plan de la propriété | Plan du campus | Plan des locaux | Plan de la maison |
 | `img83.png` | 83 | location | La serre | Le bureau d'Aude | Le bureau d'Aude | La chambre d'Aude |
