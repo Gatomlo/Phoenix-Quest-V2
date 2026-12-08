@@ -243,59 +243,59 @@ Même cabane que l'image jointe img28 : un passage plus large sous une table bas
 Décor : maison de famille d'un grand-père, sobre et actuelle (mobilier simple des années 2010, couleurs chaudes, quelques touches de vieux souvenirs), pièce aérée et peu chargée : peu d'objets, surfaces dégagées, uniquement les éléments utiles à la scène.
 ```
 
-### img31 : Boîte à souvenirs de Gérard
+### img31 : Manteau de Gérard
 Étape(s) : 31 · Taille finale : 1000 × 707 · Joindre : —
 
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Une grande boîte à souvenirs en carton, ouverte, vue de face, avec une étiquette « Gérard » sur le côté, pleine de papiers et de classeurs, une lettre dépasse du dessus. Fond blanc uni.
+Gilet et manteau gris-brun de Gérard accroché à une patère en bois, étiquette « Gérard » sous la patère. Une lettre pliée dépasse de la poche. Fond blanc uni.
 ```
 
-### img38 : Boîte à souvenirs de Jack
+### img38 : Manteau de Jack
 Étape(s) : 38 · Taille finale : 1000 × 707 · Joindre : img31
 
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Même type de boîte que l'image jointe img31, avec une étiquette « Jack » : bric-à-brac de grenier, boules de pétanque, petit trophée, vieux carnet à fermoir, photos jaunies. Fond blanc uni.
+Manteau beige de Papi Jack accroché à une patère en bois, étiquette « Jack » sous la patère. Ses poches gonflées laissent dépasser un mouchoir, une boule de pétanque et un petit carnet à fermoir. Fond blanc uni.
 ```
 
-### img39 : Boîte à souvenirs de Mika
+### img39 : Poncho de Mika
 Étape(s) : 39 · Taille finale : 1000 × 707 · Joindre : img31
 
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Même type de boîte que l'image jointe img31, avec une étiquette « Mika » : presque vide, juste un chapeau de cow-boy et une paire de bottes de cow-boy. Fond blanc uni.
+Poncho coloré de Mika accroché à une patère en bois, étiquette « Mika » sous la patère. Au sol, sous la patère, seulement un chapeau de cow-boy et une paire de bottes de cow-boy. Fond blanc uni.
 ```
 
-### img45 : Boîte à souvenirs de Josette
+### img45 : Manteau de Josette
 Étape(s) : 45 · Taille finale : 1000 × 707 · Joindre : img31
 
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Même type de boîte que l'image jointe img31, avec une étiquette « Josette » : une pile de romans d'amour, une feuille (un devis) accrochée au couvercle avec une pince, un petit miroir. Fond blanc uni.
+Manteau rouge à revers bleus de Josette accroché à une patère en bois, étiquette « Josette » sous la patère. Une feuille (un devis) dépasse de la poche, et un grand sac à main entrouvert pend à la patère, rempli de livres de poche. Fond blanc uni.
 ```
 
-### img42 : Porte de la buanderie
+### img42 : Porte du vestiaire
 Étape(s) : 42 · Taille finale : 1000 × 707 · Joindre : img26
 
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Même univers que l'image jointe img26. Au bout d'un passage entre des coussins, une porte en bois fermée avec un écriteau fait main « Buanderie » et une serrure bien visible. Aucun personnage.
+Au bout d'un passage entre des coussins, une porte de placard-vestiaire fermée, avec un écriteau fait main « Vestiaire » et une serrure bien visible. Aucun personnage.
 Décor : maison de famille d'un grand-père, sobre et actuelle (mobilier simple des années 2010, couleurs chaudes, quelques touches de vieux souvenirs), pièce aérée et peu chargée : peu d'objets, surfaces dégagées, uniquement les éléments utiles à la scène.
 ```
 
-### img43 : Intérieur de la buanderie (zones cliquables)
+### img43 : Intérieur du vestiaire (zones cliquables)
 Étape(s) : 43, 54 · Taille finale : 1000 × 707 · Joindre : —
 
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Buanderie vue de face : lave-linge et sèche-linge au centre, linge de table repassé sur un cintre, panier à linge, étagères métalliques à gauche et à droite. Quatre grandes boîtes à souvenirs étiquetées sont posées sur les étagères, centrées à environ : 8 % de la largeur et 63 % de la hauteur, 23 % et 60 %, 81 % et 61 %, 97 % et 68 % (coordonnées mesurées depuis le coin haut gauche de l'image). Aucun personnage.
+Vestiaire vu de face : mur avec une longue barre à patères, banc bas dessous, quelques chaussures. Quatre manteaux sont accrochés, bien séparés, centrés à environ : 8 % de la largeur et 45 % de la hauteur (manteau gris-brun), 23 % et 45 % (manteau beige), 81 % et 45 % (poncho coloré), 97 % et 45 % (manteau rouge à revers bleus) (coordonnées mesurées depuis le coin haut gauche de l'image). Aucun personnage.
 Décor : maison de famille d'un grand-père, sobre et actuelle (mobilier simple des années 2010, couleurs chaudes, quelques touches de vieux souvenirs), pièce aérée et peu chargée : peu d'objets, surfaces dégagées, uniquement les éléments utiles à la scène.
 ```
 
@@ -528,7 +528,7 @@ Un devis sur papier crème avec un trombone. En-tête : « Atelier du Vieux Bois
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Un agenda à couverture bordeaux, ouvert. Page de gauche : grille hebdomadaire vide à cases bleutées. Page de droite : écriture cursive noire, texte exact, une ligne par ligne : « 08h00 Courses dans le hall d'entrée », « 09h00 Gratin et couverts en cuisine », « 10h00 Planning des repas dans ma chambre », « 11h00 Inspection de la chambre d'Aude », « 12h00 Linge de table à la buanderie », « 13h00 Dépannage avec Mika au garage », « 14h00 Dressage de la table dans la salle à manger », « 15h30 Lecture au salon, près d'Hamlet ». Fond blanc uni.
+Un agenda à couverture bordeaux, ouvert. Page de gauche : grille hebdomadaire vide à cases bleutées. Page de droite : écriture cursive noire, texte exact, une ligne par ligne : « 08h00 Courses dans le hall d'entrée », « 09h00 Gratin et couverts en cuisine », « 10h00 Planning des repas dans ma chambre », « 11h00 Inspection de la chambre d'Aude », « 12h00 Rangement des manteaux au vestiaire », « 13h00 Dépannage avec Mika au garage », « 14h00 Dressage de la table dans la salle à manger », « 15h30 Lecture au salon, près d'Hamlet ». Fond blanc uni.
 ```
 
 ### img81 : Plan de la maison (énigme du schéma)
@@ -537,7 +537,7 @@ Un agenda à couverture bordeaux, ouvert. Page de gauche : grille hebdomadaire v
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 2000 × 1414 px).
-Un plan de maison roulé sur fond blanc, montrant neuf pièces en grille de 3 × 3, chacune sous forme d'une petite vignette reconnaissable à son mobilier. Ligne 1 : hall d'entrée (porte et porte-manteaux), salle à manger (table), salon (canapé). Ligne 2 : cuisine (plaques de cuisson), salle de bain (baignoire), garage (outils). Ligne 3 : chambre de Josette (lit et lunettes), chambre d'Aude (lit et livres), buanderie (lave-linge). Des chemins marron relient les pièces : obligatoires hall-cuisine, cuisine-chambre de Josette, chambre de Josette-chambre d'Aude, chambre d'Aude-buanderie, buanderie-garage, garage-salle à manger, salle à manger-salon ; fausses pistes autorisées hall-salle à manger, cuisine-salle de bain, salle de bain-chambre d'Aude. Aucun numéro. Fond blanc uni.
+Un plan de maison roulé sur fond blanc, montrant neuf pièces en grille de 3 × 3, chacune sous forme d'une petite vignette reconnaissable à son mobilier. Ligne 1 : hall d'entrée (porte et porte-manteaux), salle à manger (table), salon (canapé). Ligne 2 : cuisine (plaques de cuisson), salle de bain (baignoire), garage (outils). Ligne 3 : chambre de Josette (lit et lunettes), chambre d'Aude (lit et livres), vestiaire (porte-manteaux). Des chemins marron relient les pièces : obligatoires hall-cuisine, cuisine-chambre de Josette, chambre de Josette-chambre d'Aude, chambre d'Aude-vestiaire, vestiaire-garage, garage-salle à manger, salle à manger-salon ; fausses pistes autorisées hall-salle à manger, cuisine-salle de bain, salle de bain-chambre d'Aude. Aucun numéro. Fond blanc uni.
 ```
 
 ### img84 : Smartphone, application de localisation
@@ -564,5 +564,5 @@ Un petit carnet intime à couverture de cuir brun, fermé par un cadenas à code
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format portrait 5:7 (à recadrer ensuite en 1414 × 2000 px).
-Un « Plan des lieux » vu de dessus, titre manuscrit « Plan des lieux » sur un bandeau beige en haut, rose des vents en haut à droite. Plan d'une maison : ligne 1 hall d'entrée, salle à manger, salon ; ligne 2 cuisine, salle de bain avec les toilettes (WC) à côté, garage ; ligne 3 chambre de Josette, chambre d'Aude, buanderie. Une rue devant, en haut (extérieur avant) ; un jardin derrière, en bas (extérieur arrière). Chaque pièce porte une lettre. Légende en bas à gauche, dans l'ordre alphabétique : A buanderie, B chambre d'Aude, C chambre de Josette, D cuisine, E devant la maison, F derrière la maison, G garage, H hall d'entrée, I salle à manger, J salle de bain, K salon, L toilettes (WC).
+Un « Plan des lieux » vu de dessus, titre manuscrit « Plan des lieux » sur un bandeau beige en haut, rose des vents en haut à droite. Plan d'une maison : ligne 1 hall d'entrée, salle à manger, salon ; ligne 2 cuisine, salle de bain avec les toilettes (WC) à côté, garage ; ligne 3 chambre de Josette, chambre d'Aude, vestiaire. Une rue devant, en haut (extérieur avant) ; un jardin derrière, en bas (extérieur arrière). Chaque pièce porte une lettre. Légende en bas à gauche, dans l'ordre alphabétique : A vestiaire, B chambre d'Aude, C chambre de Josette, D cuisine, E devant la maison, F derrière la maison, G garage, H hall d'entrée, I salle à manger, J salle de bain, K salon, L toilettes (WC).
 ```

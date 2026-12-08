@@ -57,9 +57,9 @@
 | `img28` | 28, 40, 41 | Cabane, premier virage |
 | `img34` | 34 | Cabane, deuxième virage |
 | `img40` | (inutilisée par l'étape 40) | Cabane, sortie en vue |
-| `img31`, `img38`, `img39`, `img45` | 31, 38, 39, 45 | Boîtes à souvenirs de Gérard, Jack, Mika, Josette |
-| `img42` | 42 | Porte de la buanderie |
-| `img43` | 43, 54 | Intérieur de la buanderie (4 zones cliquables) |
+| `img31`, `img38`, `img39`, `img45` | 31, 38, 39, 45 | Manteaux de Gérard, Jack, Mika, Josette (vestiaire) |
+| `img42` | 42 | Porte du vestiaire |
+| `img43` | 43, 54 | Intérieur du vestiaire (4 manteaux cliquables) |
 | `img44` | 44 | Caisse de décorations |
 | `img52` | 52 | Porte de la cuisine |
 | `img53` | 53 | Cuisine, grand placard à clavier |
@@ -162,17 +162,17 @@ Chaque personnage doit rester parfaitement reconnaissable (visage, coiffure, vê
 
 **img40, cabane 3.** [STYLE] Même cabane : un passage plus large sous une table basse, une lumière vive au fond, le passage tourne à gauche.
 
-**img31, boîte à souvenirs de Gérard.** [STYLE] Une grande boîte à souvenirs en carton ouverte, fond blanc, étiquette « Gérard » sur le côté, pleine de papiers, de classeurs, avec une lettre qui dépasse.
+**img31, manteau de Gérard.** [STYLE] Manteau gris-brun accroché à une patère en bois, étiquette « Gérard », une lettre pliée dépasse de la poche. Fond blanc.
 
-**img38, boîte de Jack.** [STYLE] Même type de boîte, fond blanc, étiquette « Jack » : bric-à-brac de grenier, boules de pétanque, petit trophée, vieux carnet à fermoir, photos jaunies.
+**img38, manteau de Jack.** [STYLE] Manteau beige accroché à une patère, étiquette « Jack », poches gonflées (mouchoir, boule de pétanque, petit carnet à fermoir). Fond blanc.
 
-**img39, boîte de Mika.** [STYLE] Même type de boîte, fond blanc, étiquette « Mika » : presque vide, un chapeau de cow-boy et une paire de bottes de cow-boy.
+**img39, poncho de Mika.** [STYLE] Poncho coloré à une patère, étiquette « Mika », au sol seulement un chapeau et des bottes de cow-boy. Fond blanc.
 
-**img45, boîte de Josette.** [STYLE] Même type de boîte, fond blanc, étiquette « Josette » : une pile de romans d'amour, une feuille de papier (un devis) accrochée au couvercle avec une pince, un petit miroir.
+**img45, manteau de Josette.** [STYLE] Manteau rouge à revers bleus à une patère, étiquette « Josette », un devis dépasse de la poche, grand sac à main rempli de livres de poche. Fond blanc.
 
-**img42, porte de la buanderie.** [STYLE] Au bout d'un passage entre coussins, une porte en bois fermée avec un écriteau fait main « Buanderie » et une serrure bien visible. Personne.
+**img42, porte du vestiaire.** [STYLE] Au bout d'un passage entre coussins, porte fermée avec écriteau fait main « Vestiaire » et serrure visible. Personne.
 
-**img43, intérieur de la buanderie (zones cliquables).** [STYLE] Buanderie vue de face : lave-linge et sèche-linge au centre, linge de table repassé sur un cintre, panier à linge, étagères métalliques à gauche et à droite. Quatre grandes boîtes à souvenirs avec étiquette sont posées sur les étagères, centrées à environ : 8 % de la largeur et 63 % de la hauteur (gauche), 23 % et 60 % (gauche), 81 % et 61 % (droite), 97 % et 68 % (droite). Personne.
+**img43, intérieur du vestiaire (zones cliquables).** [STYLE] Vestiaire vu de face : barre à patères, banc bas, chaussures. Quatre manteaux bien séparés centrés à environ 8 % / 45 %, 23 % / 45 %, 81 % / 45 %, 97 % / 45 % (largeur / hauteur depuis le coin haut gauche). Personne.
 
 **img44, caisse de décorations.** [STYLE] Une caisse en carton ouverte, fond blanc, remplie de six types de décorations de couleurs précises : guirlandes de fanions ROSES (#F06292), lampions VERTS (#0c9411), banderole JAUNE (#fafa1e), bouquet de ballons ORANGE (#ff8d0d), rouleaux de serpentins BLEUS (#0b30d9), confettis VIOLETS (#7B1FA2).
 
@@ -238,12 +238,12 @@ Couleurs exactes : rose #F06292, vert #0c9411, jaune #fafa1e, orange #ff8d0d, bl
 **img91, devis du restaurateur.** [STYLE] Un devis sur papier crème avec trombone, en-tête « Atelier du Vieux Bois, restauration de meubles anciens », mention « DEVIS », « Objet : cheval à bascule grandeur nature, trois générations », trois lignes « Poncer », « Repeindre en blanc », « Crinière neuve », « Total : 480 € », et un petit dessin d'un cheval à bascule.
 
 **img77, agenda de Josette (énigme du plan).** [STYLE] Un agenda à couverture bordeaux ouvert. Page de gauche : grille hebdomadaire vide à cases bleutées. Page de droite : écriture cursive noire, texte exact :
-« 08h00 Courses dans le hall d'entrée / 09h00 Gratin et couverts en cuisine / 10h00 Planning des repas dans ma chambre / 11h00 Inspection de la chambre d'Aude / 12h00 Linge de table à la buanderie / 13h00 Dépannage avec Mika au garage / 14h00 Dressage de la table dans la salle à manger / 15h30 Lecture au salon, près d'Hamlet ».
+« 08h00 Courses dans le hall d'entrée / 09h00 Gratin et couverts en cuisine / 10h00 Planning des repas dans ma chambre / 11h00 Inspection de la chambre d'Aude / 12h00 Rangement des manteaux au vestiaire / 13h00 Dépannage avec Mika au garage / 14h00 Dressage de la table dans la salle à manger / 15h30 Lecture au salon, près d'Hamlet ».
 
-**img81, plan de la maison (2000 × 1414, énigme du schéma).** [STYLE] Un plan roulé sur fond blanc montrant neuf pièces en grille de 3 × 3, chacune une petite vignette reconnaissable à son mobilier. Ligne 1 : hall d'entrée (porte et porte-manteaux), salle à manger (table), salon (canapé). Ligne 2 : cuisine (plaques de cuisson), salle de bain (baignoire), garage (outils). Ligne 3 : chambre de Josette (lit et lunettes), chambre d'Aude (lit et livres), buanderie (lave-linge). Des chemins marron relient les pièces. Obligatoires : hall-cuisine, cuisine-chambre de Josette, chambre de Josette-chambre d'Aude, chambre d'Aude-buanderie, buanderie-garage, garage-salle à manger, salle à manger-salon. Fausses pistes autorisées : hall-salle à manger, cuisine-salle de bain, salle de bain-chambre d'Aude. Pas de numéros.
+**img81, plan de la maison (2000 × 1414, énigme du schéma).** [STYLE] Un plan roulé sur fond blanc montrant neuf pièces en grille de 3 × 3, chacune une petite vignette reconnaissable à son mobilier. Ligne 1 : hall d'entrée (porte et porte-manteaux), salle à manger (table), salon (canapé). Ligne 2 : cuisine (plaques de cuisson), salle de bain (baignoire), garage (outils). Ligne 3 : chambre de Josette (lit et lunettes), chambre d'Aude (lit et livres), vestiaire (porte-manteaux). Des chemins marron relient les pièces. Obligatoires : hall-cuisine, cuisine-chambre de Josette, chambre de Josette-chambre d'Aude, chambre d'Aude-vestiaire, vestiaire-garage, garage-salle à manger, salle à manger-salon. Fausses pistes autorisées : hall-salle à manger, cuisine-salle de bain, salle de bain-chambre d'Aude. Pas de numéros.
 
 **img84, smartphone.** [STYLE] Un smartphone droit, écran ouvert sur une application « Où est mon van ? » : plan vu de dessus d'un quartier avec une maison et une rue, une épingle rouge sur la rue devant la maison, un bouton bleu « Localiser » en bas.
 
 **img76 (optionnelle).** [STYLE] Un petit carnet intime à couverture de cuir brun, fermé par un cadenas à code à quatre chiffres (quatre molettes), fond blanc.
 
-**map (1414 × 2000, portrait).** [STYLE] Un « Plan des lieux » vu de dessus, titre manuscrit « Plan des lieux » sur bandeau beige en haut, rose des vents en haut à droite. Plan d'une maison : ligne 1 hall d'entrée, salle à manger, salon ; ligne 2 cuisine, salle de bain avec WC à côté, garage ; ligne 3 chambre de Josette, chambre d'Aude, buanderie. Une rue devant, en haut (extérieur avant), un jardin derrière, en bas (extérieur arrière). Chaque pièce porte une lettre. Légende en bas à gauche, ordre alphabétique : A buanderie, B chambre d'Aude, C chambre de Josette, D cuisine, E devant la maison, F derrière la maison, G garage, H hall d'entrée, I salle à manger, J salle de bain, K salon, L toilettes (WC).
+**map (1414 × 2000, portrait).** [STYLE] Un « Plan des lieux » vu de dessus, titre manuscrit « Plan des lieux » sur bandeau beige en haut, rose des vents en haut à droite. Plan d'une maison : ligne 1 hall d'entrée, salle à manger, salon ; ligne 2 cuisine, salle de bain avec WC à côté, garage ; ligne 3 chambre de Josette, chambre d'Aude, vestiaire. Une rue devant, en haut (extérieur avant), un jardin derrière, en bas (extérieur arrière). Chaque pièce porte une lettre. Légende en bas à gauche, ordre alphabétique : A vestiaire, B chambre d'Aude, C chambre de Josette, D cuisine, E devant la maison, F derrière la maison, G garage, H hall d'entrée, I salle à manger, J salle de bain, K salon, L toilettes (WC).

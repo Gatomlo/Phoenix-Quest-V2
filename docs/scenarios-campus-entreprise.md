@@ -37,7 +37,7 @@ Mobile des aveux de Josette : campus = « un cheval blanc pour enlever l'amour d
 
 ## Variante « maison » (maison d'un particulier)
 
-Hamlet est ici **le vieux cheval à bascule grandeur nature de la famille** (c'est ce qui justifie le van de location : il ne passe pas dans une voiture), qui trône dans le salon depuis trois générations et disparaît à quelques heures des retrouvailles familiales. Chaque lieu du jeu correspond à **une pièce différente** d'une maison type (hall d'entrée, salle de bain, cuisine, salon, salle à manger, WC, deux chambres, extérieur avant et arrière, buanderie, réserve, garage). Les QR codes se collent dans ces pièces ; une maison qui n'a pas une de ces pièces la remplace par la plus proche (ex. balcon pour l'extérieur arrière, placard pour la buanderie). Le salon (le coin d'Hamlet et le canapé) et la salle à manger (le buffet et le coin coloriage) portent chacun deux lieux. Tous les personnages sont des membres de la même famille et n'ont que des prénoms.
+Hamlet est ici **le vieux cheval à bascule grandeur nature de la famille** (c'est ce qui justifie le van de location : il ne passe pas dans une voiture), qui trône dans le salon depuis trois générations et disparaît à quelques heures des retrouvailles familiales. Chaque lieu du jeu correspond à **une pièce différente** d'une maison type (hall d'entrée, salle de bain, cuisine, salon, salle à manger, WC, deux chambres, extérieur avant et arrière, vestiaire, réserve, garage). Les QR codes se collent dans ces pièces ; une maison qui n'a pas une de ces pièces la remplace par la plus proche (ex. balcon pour l'extérieur arrière, placard pour le vestiaire). Le salon (le coin d'Hamlet et le canapé) et la salle à manger (le buffet et le coin coloriage) portent chacun deux lieux. Tous les personnages sont des membres de la même famille et n'ont que des prénoms.
 
 | Hamlet (ferme) | Maison | Pièce |
 |---|---|---|
@@ -51,8 +51,8 @@ Hamlet est ici **le vieux cheval à bascule grandeur nature de la famille** (c'e
 | Solarium (11) | La salle de bain (Papi Jack passe la serpillière) | Salle de bain |
 | Zone pique-nique (20) | La salle à manger : le buffet (il sert de bar) | Salle à manger |
 | Zone de rassemblement (25) | La salle à manger : le coin coloriage | Salle à manger |
-| Labyrinthe de maïs (26, 28, 34, 40, 41) | Chemin vers la buanderie : la cabane de coussins des cousins (parcours à quatre pattes) | Passage |
-| Vestiaire (42, 43) et casiers (31, 38, 39, 45) | La buanderie et une boîte à souvenirs au nom de chaque membre de la famille | Buanderie |
+| Labyrinthe de maïs (26, 28, 34, 40, 41) | Chemin vers le vestiaire : la cabane de coussins des cousins (parcours à quatre pattes) | Passage |
+| Vestiaire (42, 43) et casiers (31, 38, 39, 45) | Le vestiaire et un manteau au nom de chaque membre de la famille (on en fouille les poches) | Vestiaire |
 | Cuisine (52, 53) | La cuisine (fermée à clé) | Cuisine |
 | Réserve (54, 55) | Le grand placard (au fond de la cuisine, clavier à couleurs) | Placard de cuisine |
 | Serre (71, 83) | La chambre d'Aude | Chambre 2 |
@@ -73,9 +73,9 @@ Visuels particuliers pour la maison :
 - **`img35.png` et `img27.png`** : journal d'Aude avec « 04 », « 2019 » et la chasse aux œufs de Pâques dans le jardin, mois effacé ; calendrier des fêtes de famille avec la chasse aux œufs en **avril**.
 - **`img18.png`** : Papi Jack jeune, victoire à un tournoi de pétanque, année **1978** lisible.
 - **`img91.png`** : devis d'un restaurateur de meubles anciens pour la remise à neuf d'un cheval à bascule (trouvé dans la boîte à souvenirs de Josette).
-- **`img43.png`** : buanderie avec 4 boîtes à souvenirs cliquables sur une étagère, aux positions des casiers d'Hamlet (une par personne : Gérard, Jack, Mika, Josette).
-- **`img28.png`** : vue du dessus de la cabane de coussins, couvertures et chaises construite par les cousins, avec ses embranchements ; elle mène à la buanderie (trajet nord, est, ouest, est, nord, ouest, ouest).
-- **`img81.png`** (plan) et **`img77.png`** (agenda de Josette) : le plan montre 9 pièces en grille 3×3 (ligne 1 : hall d'entrée, salle à manger, salon ; ligne 2 : cuisine, salle de bain, garage ; ligne 3 : chambre de Josette, chambre d'Aude, buanderie), numérotées de 1 (haut gauche) à 9 (bas droite). L'agenda donne l'ordre de la journée de Josette : hall (1), cuisine (4), chambre de Josette (7), chambre d'Aude (8), buanderie (9), garage (6), salle à manger (2), salon (3), soit le schéma 1-4-7-8-9-6-2-3. La salle de bain (5) n'est jamais visitée.
+- **`img43.png`** : vestiaire avec 4 manteaux cliquables sur une barre à patères, aux positions des casiers d'Hamlet (une par personne : Gérard, Jack, Mika, Josette).
+- **`img28.png`** : vue du dessus de la cabane de coussins, couvertures et chaises construite par les cousins, avec ses embranchements ; elle mène au vestiaire (trajet nord, est, ouest, est, nord, ouest, ouest).
+- **`img81.png`** (plan) et **`img77.png`** (agenda de Josette) : le plan montre 9 pièces en grille 3×3 (ligne 1 : hall d'entrée, salle à manger, salon ; ligne 2 : cuisine, salle de bain, garage ; ligne 3 : chambre de Josette, chambre d'Aude, vestiaire), numérotées de 1 (haut gauche) à 9 (bas droite). L'agenda donne l'ordre de la journée de Josette : hall (1), cuisine (4), chambre de Josette (7), chambre d'Aude (8), vestiaire (9), garage (6), salle à manger (2), salon (3), soit le schéma 1-4-7-8-9-6-2-3. La salle de bain (5) n'est jamais visitée.
 - Les prompts Gemini de toutes les images sont dans `docs/prompts-images-maison.md`.
 
 ## Principe : déployable partout
@@ -150,20 +150,20 @@ Les images de personnages (`img4`, `img6`, `img6B`, `img9`, `img9bis`, `img16`, 
 | `img23.png` | 23 | person | Gérard Manswaf | Gérard Manswaf | Gérard Manswaf | Gérard |
 | `img23B.png` | 24 | person | Gérard Manswaf | Gérard Manswaf | Gérard Manswaf | Gérard |
 | `img25.png` | 25 | location | Zone de rassemblement | Point de rassemblement | Point de rassemblement | La salle à manger : le coin coloriage |
-| `img26.png` | 26 | location | Chemin vers le vestiaire | Chemin vers le vestiaire | Chemin vers le vestiaire | Chemin vers la buanderie |
+| `img26.png` | 26 | location | Chemin vers le vestiaire | Chemin vers le vestiaire | Chemin vers le vestiaire | Chemin vers le vestiaire |
 | `img27.png` | 27 | object | Un calendrier de plantations | Un calendrier des événements | Un calendrier des salons | Un calendrier des fêtes de famille |
 | `img28.png` | 28 | location | Labyrinthe-1 | Labyrinthe-1 | Labyrinthe-1 | Cabane-1 |
-| `img31.png` | 31 | location | Casier de Gérard | Casier de Gérard | Casier de Gérard | Boîte à souvenirs de Gérard |
+| `img31.png` | 31 | location | Casier de Gérard | Casier de Gérard | Casier de Gérard | Le manteau de Gérard |
 | `img34.png` | 34 | location | Labyrinthe-2 | Labyrinthe-2 | Labyrinthe-2 | Cabane-2 |
 | `img35.png` | 35 | object | Le journal d'Aude | Le journal d'Aude | Le cahier d'Aude | Le journal d'Aude |
-| `img38.png` | 38 | location | Casier de Jack | Casier de Jack | Casier de Jack | Boîte à souvenirs de Jack |
-| `img39.png` | 39 | location | Casier de Mika | Casier de Mika | Casier de Mika | Boîte à souvenirs de Mika |
+| `img38.png` | 38 | location | Casier de Jack | Casier de Jack | Casier de Jack | Le manteau de Jack |
+| `img39.png` | 39 | location | Casier de Mika | Casier de Mika | Casier de Mika | Le manteau de Mika |
 | `img28.png` | 40 | location | Labyrinthe-3 | Labyrinthe-3 | Labyrinthe-3 | Cabane-3 |
-| `img28.png` | 41 | location | Chemin vers Le vestiaire | Chemin vers Le vestiaire | Chemin vers Le vestiaire | Chemin vers la buanderie |
-| `img42.png` | 42 | location | Le vestiaire | Le vestiaire | Le vestiaire | La buanderie |
-| `img43.png` | 43 | location | Le vestiaire | Le vestiaire | Le vestiaire | La buanderie |
+| `img28.png` | 41 | location | Chemin vers Le vestiaire | Chemin vers Le vestiaire | Chemin vers Le vestiaire | Chemin vers le vestiaire |
+| `img42.png` | 42 | location | Le vestiaire | Le vestiaire | Le vestiaire | Le vestiaire |
+| `img43.png` | 43 | location | Le vestiaire | Le vestiaire | Le vestiaire | Le vestiaire |
 | `img44.png` | 44 | object | Nourriture pour animaux | Caisse de matériel | Caisse de matériel | Caisse de décorations |
-| `img45.png` | 45 | location | Casier de Josette | Casier de Josette | Casier de Josette | Boîte à souvenirs de Josette |
+| `img45.png` | 45 | location | Casier de Josette | Casier de Josette | Casier de Josette | Le manteau de Josette |
 | `img6B.png` | 47 | person | Mika Nard | Mika Nard | Mika Nard | Mika |
 | `img48.png` | 48 | object | Un badge | Un badge | Un badge | Un bracelet de festival |
 | `img52.png` | 52 | location | Cuisine | Cuisine | Cuisine | La cuisine |

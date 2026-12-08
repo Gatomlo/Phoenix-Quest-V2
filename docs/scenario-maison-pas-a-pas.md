@@ -8,7 +8,7 @@
 - 48 · Un bracelet de festival (object) [facult.] — Bracelet de Julian. À lui rendre (9) : il est innocent.
 - 97 · Des empreintes (object) [facult.] — Empreintes de bottes de cow-boy. À montrer à Mika (144) : il est innocent.
 - 11 · Les toilettes (WC) (location) — Toilettes (WC) : Jack (4) ; le trousseau de clés (12) s'y trouve.
-- 12 · Trousseau de clés (object) — Trousseau : ouvre la cuisine (52), la chambre d'Aude (71) et la buanderie (42).
+- 12 · Trousseau de clés (object) — Trousseau : ouvre la cuisine (52), la chambre d'Aude (71) et le vestiaire (42).
 - 4 · Jack Lay (person) [narr.] — Jack se retire après avoir donné le trousseau (il revient via sa boîte à souvenirs, 38).
 - 3 · Le garage (location) — Garage : Mika (6).
 - 6 · Mika Nard (person) — Mika envoie chercher la caisse de piles dans la cuisine.
@@ -25,7 +25,7 @@
 - 23 · Gérard Manswaf (person) — Gérard refuse de parler sans ses chips : associer la caisse (17).
 - 17 · Une caisse de chips (object) — Chips à rapporter à Gérard.
 - 21 · Gérard Manswaf (person) — Gérard remercie. Associer l'affiche du spectacle (14) pour qu'il parle (24).
-- 24 · Gérard Manswaf (person) — Gérard clame son innocence ; ouvre devant la maison (25) et le chemin vers la buanderie (26). Lettre de refus dans sa boîte à souvenirs (31).
+- 24 · Gérard Manswaf (person) — Gérard clame son innocence ; ouvre devant la maison (25) et le chemin vers le vestiaire (26). Lettre de refus dans la poche de son manteau (31).
 - 7 · Le salon : le canapé (location) — Salon (canapé) : Julian (9).
 - 9 · Julian Immator (person) — Julian donne l'indice du code (date) et ouvre 71. Lui associer le bracelet (48) pour 56.
 - 56 · Julian Immator (person) [facult.] — Julian sincère : piste suivante.
@@ -38,22 +38,22 @@
 - 80 · Aude Hergine (person) — Aude donne l'affiche du spectacle (14) et renvoie vers Gérard.
 - 14 · Affiche du spectacle (object) — À montrer à Gérard (21).
 - 15 · Ruf le chien (object) — Compagnon de Mika, à scanner dans son lieu (3). Il guide dans la cabane de coussins : le rescanner à chaque étape.
-- 26 · Chemin vers la buanderie (location) — Chemin vers la buanderie : associer Ruf (chien) (15).
+- 26 · Chemin vers le vestiaire (location) — Chemin vers le vestiaire : associer Ruf (chien) (15).
 - 28 · Cabane-1 (location) — Cabane-1 : rescanner Ruf (chien).
 - 34 · Cabane-2 (location) — Cabane-2 : rescanner Ruf (chien).
 - 40 · Cabane-3 (location) — Cabane-3 : rescanner Ruf (chien).
-- 41 · Chemin vers la buanderie (location) — CADENAS DIRECTIONNEL : Nord, Est, Ouest, Est, Nord, Ouest, Ouest (n, e, o, e, n, o, o) — c'est le chemin parcouru avec Ruf.
-- 42 · La buanderie (location) — Buanderie verrouillée : associer le trousseau (12).
-- 43 · La buanderie (location) — CADENAS SÉLECTEUR : cliquer sur une boîte à souvenirs pour le fouiller (31 Gérard, 38 Jack, 39 Mika, 45 Josette).
-- 31 · Boîte à souvenirs de Gérard (location) [facult.] — Lettre de refus : confirme l'innocence de Gérard.
-- 39 · Boîte à souvenirs de Mika (location) [facult.] — Chapeau et bottes de cow-boy : explique les empreintes de Mika.
-- 38 · Boîte à souvenirs de Jack (location) — Carnet de Jack (76) ; retire Jack (4).
+- 41 · Chemin vers le vestiaire (location) — CADENAS DIRECTIONNEL : Nord, Est, Ouest, Est, Nord, Ouest, Ouest (n, e, o, e, n, o, o) — c'est le chemin parcouru avec Ruf.
+- 42 · Le vestiaire (location) — Buanderie verrouillée : associer le trousseau (12).
+- 43 · Le vestiaire (location) — CADENAS SÉLECTEUR : cliquer sur une boîte à souvenirs pour le fouiller (31 Gérard, 38 Jack, 39 Mika, 45 Josette).
+- 31 · Le manteau de Gérard (location) [facult.] — Lettre de refus : confirme l'innocence de Gérard.
+- 39 · Le manteau de Mika (location) [facult.] — Chapeau et bottes de cow-boy : explique les empreintes de Mika.
+- 38 · Le manteau de Jack (location) — Carnet de Jack (76) ; retire Jack (4).
 - 76 · Le carnet de Papi (object) — CADENAS CHIFFRES : 1978 (année de la photo 18). Donne la facture de location (72).
 - 72 · Facture de location (object) — Preuve : facture de location d'un van. Débloque le lieu de Jack (73).
 - 73 · Les toilettes de Papi (location) [narr.] — Toilettes de Papi : le coin tranquille de Jack (74).
 - 74 · Jack Lay (person) [narr.] — Associer la facture (72) pour obtenir son explication (75).
 - 75 · Jack Lay (person) [narr.] — Jack : c'est Josette qui lui a demandé de louer le van.
-- 45 · Boîte à souvenirs de Josette (location) [narr.] — Boîte à souvenirs de Josette : photo de Mika (91) et collection de livres (19).
+- 45 · Le manteau de Josette (location) [narr.] — Le manteau de Josette : photo de Mika (91) et collection de livres (19).
 - 91 · Une photo de Mika (object) [narr.] — Josette est amoureuse de Mika.
 - 19 · Une collection de livres (object) [narr.] — À associer à Josette avec le livre (10).
 - 5 · La chambre de Josette (location) [narr.] — Chambre de Josette : Josette (16).

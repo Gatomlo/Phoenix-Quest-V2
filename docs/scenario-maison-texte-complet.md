@@ -95,7 +95,7 @@ Une caisse qui contient des paquets de chips.
 Merci pour votre aide. C'est très gentil, de mon côté j'ai été très impoli, je ne me suis même pas présenté. Je suis Gérard, l'oncle qui tient le bar de toutes les fêtes de famille. Je ne vois pas trop comment je pourrais vous aider, mais si vous avez une question, je vous répondrai volontiers.
 
 **24 · Gérard** (person)
-Ah vous venez pour l'histoire du spectacle. Je me doutais bien que ça me retomberait dessus. Mais je suis innocent! Le comité des fêtes a refusé mon projet, Hamlet ne m'aurait servi à rien. La preuve est dans ma boîte à souvenirs, à la buanderie. Allez vérifier, ou livrez-moi au petit neveu policier, il est dans la salle à manger.
+Ah vous venez pour l'histoire du spectacle. Je me doutais bien que ça me retomberait dessus. Mais je suis innocent! Le comité des fêtes a refusé mon projet, Hamlet ne m'aurait servi à rien. La preuve est dans la poche de mon manteau, au vestiaire. Allez vérifier, ou livrez-moi au petit neveu policier, il est dans la salle à manger.
 
 **7 · Le salon : le canapé** (location)
 Le canapé du salon, quartier général des cousins. Vous devriez pouvoir y trouver Julian, le cousin qui organise toutes les fêtes de famille.
@@ -141,8 +141,8 @@ L'affiche du spectacle de famille que l'oncle Gérard, barman de toutes les fêt
 Ruf, le chien de Mika, semble beaucoup vous apprécier. Il a décidé de vous suivre.
 *Indice : Ruf est un animal qui a sans aucun doute beaucoup de flair.*
 
-**26 · Chemin vers la buanderie** (location)
-Les cousins ont construit une immense cabane de coussins, de couvertures et de chaises pour la fête, et elle bloque le passage jusqu'à la buanderie. Il va falloir la traverser à quatre pattes sans s'y perdre, et trouver de l'aide pour cela. Il y a un mouchoir parfumé par terre, si seulement vous aviez du flair pour remonter la piste.
+**26 · Chemin vers le vestiaire** (location)
+Les cousins ont construit une immense cabane de coussins, de couvertures et de chaises pour la fête, et elle bloque le passage jusqu'au vestiaire. Il va falloir la traverser à quatre pattes sans s'y perdre, et trouver de l'aide pour cela. Il y a un mouchoir parfumé par terre, si seulement vous aviez du flair pour remonter la piste.
 *Indice : Le fidèle compagnon de Mika devrait pouvoir vous aider.*
 
 **28 · Cabane-1** (location)
@@ -155,27 +155,27 @@ Après vous avoir entraîné sur la gauche, sous un drap tendu entre deux chaise
 **40 · Cabane-3** (location)
 Le chien vous traîne une nouvelle fois vers l'avant, sous la table basse, avant de vous faire bifurquer à gauche. Vous ne devriez plus être très loin.
 
-**41 · Chemin vers la buanderie** (location)
-Après un dernier virage à gauche, vous sortez de la cabane, devant la buanderie. Malheureusement, le lapin des enfants, qui s'est échappé de sa cage, a jailli d'un tas de coussins et Ruf s'est lancé à ses trousses. Il vous a traîné à sa suite. Vous revoilà à l'entrée de la cabane et Ruf est parti de son côté. Serez-vous capable de rejoindre la buanderie par vous-même ?
+**41 · Chemin vers le vestiaire** (location)
+Après un dernier virage à gauche, vous sortez de la cabane, devant le vestiaire. Malheureusement, le lapin des enfants, qui s'est échappé de sa cage, a jailli d'un tas de coussins et Ruf s'est lancé à ses trousses. Il vous a traîné à sa suite. Vous revoilà à l'entrée de la cabane et Ruf est parti de son côté. Serez-vous capable de rejoindre le vestiaire par vous-même ?
 *Indice : Si vous ne vous souvenez plus du chemin, il serait peut-être utile de le parcourir à nouveau.*
 
-**42 · La buanderie** (location)
-Vous voilà devant la porte de la buanderie, mais vous n'êtes pas au bout de vos peines. Josette l'a fermée à clé pour protéger le linge de table repassé pour ce soir.
+**42 · Le vestiaire** (location)
+Vous voilà devant la porte du vestiaire, mais vous n'êtes pas au bout de vos peines. Josette l'a fermée à clé pour que les cousins n'y jettent pas leurs manteaux en vrac avant l'arrivée de la belle-famille.
 *Indice : Si vous aviez le trousseau de clés de Papi Jack, vous auriez sûrement un moyen d'ouvrir la porte.*
 
-**43 · La buanderie** (location)
-Vous êtes enfin dans la buanderie, où la famille range ses souvenirs : chacun a sa boîte à son nom sur l'étagère. Visiblement, il n'y a pas que la boîte de Gérard qui est ouverte. Vous pourriez en profiter pour jeter un œil dedans.
-*Indice : Il vous suffit d'ouvrir une boîte à souvenirs pour la fouiller.*
+**43 · Le vestiaire** (location)
+Vous êtes enfin dans le vestiaire, où la famille a accroché ses manteaux : chacun a sa patère à son nom. Visiblement, il n'y a pas que le manteau de Gérard dont la poche est entrouverte. Vous pourriez en profiter pour jeter un œil dans les autres.
+*Indice : Il vous suffit de toucher un manteau pour en fouiller les poches.*
 
-**31 · Boîte à souvenirs de Gérard** (location)
-C'est la boîte à souvenirs de Gérard, rangée sur l'étagère de la buanderie. En fouillant un peu dans les papiers, vous parvenez à trouver une lettre du comité des fêtes qui indique ne pas être intéressé par le projet de spectacle avec Hamlet.
-*Indice : Gérard semble avoir dit la vérité. Vous devriez profiter d'être là pour fouiller les autres boîtes à souvenirs.*
+**31 · Le manteau de Gérard** (location)
+C'est le manteau de Gérard, accroché au vestiaire. En fouillant les poches, vous parvenez à trouver une lettre du comité des fêtes qui indique ne pas être intéressé par le projet de spectacle avec Hamlet.
+*Indice : Gérard semble avoir dit la vérité. Vous devriez profiter d'être là pour fouiller les autres manteaux.*
 
-**39 · Boîte à souvenirs de Mika** (location)
-C'est la boîte à souvenirs de Mika, rangée sur l'étagère de la buanderie, elle ne contient pas grand-chose à part un chapeau et une paire de bottes de cow-boy.
+**39 · Le manteau de Mika** (location)
+C'est le poncho de Mika, accroché au vestiaire, ses poches ne contiennent pas grand-chose. Sous la patère, on trouve seulement un chapeau et une paire de bottes de cow-boy.
 
-**38 · Boîte à souvenirs de Jack** (location)
-C'est la boîte à souvenirs de Papi Jack, rangée sur l'étagère de la buanderie mais on dirait plutôt un vieux grenier. Il y a un carnet intime dedans.
+**38 · Le manteau de Jack** (location)
+C'est le manteau de Papi Jack, accroché au vestiaire. Ses poches ressemblent plutôt à un vieux grenier : boules de pétanque, bouts de ficelle, mouchoirs… Il y a aussi un carnet intime dedans.
 
 **76 · Le carnet de Papi** (object)
 Le carnet est verrouillé par un code. Cela doit sans doute être un nombre important pour Papi Jack
@@ -190,17 +190,17 @@ Bienvenue dans le coin préféré de Papi : une porte qui ferme à clé, une pil
 
 **74 · Jack** (person)
 Je vois que vous avez trouvé mon petit coin tranquille. Vous avez d'autres questions ? Je vous écoute.
-*Indice : Que pense-t-il de la facture que vous avez trouvée dans sa boîte à souvenirs ?*
+*Indice : Que pense-t-il de la facture que vous avez trouvée dans la poche de son manteau ?*
 
 **75 · Jack** (person)
 Je sais que les apparences sont contre moi, mais je vous assure que je ne suis pour rien dans la disparition d'Hamlet. J'aurais bien voulu aider ce brave Hamlet à réaliser son rêve de quitter le salon pour devenir cheval de carrousel, mais je suis trop vieux pour me lancer là-dedans. Quant au véhicule, c'est Josette qui m'a demandé d'en louer un pour elle car elle n'avait pas le temps de s'en occuper. C'est à elle que vous devriez montrer ce bon de commande.
 *Indice : Il a l'air sincère. Si vous alliez en parler avec Josette ?*
 
-**45 · Boîte à souvenirs de Josette** (location)
-C'est la boîte à souvenirs de Josette, rangée sur l'étagère de la buanderie. Il y a un devis accroché à la porte et une collection de livres.
+**45 · Le manteau de Josette** (location)
+C'est le manteau de Josette, accroché au vestiaire. Il y a un devis qui dépasse de la poche et une collection de livres dans son grand sac.
 
 **91 · Le devis du restaurateur** (object)
-Il semblerait que Josette n'ait pas tout dit sur ses projets pour Hamlet. Ce devis vient d'un restaurateur de meubles anciens : il chiffre une remise à neuf complète du vieux cheval à bascule.
+Il semblerait que Josette n'ait pas tout dit sur ses projets pour Hamlet. Ce devis, trouvé dans la poche de son manteau, vient d'un restaurateur de meubles anciens : il chiffre une remise à neuf complète du vieux cheval à bascule.
 
 **19 · Une collection de livres** (object)
 Il s'agit d'une pile de romans d'amour empruntés à la bibliothèque municipale. Il en manque un, cela doit être celui qui traînait dans le coin d'Hamlet. Vous devriez interroger Josette à propos de ces livres.

@@ -42,7 +42,7 @@
     },
     {
       "stepId": 12,
-      "note": "Trousseau : ouvre la cuisine (52), la chambre d'Aude (71) et la buanderie (42).",
+      "note": "Trousseau : ouvre la cuisine (52), la chambre d'Aude (71) et le vestiaire (42).",
       "location": ""
     },
     {
@@ -127,7 +127,7 @@
     },
     {
       "stepId": 24,
-      "note": "Gérard clame son innocence ; ouvre le coin coloriage (25) et le chemin vers la buanderie (26). Lettre de refus dans sa boîte à souvenirs (31).",
+      "note": "Gérard clame son innocence ; ouvre le coin coloriage (25) et le chemin vers le vestiaire (26). Lettre de refus dans sa boîte à souvenirs (31).",
       "location": ""
     },
     {
@@ -192,7 +192,7 @@
     },
     {
       "stepId": 26,
-      "note": "Chemin vers la buanderie : associer Ruf (chien) (15).",
+      "note": "Chemin vers le vestiaire : associer Ruf (chien) (15).",
       "location": ""
     },
     {
@@ -217,7 +217,7 @@
     },
     {
       "stepId": 42,
-      "note": "Buanderie verrouillée : associer le trousseau (12).",
+      "note": "Vestiaire verrouillée : associer le trousseau (12).",
       "location": ""
     },
     {
