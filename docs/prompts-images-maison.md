@@ -11,7 +11,7 @@
 7. Les personnages des images 149 à 156 étaient découpés sur fond blanc. Gardez un fond blanc uni.
 
 **STYLE (à coller en tête de chaque prompt)**
-> Illustration vectorielle 2D, style dessin animé « flat design », couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets, aucun texte sauf celui demandé, pas de filigrane. Format paysage 3:2.
+> illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé. Format paysage 3:2.
 
 ## Fiche des personnages
 
@@ -93,7 +93,7 @@
 ```
 Crée une planche de personnages (character sheet) pour un jeu d'enquête familial humoristique, à utiliser ensuite comme référence visuelle unique pour toutes les illustrations du jeu.
 
-STYLE : illustration vectorielle 2D, style dessin animé « flat design », couleurs vives et chaudes, aplats de couleur avec ombres douces, traits nets et propres, proportions réalistes mais sympathiques (pas de caricature excessive), expressions souriantes. Aucun filigrane. Fond blanc uni. Format paysage 3:2.
+STYLE : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé. Fond blanc uni. Format paysage 3:2.
 
 COMPOSITION : tous les personnages debout, de face, de la tête aux pieds, bien séparés les uns des autres, alignés sur une seule rangée de gauche à droite dans cet ordre : Julian, Aude, Josette, Mika, Hamlet (le cheval à bascule), Papi Jack, Gérard. Devant, au premier plan : le petit neveu et le chien Ruf. Le prénom de chaque personnage est écrit en petit sous lui, en police simple et lisible. Aucun autre texte.
 
