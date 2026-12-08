@@ -586,7 +586,7 @@
       "closed": true,
       "name": "Chemin vers la buanderie",
       "media": "img26.png",
-      "description": "La buanderie est au bout d'un labyrinthe de cartons de déménagement qui encombre le passage. Il va falloir trouver de l'aide pour s'y retrouver. Il y a un mouchoir parfumé par terre, si seulement vous aviez du flair pour remonter la piste.",
+      "description": "Les cousins ont construit une immense cabane de coussins, de couvertures et de chaises pour la fête, et elle bloque le passage jusqu'à la buanderie. Il va falloir la traverser à quatre pattes sans s'y perdre, et trouver de l'aide pour cela. Il y a un mouchoir parfumé par terre, si seulement vous aviez du flair pour remonter la piste.",
       "hint": "Le fidèle compagnon de Mika devrait pouvoir vous aider.",
       "toAdd": [],
       "toRemove": [],
@@ -626,10 +626,10 @@
       "code": "AB2798-2",
       "default": false,
       "closed": false,
-      "name": "Labyrinthe-1",
+      "name": "Cabane-1",
       "media": "img28.png",
-      "description": "Le chien vous tire droit devant dans le labyrinthe de cartons avant de vous faire tourner à droite. Ruf semble attendre des instructions. Vous devriez peut-être lui ordonner de continuer à flairer la piste.",
-      "hint": "Vous devriez peut-être lui ordonner de continuer à flairer la piste dans le labyrinthe. Comment lui aviez-vous fait la première fois ?",
+      "description": "Le chien vous entraîne à quatre pattes tout droit sous les couvertures avant de tourner à droite entre deux piles de coussins. Ruf semble attendre des instructions. Vous devriez peut-être lui ordonner de continuer à flairer la piste.",
+      "hint": "Vous devriez peut-être lui ordonner de continuer à flairer la piste dans la cabane. Comment lui aviez-vous fait la première fois ?",
       "toAdd": [],
       "toRemove": [],
       "needBefore": 26,
@@ -668,9 +668,9 @@
       "code": "AB2798-3",
       "default": false,
       "closed": false,
-      "name": "Labyrinthe-2",
+      "name": "Cabane-2",
       "media": "img34.png",
-      "description": "Après vous avoir entraîné sur la gauche, le chien vous oblige à tourner à droite.",
+      "description": "Après vous avoir entraîné sur la gauche, sous un drap tendu entre deux chaises, le chien vous oblige à tourner à droite.",
       "hint": null,
       "toAdd": [
         28
@@ -758,9 +758,9 @@
       "code": "AB2798-4",
       "default": false,
       "closed": false,
-      "name": "Labyrinthe-3",
+      "name": "Cabane-3",
       "media": "img28.png",
-      "description": "Le chien vous traîne une nouvelle fois vers l'avant, avant de vous faire bifurquer à gauche. Vous ne devriez plus être très loin.",
+      "description": "Le chien vous traîne une nouvelle fois vers l'avant, sous la table basse, avant de vous faire bifurquer à gauche. Vous ne devriez plus être très loin.",
       "hint": null,
       "toAdd": [
         34
@@ -791,7 +791,7 @@
       "closed": false,
       "name": "Chemin vers la buanderie",
       "media": "img28.png",
-      "description": "Après un dernier virage à gauche, vous êtes arrivé devant la buanderie. Malheureusement, Ruf a coursé le chat du voisin. Il vous a traîné à sa suite. Vous revoilà au point de départ et Ruf est parti de son côté. Serez-vous capable de rejoindre la buanderie par vous-même ?",
+      "description": "Après un dernier virage à gauche, vous sortez de la cabane, devant la buanderie. Malheureusement, Ruf a coursé le chat du voisin. Il vous a traîné à sa suite. Vous revoilà à l'entrée de la cabane et Ruf est parti de son côté. Serez-vous capable de rejoindre la buanderie par vous-même ?",
       "hint": "Si vous ne vous souvenez plus du chemin, il serait peut-être utile de le parcourir à nouveau.",
       "toAdd": [
         34

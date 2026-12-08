@@ -51,7 +51,7 @@ Hamlet est ici **le vieux cheval à bascule de la famille**, qui trône dans le 
 | Solarium (11) | Les toilettes (WC) | WC |
 | Zone pique-nique (20) | La salle à manger (le buffet sert de bar) | Salle à manger |
 | Zone de rassemblement (25) | Devant la maison | Extérieur avant |
-| Labyrinthe de maïs (26, 28, 34, 40, 41) | Chemin vers la buanderie : labyrinthe de cartons de déménagement | Passage |
+| Labyrinthe de maïs (26, 28, 34, 40, 41) | Chemin vers la buanderie : la cabane de coussins des cousins (parcours à quatre pattes) | Passage |
 | Vestiaire (42, 43) et casiers (31, 38, 39, 45) | La buanderie et un placard par personne | Buanderie |
 | Cuisine (52, 53) | La cuisine (fermée à clé) | Cuisine |
 | Réserve (54, 55) | La réserve (au fond de la cuisine) | Réserve |
@@ -72,7 +72,7 @@ Visuels particuliers pour la maison :
 - **`img35.png` et `img27.png`** : journal d'Aude avec « 04 », « 2019 » et la chasse aux œufs de Pâques dans le jardin, mois effacé ; calendrier des fêtes de famille avec la chasse aux œufs en **avril**.
 - **`img18.png`** : Papi Jack jeune, victoire à un tournoi de pétanque, année **1978** lisible.
 - **`img43.png`** : buanderie avec 4 placards cliquables aux positions des casiers d'Hamlet (un par personne : Gérard, Jack, Mika, Josette).
-- **`img28.png`** : vue d'un labyrinthe de cartons de déménagement qui mène à la buanderie (trajet nord, est, ouest, est, nord, ouest, ouest).
+- **`img28.png`** : vue du dessus de la cabane de coussins, couvertures et chaises construite par les cousins, avec ses embranchements ; elle mène à la buanderie (trajet nord, est, ouest, est, nord, ouest, ouest).
 - **`img81.png`** (plan) : 9 pièces de la maison en grille 3×3 (par exemple hall, salon, salle à manger, cuisine, salle de bain, WC, chambre 1, chambre 2, garage) ; le tracé relie les cases dans l'ordre 1-4-7-8-9-6-2-3.
 
 ## Principe : déployable partout
@@ -149,13 +149,13 @@ Les images de personnages (`img4`, `img6`, `img6B`, `img9`, `img9bis`, `img16`, 
 | `img25.png` | 25 | location | Zone de rassemblement | Point de rassemblement | Point de rassemblement | Devant la maison |
 | `img26.png` | 26 | location | Chemin vers le vestiaire | Chemin vers le vestiaire | Chemin vers le vestiaire | Chemin vers la buanderie |
 | `img27.png` | 27 | object | Un calendrier de plantations | Un calendrier des événements | Un calendrier des salons | Un calendrier des fêtes de famille |
-| `img28.png` | 28 | location | Labyrinthe-1 | Labyrinthe-1 | Labyrinthe-1 | Labyrinthe-1 |
+| `img28.png` | 28 | location | Labyrinthe-1 | Labyrinthe-1 | Labyrinthe-1 | Cabane-1 |
 | `img31.png` | 31 | location | Casier de Gérard | Casier de Gérard | Casier de Gérard | Placard de Gérard |
-| `img34.png` | 34 | location | Labyrinthe-2 | Labyrinthe-2 | Labyrinthe-2 | Labyrinthe-2 |
+| `img34.png` | 34 | location | Labyrinthe-2 | Labyrinthe-2 | Labyrinthe-2 | Cabane-2 |
 | `img35.png` | 35 | object | Le journal d'Aude | Le journal d'Aude | Le cahier d'Aude | Le journal d'Aude |
 | `img38.png` | 38 | location | Casier de Jack | Casier de Jack | Casier de Jack | Placard de Jack |
 | `img39.png` | 39 | location | Casier de Mika | Casier de Mika | Casier de Mika | Placard de Mika |
-| `img28.png` | 40 | location | Labyrinthe-3 | Labyrinthe-3 | Labyrinthe-3 | Labyrinthe-3 |
+| `img28.png` | 40 | location | Labyrinthe-3 | Labyrinthe-3 | Labyrinthe-3 | Cabane-3 |
 | `img28.png` | 41 | location | Chemin vers Le vestiaire | Chemin vers Le vestiaire | Chemin vers Le vestiaire | Chemin vers la buanderie |
 | `img42.png` | 42 | location | Le vestiaire | Le vestiaire | Le vestiaire | La buanderie |
 | `img43.png` | 43 | location | Le vestiaire | Le vestiaire | Le vestiaire | La buanderie |
