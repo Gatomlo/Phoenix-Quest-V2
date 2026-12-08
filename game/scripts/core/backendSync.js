@@ -22,6 +22,22 @@ function teamToken() {
   return getItem(KEYS.BACKEND_TEAM_TOKEN, null);
 }
 
+// Interroge le serveur sur un code saisi (session animateur ou code de jeu
+// jamais utilisé) pour pouvoir demander confirmation avant de lancer le chrono.
+export async function checkCode(code) {
+  const response = await fetch(`${BACKEND_URL}/api/codes/check`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ code })
+  });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(data.error || 'Code inconnu');
+  return data;
+}
+
+export function getSessionOrigin() { return getItem(KEYS.SESSION_ORIGIN, 'admin'); }
+export function getSessionExpiresAt() { return getItem(KEYS.SESSION_EXPIRES_AT, null); }
+
 export async function joinSession(sessionCode, teamName) {
   const response = await fetch(`${BACKEND_URL}/api/sessions/${encodeURIComponent(sessionCode)}/join`, {
     method: 'POST',
@@ -51,6 +67,8 @@ function applyJoinResult(sessionCode, teamName, data) {
   setItem(KEYS.BACKEND_SESSION_CODE, sessionCode);
   setItem(KEYS.BACKEND_TEAM_NAME, teamName);
   setItem(KEYS.SESSION_SETTINGS_OVERRIDE, data.session?.settingsOverride || {});
+  setItem(KEYS.SESSION_ORIGIN, data.session?.origin || 'admin');
+  setItem(KEYS.SESSION_EXPIRES_AT, data.session?.expiresAt || null);
   restoreLocalState(data.localState);
 }
 
@@ -65,6 +83,11 @@ const RESUMABLE_KEYS = [
   KEYS.START_TIME, KEYS.PROGRESS_BAR_VALUE, KEYS.STEPS_IN_PROGRESS_BAR,
   KEYS.MAIL_SENDED, KEYS.GAME_FINISHED, KEYS.SCORE, KEYS.GROUP_NAME, KEYS.GROUP_MAIL
 ];
+
+// Remise à zéro demandée par l'administration : efface la progression locale.
+export function clearProgress() {
+  RESUMABLE_KEYS.forEach((key) => localStorage.removeItem(key));
+}
 
 function collectLocalState() {
   const out = {};
@@ -199,7 +222,7 @@ export async function fetchChatHistory() {
   return data.messages;
 }
 
-export function subscribeToTeamStream({ onMessage, onUnlock, onHintsSync, onSessionStatus }) {
+export function subscribeToTeamStream({ onMessage, onUnlock, onHintsSync, onSessionStatus, onReset }) {
   if (!hasJoinedSession()) return null;
   const url = `${BACKEND_URL}/api/teams/${teamId()}/stream?token=${encodeURIComponent(teamToken())}`;
   const source = new EventSource(url);
@@ -216,11 +239,14 @@ export function subscribeToTeamStream({ onMessage, onUnlock, onHintsSync, onSess
         status: data.sessionStatus,
         pauseMessage: data.pauseMessage,
         pausedAt: data.pausedAt,
-        totalPausedMs: data.totalPausedMs
+        totalPausedMs: data.totalPausedMs,
+        origin: data.origin,
+        expiresAt: data.expiresAt
       });
     }
   });
   source.addEventListener('hint-adjust', (e) => onHintsSync?.(JSON.parse(e.data).hintsCount));
+  source.addEventListener('reset', () => onReset?.());
   source.addEventListener('session-status', (e) => onSessionStatus?.(JSON.parse(e.data)));
   return source;
 }

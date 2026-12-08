@@ -493,3 +493,9 @@ line { stroke: var(--accent-d) !important; }
   .tab { min-width: 48px; }
   .digit { width: 64px; font-size: 38px; }
 }
+
+/* Codes de jeu : validité + confirmation de démarrage */
+.validity { font-size: .78rem; font-weight: 600; color: var(--muted, #7a6a58); white-space: nowrap; }
+.validity.warn { color: #c2410c; }
+.code-confirm { background: var(--soft); border-radius: 14px; padding: .75rem 1rem; margin: .5rem 0; }
+.code-confirm .btn { margin-right: .4rem; }

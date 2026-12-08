@@ -41,6 +41,7 @@
 				<h2 id="sessionLockedTitle">Session terminée</h2>
 				<p id="sessionLockedMessage">L'animateur a clôturé cette session de jeu. Merci d'avoir joué !</p>
 				<p id="sessionLockedCustomMessage" class="session-locked-custom" hidden></p>
+				<a id="sessionLockedGuideLink" class="btn btn-secondary" href="guide.html" hidden>Voir le guide de solution</a>
 				<button id="sessionLockedLeaderboardButton" type="button" class="btn btn-secondary" data-open-modal="leaderboardModal" hidden>Voir le classement</button>
 			</div>
 		</div>
@@ -50,6 +51,7 @@
 				<!-- Anneau de progression : #myProgress / #myBar gardent leur rôle (rempli par syncProgressBar, retiré si la barre est désactivée). -->
 				<div id="myProgress" class="ring" role="progressbar" aria-label="Progression" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"><span id="myBar"></span></div>
 				<span id="timer" class="timer">Prêt ?</span>
+				<span id="validity" class="validity" hidden></span>
 				<span class="spacer"></span>
 				<button id="chatButton" type="button" class="iconbtn gameInterfaceButton" data-open-modal="chatModal" aria-label="Messages" hidden>
 					<span id="chatUnreadDot" hidden></span>
@@ -210,11 +212,16 @@
 					<div class="login-logo"><img id="mobileLogo" src="medias/logoComplet.png" alt="" data-brand-logo="light"></div>
 					<h5 class="login-title" data-brand-name>Bienvenue aux enquêtes du Phoenix</h5>
 					<p class="login-sub">L'animateur t'a donné un code. Entre-le pour rejoindre ton équipe.</p>
-					<label for="sessionCodeInput">Code de session</label>
-					<input required class="form-control code-input" type="text" id="sessionCodeInput" name="sessionCode" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="12">
+					<label for="sessionCodeInput">Code de session ou code de jeu</label>
+					<input required class="form-control code-input" type="text" id="sessionCodeInput" name="sessionCode" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="24">
 					<label for="teamNameInput">Nom de l'équipe</label>
 					<input required class="form-control" type="text" id="teamNameInput" name="teamName" autocomplete="off">
 					<span id="sessionErrorMessage" class="form-error"></span>
+					<div id="codeConfirm" class="code-confirm" hidden>
+						<p id="codeConfirmText"></p>
+						<button id="codeConfirmYes" type="button" class="btn btn-primary">Oui, démarrer</button>
+						<button id="codeConfirmNo" type="button" class="btn btn-secondary">Plus tard</button>
+					</div>
 					<button id="sessionJoinButton" type="button" class="btn btn-primary btn-lg-join">Rejoindre l'enquête</button>
 					<p class="login-foot">Un téléphone a lâché ? Scanne le QR de transfert de l'animateur.</p>
 					<a class="admin-link" href="admin/">Espace animateur</a>

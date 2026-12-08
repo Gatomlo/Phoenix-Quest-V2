@@ -635,6 +635,7 @@ export function initGame() {
       totalPausedMs: getItem(KEYS.SESSION_TOTAL_PAUSED_MS, 0)
     });
   }
+  refreshValidity();
   fetchScenario(state.scenario).then((data) => {
     // Réglages propres à cette session (indices, minuteur, chat...),
     // par-dessus les valeurs par défaut du scénario.
@@ -680,7 +681,10 @@ export function initGame() {
 // connu, sans attendre la connexion au flux — sinon une fenêtre de quelques
 // centaines de ms resterait jouable après un rechargement pendant une
 // pause/clôture.
-function applySessionStatus({ status, pauseMessage, pausedAt, totalPausedMs }) {
+function applySessionStatus({ status, pauseMessage, pausedAt, totalPausedMs, origin, expiresAt }) {
+  if (origin) setItem(KEYS.SESSION_ORIGIN, origin);
+  if (expiresAt !== undefined) setItem(KEYS.SESSION_EXPIRES_AT, expiresAt || null);
+  refreshValidity();
   const locked = status === 'paused' || status === 'closed';
   state.pausedAt = locked ? (pausedAt || new Date().toISOString()) : null;
   state.totalPausedMs = totalPausedMs || 0;
@@ -705,7 +709,37 @@ function applySessionStatus({ status, pauseMessage, pausedAt, totalPausedMs }) {
     document.getElementById('sessionLockedMessage').textContent =
       "L'animateur a clôturé cette session de jeu. Merci d'avoir joué !";
     document.getElementById('sessionLockedCustomMessage').hidden = true;
+    const isCode = backendSync.getSessionOrigin() === 'code';
+    if (isCode) {
+      document.getElementById('sessionLockedMessage').textContent =
+        "Le temps de jeu de ce code est écoulé. Merci d'avoir joué !";
+    }
+    const guideLink = document.getElementById('sessionLockedGuideLink');
+    if (guideLink) {
+      guideLink.hidden = !isCode;
+      guideLink.href = 'guide.html?code=' + encodeURIComponent(backendSync.getSessionCode() || '');
+    }
   }
+}
+
+// Compte à rebours de validité d'un code de jeu (orange sous 1 h).
+let validityTimer = null;
+function refreshValidity() {
+  const el = document.getElementById('validity');
+  if (!el) return;
+  const expiresAt = backendSync.getSessionOrigin() === 'code' ? backendSync.getSessionExpiresAt() : null;
+  clearInterval(validityTimer);
+  if (!expiresAt) { el.hidden = true; return; }
+  const tick = () => {
+    const ms = new Date(expiresAt).getTime() - Date.now();
+    if (ms <= 0) { el.textContent = 'Code expiré'; el.classList.add('warn'); el.hidden = false; return; }
+    const m = Math.floor(ms / 60000);
+    el.textContent = `Code valable encore ${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')}`;
+    el.classList.toggle('warn', ms < 3600000);
+    el.hidden = false;
+  };
+  tick();
+  validityTimer = setInterval(tick, 30000);
 }
 
 function isChatEnabled() {
@@ -717,16 +751,16 @@ function isChatEnabled() {
 // charger (plus de saisie manuelle d'un code de scénario séparé) : une
 // session créée par l'admin est toujours liée à un scénario précis.
 function wireSessionModal() {
-  document.getElementById('sessionJoinButton')?.addEventListener('click', async () => {
-    const code = document.getElementById('sessionCodeInput').value.trim();
-    const teamName = document.getElementById('teamNameInput').value.trim();
-    const errorZone = document.getElementById('sessionErrorMessage');
-    errorZone.innerHTML = '';
-    if (!code || !teamName) {
-      errorZone.innerHTML =
-        '<br><div class="alert alert-warning" role="alert">Indiquez le code de session et le nom de votre équipe.</div>';
-      return;
-    }
+  const input = document.getElementById('sessionCodeInput');
+  const urlCode = new URL(window.location.href).searchParams.get('code');
+  if (urlCode && input) input.value = urlCode.trim().toUpperCase();
+  const errorZone = document.getElementById('sessionErrorMessage');
+  const confirmBox = document.getElementById('codeConfirm');
+  const showError = (msg) => {
+    errorZone.innerHTML = `<br><div class="alert alert-warning" role="alert">${msg}</div>`;
+  };
+
+  async function doJoin(code, teamName) {
     document.getElementById('loadingScreen').style.display = 'block';
     try {
       const { session } = await backendSync.joinSession(code, teamName);
@@ -742,8 +776,38 @@ function wireSessionModal() {
       }
     } catch (err) {
       document.getElementById('loadingScreen').style.display = 'none';
-      errorZone.innerHTML = `<br><div class="alert alert-warning" role="alert">${err.message}</div>`;
+      showError(err.message);
     }
+  }
+
+  document.getElementById('codeConfirmNo')?.addEventListener('click', () => { confirmBox.hidden = true; });
+
+  document.getElementById('sessionJoinButton')?.addEventListener('click', async () => {
+    const code = input.value.trim();
+    const teamName = document.getElementById('teamNameInput').value.trim();
+    errorZone.innerHTML = '';
+    confirmBox.hidden = true;
+    if (!code || !teamName) {
+      showError('Indiquez le code de session et le nom de votre équipe.');
+      return;
+    }
+    let info = null;
+    try {
+      info = await backendSync.checkCode(code);
+    } catch (err) {
+      showError(err.message);
+      return;
+    }
+    // Code de jeu jamais utilisé : le chrono démarre à la première connexion,
+    // on demande donc confirmation avant de l'activer.
+    if (info.kind === 'play' && info.status === 'unused') {
+      document.getElementById('codeConfirmText').textContent =
+        `Le chrono de « ${info.scenarioName} » démarre maintenant et le code reste valable ${info.validityHours} h. Démarrer ?`;
+      confirmBox.hidden = false;
+      document.getElementById('codeConfirmYes').onclick = () => { confirmBox.hidden = true; doJoin(code, teamName); };
+      return;
+    }
+    doJoin(code, teamName);
   });
 }
 
@@ -877,7 +941,12 @@ function wireBackendFeatures() {
     // clôture/réactive/met en pause pendant que l'app est ouverte. Toujours
     // la valeur autoritaire (pas un delta) : absorbe les changements manqués
     // pendant une coupure (veille, réseau...).
-    onSessionStatus: applySessionStatus
+    onSessionStatus: applySessionStatus,
+    // Remise à zéro de la progression demandée par l'administration.
+    onReset: () => {
+      backendSync.clearProgress();
+      window.location.reload();
+    }
   });
 }
 

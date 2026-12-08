@@ -23,7 +23,7 @@
 // bandeau (scripts/core/serviceWorkerManager.js), pour ne jamais changer
 // de version de code sous les pieds d'une équipe en pleine partie.
 
-const APP_VERSION = 'v6-ui9';
+const APP_VERSION = 'v6-ui10';
 const APP_SHELL_CACHE = 'phoenix-app-shell-' + APP_VERSION;
 // Pas de suffixe de version ici : ces caches ne doivent JAMAIS être purgés
 // par une mise à jour de l'app (une équipe qui a téléchargé un scénario
@@ -48,6 +48,7 @@ const APP_SHELL_FILES = [
   '/medias/icon-maskable-192.png',
   '/medias/icon-maskable-512.png',
   '/medias/apple-touch-icon.png',
+  '/scripts/brand.js',
   '/scripts/main.js',
   '/scripts/game.js',
   '/scripts/patternlock.js',
