@@ -106,7 +106,7 @@
   <!-- détail lot -->
   <section class="scr" id="s-lot">
     <div class="page-head"><div><div class="crumb"><a href="#" data-nav="codes" style="color:inherit">Codes</a> › Lots</div><h1 id="lotTitle"></h1></div>
-      <div style="margin-left:auto" class="row"><button class="btn btn-secondary" id="csv">⬇ CSV (Odoo)</button><button class="btn btn-secondary" id="toKit">🖨 Kit imprimable</button><button class="btn btn-ghost" id="archiveNow">🗄 Archiver maintenant</button></div></div>
+      <div style="margin-left:auto" class="row"><button class="btn btn-primary" id="editLot">✏️ Modifier le lot</button><button class="btn btn-secondary" id="csv">⬇ CSV (Odoo)</button><button class="btn btn-secondary" id="toKit">🖨 Kit imprimable</button><button class="btn btn-ghost" id="archiveNow">🗄 Archiver maintenant</button></div></div>
     <div class="row muted" id="lotMeta" style="margin-bottom:.75rem"></div>
     <div class="card" id="lotSet" style="padding:.8rem 1rem"></div>
     <div class="card tw" style="min-height:260px"><table class="t" id="codesTable"></table></div>
@@ -198,7 +198,7 @@
 </div></div>
 
 <!-- modales -->
-<div class="ov" id="ov-new"><div class="card"><h2>Nouveau lot de codes</h2>
+<div class="ov" id="ov-new"><div class="card"><h2 id="n-title">Nouveau lot de codes</h2><div id="n-impact" hidden style="background:var(--alert-bg);border:1px dashed var(--alert-border);border-radius:.8rem;padding:.6rem .9rem;font-size:.85rem;margin-bottom:.75rem"></div>
   <div class="form-grid">
     <label class="span-2">Nom du lot<input type="text" id="n-name" value="Boutique Odoo — Maison"></label>
     <label>Scénario<select id="n-scn"><option>Hamlet</option><option selected>Maison</option><option>Entreprise</option><option>Campus</option></select></label>
@@ -260,6 +260,7 @@ function seed(){
   S.lots[0].codes=gen('HAM',12,[{code:'HAM-5PLM-8RTE',status:'ended',team:'Les Lynx',act:'04/12 18:00',prog:100},{code:'HAM-2CWN-KV7A',status:'active',team:'Les Fous',act:'08/12 09:10',rem:13.5,prog:30}]);
   S.lots[2].codes=gen('ENT',10,[{code:'ENT-4HJQ-6MBD',status:'ended',team:'Équipe RH',act:'20/11 10:00',prog:100}]);
   S.lots.forEach(function(l){l.set=Object.assign({},DEF)});S.lots[2].set.tt='down';S.lots[2].set.tp=90;
+  S.lots.forEach(function(l){l.codes.forEach(function(c){if(c.status!=='unused'&&c.status!=='revoked')c.snap={dur:l.dur,set:Object.assign({},l.set)}})});
   S.game={lot:null,code:null,team:null,left:0,t:null,unlocked:false,won:false};
 }
 function allCodes(){var o=[];S.lots.forEach(function(l,i){l.codes.forEach(function(c){o.push({l:l,i:i,c:c})})});return o}
@@ -305,7 +306,7 @@ function setHtml(l){var t=l.set||DEF;
   return '<div class="muted" style="font-size:.75rem;margin-bottom:.4rem"><b>PARAMÈTRES DE LA PARTIE</b> — copiés dans chaque session créée par ce lot</div>'+
   chip('Indices',t.hints?'activés':'désactivés',!!t.hints)+chip('Progression',t.prog?'affichée':'masquée',!!t.prog)+chip('Carte',t.map?'activée':'désactivée',!!t.map)+chip('Chat',t.chat?'activé':'désactivé',!!t.chat)+
   chip('Chrono',t.tt==='free'?'chronomètre libre':t.tt==='down'?'compte à rebours '+t.tp+' min':'aucun',t.tt!=='none')+
-  '<br>'+chip('Validité',durTxt(l))+chip('Archivage auto',t.arch+' j après la fin')+chip('Guide de solution',t.guide+' j après la fin')}
+  '<br>'+chip('Validité',durTxt(l))+chip('Archivage auto',t.arch+' j après la fin')+chip('Guide de solution',t.guide+' j après la fin')+(l.mod?'<div class="muted" style="font-size:.75rem;margin-top:.3rem">Dernière modification : '+l.mod+'</div>':'')}
 function readSet(){return {hints:+$('#n-hints').value,prog:+$('#n-prog').value,map:+$('#n-map').value,chat:+$('#n-chat').value,tt:$('#n-tt').value,tp:+$('#n-tp').value||60,arch:+$('#n-arch').value||90,guide:+$('#n-guide').value||0}}
 function durTxt(l){return l.dur>=168?'7 jours':l.dur+' h'}
 function rowsFor(sc){return sc==='lot'?S.lots[S.sel].codes.map(function(c,ci){return {l:S.lots[S.sel],li:S.sel,c:c,ci:ci}}):allCodes().map(function(x){return {l:x.l,li:x.i,c:x.c,ci:x.l.codes.indexOf(x.c)}})}
@@ -362,11 +363,21 @@ $('#print').onclick=function(){toast('Ouverture de l\'impression… (simulé)')}
 $$('[data-kit]').forEach(function(c){c.onchange=function(){$('#'+c.dataset.kit).style.display=c.checked?'':'none'}});
 
 /* nouveau lot */
-$('#newLot').onclick=function(){$('#ov-new').classList.add('on')};
+function openLotForm(edit){var l=S.lots[S.sel];S.editing=!!edit;
+  var v=edit?{name:l.name,scn:l.scn,qty:l.qty,pre:l.pre,dur:l.dur,teams:l.teams,exp:l.exp,set:l.set}:{name:'Boutique Odoo — Maison',scn:'Maison',qty:50,pre:'MAI',dur:24,teams:1,exp:'31/12/2027',set:DEF},t=v.set;
+  $('#n-title').textContent=edit?'Modifier le lot':'Nouveau lot de codes';$('#n-ok').textContent=edit?'Enregistrer':'Générer';
+  ['n-scn','n-qty','n-pre'].forEach(function(id){$('#'+id).disabled=!!edit});
+  $('#n-name').value=v.name;$('#n-scn').value=v.scn;$('#n-qty').value=v.qty;$('#n-pre').value=v.pre;$('#n-dur').value=v.dur;$('#n-teams').value=v.teams;$('#n-exp').value=v.exp;
+  $('#n-hints').value=t.hints;$('#n-prog').value=t.prog;$('#n-map').value=t.map;$('#n-chat').value=t.chat;$('#n-tt').value=t.tt;$('#n-tp').value=t.tp;$('#n-tp').disabled=t.tt!=='down';$('#n-arch').value=t.arch;$('#n-guide').value=t.guide;
+  var imp=$('#n-impact');imp.hidden=!edit;
+  if(edit)imp.innerHTML='<b>Ce que cela change</b> : les nouveaux réglages s\'appliquent aux <b>'+(l.qty-l.used)+' codes non activés</b>. Les <b>'+l.used+' codes déjà activés</b> gardent les réglages figés à leur activation (ajustables un par un via « ⋯ »). Scénario, quantité et préfixe ne sont pas modifiables : les cartes sont peut-être déjà imprimées.';
+  $('#ov-new').classList.add('on')}
+$('#newLot').onclick=function(){openLotForm(false)};
+$('#editLot').onclick=function(){openLotForm(true)};
 $('#n-tt').onchange=function(){$('#n-tp').disabled=this.value!=='down'};
 $('#archiveNow').onclick=function(){ask('Archiver ce lot ?','Les historiques détaillés et le chat des sessions terminées ou expirées sont supprimés ; équipes et scores sont conservés. Les codes en cours ne sont pas touchés.',function(){toast('Sessions terminées archivées (simulé)')})};
 $('#n-scn').onchange=function(){$('#n-pre').value=this.value.slice(0,3).toUpperCase()};
-$('#n-ok').onclick=function(){var q=Math.max(1,Math.min(2000,+$('#n-qty').value||1)),pre=($('#n-pre').value||'PHX').toUpperCase(),cs=[];
+$('#n-ok').onclick=function(){if(S.editing){var l=S.lots[S.sel],un=l.qty-l.used;l.name=$('#n-name').value||l.name;l.dur=+$('#n-dur').value;l.teams=+$('#n-teams').value||1;l.exp=$('#n-exp').value||'—';l.set=readSet();l.mod='08/12/2026 — appliqué aux '+un+' codes non activés';$('#ov-new').classList.remove('on');refresh();toast('Lot modifié : '+un+' codes non activés mis à jour');return}var q=Math.max(1,Math.min(2000,+$('#n-qty').value||1)),pre=($('#n-pre').value||'PHX').toUpperCase(),cs=[];
   for(var i=0;i<Math.min(q,12);i++)cs.push({code:pre+'-'+rnd(4)+'-'+rnd(4),status:'unused'});
   S.lots.unshift({name:$('#n-name').value||'Nouveau lot',scn:$('#n-scn').value,qty:q,dur:+$('#n-dur').value,teams:+$('#n-teams').value||1,pre:pre,exp:$('#n-exp').value||'—',created:'08/12/2026',used:0,set:readSet(),codes:cs});
   S.sel=0;CF.lot={};$('#ov-new').classList.remove('on');go('lot');toast(q+' codes générés — téléchargez le CSV ou le kit')};
@@ -383,10 +394,10 @@ function setPhone(p){$$('.ps').forEach(function(e){e.classList.toggle('on',e.id=
 function err(m){var e=$('#pErr');e.textContent=m;e.hidden=false}
 $$('[data-try]').forEach(function(b){b.onclick=function(){var m={valid:['HAM-ZR6P-4JTA','Les Aigles'],resume:['HAM-7K4M-QX9D','Les Corbeaux'],used:['HAM-7K4M-QX9D','Les Intrus'],expired:['HAM-9XWD-52HC','Les Zèbres'],revoked:['HAM-K8DV-1CYW','Les Fantômes'],unknown:['HAM-0000-0000','Les Perdus']}[b.dataset.try];setPhone('home');$('#pCode').value=m[0];$('#pTeam').value=m[1]}});
 function endScreen(t,x){$('#eTitle').textContent=t;$('#eText').innerHTML=x;setPhone('end')}
-function applyGame(){var st=S.lots[S.game.lot].set||DEF;$('#pHintCard').style.display=st.hints?'':'none'}
+function applyGame(){var st=S.game.snap.set;$('#pHintCard').style.display=st.hints?'':'none'}
 function startTimer(){applyGame();clearInterval(S.game.t);S.game.t=setInterval(function(){S.game.left--;if(S.game.left<=0){expireGame();return}tick()},1000);tick()}
 function fmt(v){v=Math.max(0,Math.floor(v));return ('0'+Math.floor(v/3600)).slice(-2)+':'+('0'+Math.floor(v%3600/60)).slice(-2)+':'+('0'+v%60).slice(-2)}
-function tick(){var g=S.game,l=S.lots[g.lot],st=l.set||DEF,left=Math.max(0,g.left),used=Math.max(0,l.dur*3600-left),el=$('#pTimer'),pv=$('#pValid');
+function tick(){var g=S.game,st=g.snap.set,left=Math.max(0,g.left),used=Math.max(0,g.snap.dur*3600-left),el=$('#pTimer'),pv=$('#pValid');
   if(st.tt==='none')el.style.display='none';else{el.style.display='';var v=st.tt==='down'?Math.max(0,st.tp*60-used):used;el.textContent=fmt(v);el.classList.toggle('low',st.tt==='down'&&v<300)}
   pv.textContent='Code valable encore '+fmt(left);pv.style.color=left<3600?'var(--primary)':''}
 function curCode(){var g=S.game;return g.code&&find(g.code)}
@@ -396,13 +407,14 @@ $('#pGo').onclick=function(){var code=$('#pCode').value.trim().toUpperCase(),tea
   var c=x.c;if(c.status==='revoked')return err('Ce code a été désactivé. Contactez le support.');
   if(c.status==='expired'||c.status==='ended'){S.game.code=c.code;S.game.lot=x.i;S.game.unlocked=true;return endScreen(c.status==='expired'?'Session terminée':'Enquête terminée',c.status==='expired'?'Le temps de jeu de ce code est écoulé.':'Bravo, cette enquête est terminée !')}
   if(c.status==='active'){if(!team||team.toLowerCase()!==c.team.toLowerCase())return err('Ce code est déjà utilisé par une autre équipe. Pour reprendre, saisissez le même nom d\'équipe.');
-    S.game={lot:x.i,code:c.code,team:c.team,left:c.rem*3600,t:null,unlocked:false};toast('Partie reprise');setPhone('game');startTimer();return}
+    S.game={lot:x.i,code:c.code,team:c.team,left:c.rem*3600,t:null,unlocked:false,snap:c.snap||{dur:x.l.dur,set:x.l.set}};toast('Partie reprise');setPhone('game');startTimer();return}
   if(!team)return err('Choisissez un nom d\'équipe.');
   if(x.l.exp!=='—'&&false)return;
   S.game.pending={x:x,team:team};$('#cScn').textContent=x.l.scn;$('#cDur').textContent=(x.l.dur>=168?'7 jours':x.l.dur+' h');setPhone('confirm')};
 $('#pBack').onclick=function(){setPhone('home')};
 $('#pStart').onclick=function(){var p=S.game.pending,c=p.x.c;c.status='active';c.team=p.team;c.act='08/12 '+new Date().toTimeString().slice(0,5);c.rem=p.x.l.dur;c.prog=0;p.x.l.used++;
-  S.game={lot:p.x.i,code:c.code,team:p.team,left:c.rem*3600,t:null,unlocked:false};setPhone('game');startTimer();toast('Chrono lancé !')};
+  c.snap={dur:p.x.l.dur,set:Object.assign({},p.x.l.set)};
+  S.game={lot:p.x.i,code:c.code,team:p.team,left:c.rem*3600,t:null,unlocked:false,snap:c.snap};setPhone('game');startTimer();toast('Chrono lancé !')};
 $('#sim1h').onclick=function(){if(!S.game.t)return toast('Lancez d\'abord une partie');S.game.left=3599;tick()};
 $('#sim30').onclick=function(){if(!S.game.code)return toast('Lancez d\'abord une partie');S.game.unlocked=true;toast('Solutions complètes débloquées dans le guide')};
 $('#simEnd').onclick=function(){if(!S.game.t)return toast('Lancez d\'abord une partie');expireGame()};
