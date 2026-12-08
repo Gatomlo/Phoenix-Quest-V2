@@ -69,7 +69,7 @@ Hamlet est ici **le vieux cheval à bascule de la famille**, qui trône dans le 
 Le cheval à bascule permet de garder presque tous les gags de Hamlet : le cheval blanc pour enlever l'amour de sa vie, le cousin jeté à terre en jouant au chevalier, le rêve de match de boxe, le rêve de devenir cheval de carrousel. Les noms des six personnages sont conservés.
 
 Visuels particuliers pour la maison :
-- **`img13.png` et `img205.png`** : lots de piles de rechange par type d'appareil. Les quantités doivent donner la séquence 2, 3, 1, 1, 2, 1 (rose, vert, jaune, orange, bleu, violet). Exemple : rose = 3 télécommandes à 2 lots pour 3 ; vert = 6 ampoules à 1 lot pour 2 ; jaune = 2 réveils à 1 lot pour 2 ; orange = 2 détecteurs de fumée à 1/2 lot chacun ; bleu = 2 manettes de jeu à 1 lot chacune ; violet = 3 lampes de poche à 1 lot pour 3. Le post-it donne l'ordre de la tournée : 3 télécommandes, 6 ampoules, 2 réveils, 2 détecteurs, 2 manettes, 3 lampes.
+- **`img13.png` et `img205.png`** : affiche des jouets bruyants des enfants (dessinée par Mika) et post-it de sa tournée de remplacement des piles. Chaque jouet a sa couleur et son nombre de piles ; le nombre de piles donne la séquence 2, 3, 1, 1, 2, 1. Rose = trompette, 2 piles ; vert = robot, 3 piles ; jaune = lapin tambour, 1 pile ; orange = chien qui aboie, 1 pile ; bleu = camion de pompiers, 2 piles ; violet = guitare, 1 pile. Le post-it donne l'ordre de la tournée, dans cet ordre : trompette, robot, lapin tambour, chien qui aboie, camion de pompiers, guitare.
 - **`img35.png` et `img27.png`** : journal d'Aude avec « 04 », « 2019 » et la chasse aux œufs de Pâques dans le jardin, mois effacé ; calendrier des fêtes de famille avec la chasse aux œufs en **avril**.
 - **`img18.png`** : Papi Jack jeune, victoire à un tournoi de pétanque, année **1978** lisible.
 - **`img43.png`** : buanderie avec 4 boîtes à souvenirs cliquables sur une étagère, aux positions des casiers d'Hamlet (une par personne : Gérard, Jack, Mika, Josette).
@@ -136,7 +136,7 @@ Les images de personnages (`img4`, `img6`, `img6B`, `img9`, `img9bis`, `img16`, 
 | `img10.png` | 10 | object | Un livre | Un livre | Un livre | Un livre |
 | `img11.png` | 11 | location | Solarium | Hall central | Hall central | Les toilettes (WC) |
 | `img12.png` | 12 | object | Trousseau de clés | Trousseau de clés | Trousseau de clés | Trousseau de clés |
-| `img13.png` | 13 | object | Affiche | Affiche | Affiche | Affiche des piles |
+| `img13.png` | 13 | object | Affiche | Affiche | Affiche | Affiche des jouets bruyants |
 | `img14.png` | 14 | object | Affiche du spectacle | Affiche du spectacle | Affiche de la soirée pitch | Affiche du spectacle |
 | `img15.png` | 15 | object | Ruf le chien | Ruf le chien | Ruf le chien | Ruf le chien |
 | `img16.png` | 16 | person | Josette Fruisec | Josette Fruisec | Josette Fruisec | Josette Fruisec |
