@@ -69,13 +69,14 @@ Hamlet est ici **le vieux cheval à bascule grandeur nature de la famille** (c'e
 Le cheval à bascule permet de garder presque tous les gags de Hamlet : le cheval blanc pour enlever l'amour de sa vie, le cousin jeté à terre en jouant au chevalier, le rêve de match de boxe, le rêve de devenir cheval de carrousel. Les noms des six personnages sont conservés.
 
 Visuels particuliers pour la maison :
-- **`img13.png` et `img205.png`** : affiche des décorations de la fête dessinée par Mika, et post-it de l'ordre dans lequel il les accroche. Chaque type de décoration a sa couleur et sa quantité ; les quantités donnent la séquence 2, 3, 1, 1, 2, 1. Rose = guirlandes, 2 ; vert = lampions, 3 ; jaune = banderole, 1 ; orange = ballons, 1 ; bleu = serpentins, 2 ; violet = confettis, 1. Le post-it donne l'ordre de la tournée, dans cet ordre : guirlandes, lampions, banderole, ballons, serpentins, confettis.
+- **`img13.png` et `img205.png`** : affiche des décorations (une couleur par type) et post-it de la tournée de Mika. Affiche : rose = « 2 guirlandes pour 3 portes », vert = « 1 lampion pour 5 chaises », jaune = « 1 banderole pour 2 murs », orange = « 1/2 bouquet par fenêtre », bleu = « 1 rouleau par table », violet = « 1 paquet pour 3 enfants ». Post-it : « 3 portes, 15 chaises, 2 murs, 2 fenêtres, 2 tables, 3 enfants ». Résultat : 2, 3, 1, 1, 2, 1 (rose, vert, jaune, orange, bleu, violet).
 - **`img35.png` et `img27.png`** : journal d'Aude avec « 04 », « 2019 » et la chasse aux œufs de Pâques dans le jardin, mois effacé ; calendrier des fêtes de famille avec la chasse aux œufs en **avril**.
 - **`img18.png`** : Papi Jack jeune, victoire à un tournoi de pétanque, année **1978** lisible.
 - **`img91.png`** : devis d'un restaurateur de meubles anciens pour la remise à neuf d'un cheval à bascule (trouvé dans la boîte à souvenirs de Josette).
 - **`img43.png`** : buanderie avec 4 boîtes à souvenirs cliquables sur une étagère, aux positions des casiers d'Hamlet (une par personne : Gérard, Jack, Mika, Josette).
 - **`img28.png`** : vue du dessus de la cabane de coussins, couvertures et chaises construite par les cousins, avec ses embranchements ; elle mène à la buanderie (trajet nord, est, ouest, est, nord, ouest, ouest).
-- **`img81.png`** (plan) : 9 pièces de la maison en grille 3×3 (par exemple hall, salon, salle à manger, cuisine, salle de bain, WC, chambre 1, chambre 2, garage) ; le tracé relie les cases dans l'ordre 1-4-7-8-9-6-2-3.
+- **`img81.png`** (plan) et **`img77.png`** (agenda de Josette) : le plan montre 9 pièces en grille 3×3 (ligne 1 : hall d'entrée, salle à manger, salon ; ligne 2 : cuisine, salle de bain, garage ; ligne 3 : chambre de Josette, chambre d'Aude, buanderie), numérotées de 1 (haut gauche) à 9 (bas droite). L'agenda donne l'ordre de la journée de Josette : hall (1), cuisine (4), chambre de Josette (7), chambre d'Aude (8), buanderie (9), garage (6), salle à manger (2), salon (3), soit le schéma 1-4-7-8-9-6-2-3. La salle de bain (5) n'est jamais visitée.
+- Les prompts Gemini de toutes les images sont dans `docs/prompts-images-maison.md`.
 
 ## Principe : déployable partout
 
