@@ -184,7 +184,7 @@ Chaque personnage doit rester parfaitement reconnaissable (visage, coiffure, vê
 
 **img55, intérieur du grand placard (joindre img53, img44 et img23B).** [STYLE] Même placard qu'img53, porte grande ouverte : étagères avec vaisselle et boîtes de gâteaux, la caisse de décorations d'img44 sur une étagère et la caisse de chips d'img23B sur une autre, bien visibles. Personne.
 
-**img71, porte de la chambre d'Aude.** [STYLE] Porte de chambre fermée dans un couloir, pancarte accrochée à la poignée « Chut, artiste au travail », plante en pot. Personne.
+**img71, porte de la chambre d'Aude.** [STYLE] Porte de chambre fermée dans un couloir, pancarte accrochée à la poignée « Frapper avant d'entrer (et attendre) », plante en pot. Personne.
 
 **img83, chambre d'Aude.** [STYLE] Chambre d'Aude : lit, bureau en bois couvert de livres et de pots à crayons, étagère qui croule sous les livres, calendrier mural et cahier ouvert (sans texte lisible), plantes suspendues. Personne.
 
