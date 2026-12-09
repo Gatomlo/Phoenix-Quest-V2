@@ -182,7 +182,7 @@ Chaque personnage doit rester parfaitement reconnaissable (visage, coiffure, vê
 
 **img53, cuisine et grand placard.** [STYLE] Cuisine vue de face : plan de travail, hotte, évier. Au fond, un grand placard haut blanc avec, fixé sur la porte, un clavier à six boutons de couleur (rose, vert, jaune, orange, bleu, violet) et un post-it rose collé dessus. Personne.
 
-**img55, intérieur du grand placard.** [STYLE] Intérieur d'un grand placard de cuisine : étagères pleines de boîtes en métal de gâteaux, de vaisselle et de caisses en carton. Personne.
+**img55, intérieur du grand placard (joindre img53, img44 et img23B).** [STYLE] Même placard qu'img53, porte grande ouverte : étagères avec vaisselle et boîtes de gâteaux, la caisse de décorations d'img44 sur une étagère et la caisse de chips d'img23B sur une autre, bien visibles. Personne.
 
 **img71, porte de la chambre d'Aude.** [STYLE] Porte de chambre fermée dans un couloir, pancarte accrochée à la poignée « Chut, artiste au travail », plante en pot. Personne.
 

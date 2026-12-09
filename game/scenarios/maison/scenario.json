@@ -1055,7 +1055,7 @@
       "closed": false,
       "name": "Le grand placard",
       "media": "img55.png",
-      "description": "Vous avez réussi à ouvrir le grand placard.",
+      "description": "Vous avez réussi à ouvrir le grand placard. Entre les plats et les boîtes de gâteaux, vous apercevez <b>une caisse de décorations</b> et <b>une caisse de chips</b>.",
       "hint": "Vous avez réussi à ouvrir le grand placard.",
       "toAdd": [],
       "toRemove": [
