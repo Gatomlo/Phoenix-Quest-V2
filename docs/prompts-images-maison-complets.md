@@ -353,7 +353,7 @@ Décor : maison de famille d'un grand-père, sobre et actuelle (mobilier simple 
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Porte de chambre fermée dans un couloir, une pancarte accrochée à la poignée « Chut, artiste au travail », une plante en pot à côté. Aucun personnage.
+Porte de chambre fermée dans un couloir, une pancarte accrochée à la poignée « Frapper avant d'entrer (et attendre) », une plante en pot à côté. Aucun personnage.
 Décor : maison de famille d'un grand-père, sobre et actuelle (mobilier simple des années 2010, couleurs chaudes, quelques touches de vieux souvenirs), pièce aérée et peu chargée : peu d'objets, surfaces dégagées, uniquement les éléments utiles à la scène.
 ```
 
