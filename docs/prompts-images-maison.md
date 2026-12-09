@@ -192,7 +192,7 @@ Chaque personnage doit rester parfaitement reconnaissable (visage, coiffure, vê
 
 **img74, Jack aux toilettes.** [STYLE] Même scène que img73. Papi Jack (barbe blanche, gilet bleu canard), debout à la porte, journal plié sous le bras, doigt sur les lèvres, air détendu et un peu gêné. Personnage conforme à la planche jointe.
 
-**img79, derrière la maison.** [STYLE] Petit jardin à l'arrière d'une maison : portillon en bois grand ouvert, pelouse, haie, table de jardin, hamac au fond avec une minuscule silhouette qui lit. Personne de net.
+**img79, derrière la maison (étapes 8 et 79, joindre la planche).** [STYLE] Jardin à l'arrière, vue de face : portillon en bois fermé par un gros cadenas à code bien visible, pelouse, haie, table de jardin, établi avec copeaux et ciseau (sans licorne), et au fond Aude allongée dans un hamac en train de lire (conforme à la planche). Jardin sobre, peu chargé. Aucun autre personnage.
 
 **img80, Aude.** [STYLE] Même jardin, le portillon ouvert derrière. Aude (peau brune, deux nattes à nœuds orange, t-shirt orange, salopette vert-bleu), mains sur les hanches, souriante. Derrière elle, une licorne en bois à moitié sculptée sur un établi, copeaux au sol, un ciseau à la main. Personnage conforme à la planche jointe.
 
