@@ -337,13 +337,13 @@ Cuisine vue de face : plan de travail, hotte, évier. Au fond, un grand placard 
 Décor : maison de famille d'un grand-père, sobre et actuelle (mobilier simple des années 2010, couleurs chaudes, quelques touches de vieux souvenirs), pièce aérée et peu chargée : peu d'objets, surfaces dégagées, uniquement les éléments utiles à la scène.
 ```
 
-### img55 : Intérieur du grand placard
-Étape(s) : 55 · Taille finale : 1000 × 707 · Joindre : —
+### img55 : Intérieur du grand placard (même placard qu'img53)
+Étape(s) : 55 · Taille finale : 1000 × 707 · Joindre : img53 + img44 + img23B
 
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Intérieur d'un grand placard de cuisine : étagères pleines de boîtes en métal de gâteaux, de vaisselle et de caisses en carton. Aucun personnage.
+Même placard que l'image jointe img53 (même grand placard haut blanc, même mur de cuisine), mais la porte est grande ouverte et on voit l'intérieur, vu de face : plusieurs étagères avec de la vaisselle empilée et des boîtes de gâteaux en métal. Sur une étagère, bien visible, la caisse de décorations de l'image jointe img44 (même carton, mêmes décorations colorées) ; sur une autre étagère, bien visible, la caisse de chips de l'image jointe img23B (même carton, mêmes paquets de chips). Le clavier à six boutons de couleur est toujours fixé à l'intérieur de la porte ouverte. Aucun personnage.
 Décor : maison de famille d'un grand-père, sobre et actuelle (mobilier simple des années 2010, couleurs chaudes, quelques touches de vieux souvenirs), pièce aérée et peu chargée : peu d'objets, surfaces dégagées, uniquement les éléments utiles à la scène.
 ```
 
