@@ -209,7 +209,7 @@
       "default": false,
       "closed": true,
       "name": "Derrière la maison",
-      "media": null,
+      "media": "img79.png",
       "description": "L'accès à l'extérieur arrière (jardin, terrasse ou balcon) est verrouillé par un cadenas (Aude l'a posé pour lire en paix) ! Une date, c'est tout ce que vous avez besoin pour ouvrir ce cadenas. Mais quels chiffres ?<br><i>Une fois la séquence indiquée, cliquez sur la clé pour valider.</i>",
       "hint": "Il faut trouver une date importante pour Aude. Vous trouverez peut-être des indices dans sa chambre.",
       "toAdd": [],

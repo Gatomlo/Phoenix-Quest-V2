@@ -388,13 +388,14 @@ Même scène que l'image jointe img73, même cadrage. Papi Jack est debout à la
 Décor : maison de famille d'un grand-père, sobre et actuelle (mobilier simple des années 2010, couleurs chaudes, quelques touches de vieux souvenirs), pièce aérée et peu chargée : peu d'objets, surfaces dégagées, uniquement les éléments utiles à la scène.
 ```
 
-### img79 : Derrière la maison
-Étape(s) : 79 · Taille finale : 1000 × 707 · Joindre : —
+### img79 : Derrière la maison, portillon cadenassé, Aude dans le hamac
+Étape(s) : 8, 79 · Taille finale : 1000 × 707 · Joindre : planche
 
 ```
+Utilise exactement le même personnage (Aude) que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Petit jardin à l'arrière d'une maison, vue de face : un portillon en bois grand ouvert, pelouse, haie, table de jardin, hamac au fond avec une silhouette minuscule qui lit (non reconnaissable).
+Petit jardin à l'arrière d'une maison, vue de face : au premier plan, un portillon en bois FERMÉ, verrouillé par un gros cadenas à code bien visible accroché à la chaîne ou au loquet. Derrière le portillon, une pelouse, une haie, une table de jardin et un établi en bois avec quelques copeaux et un ciseau à bois posés dessus (sans licorne). Au fond, dans un hamac tendu entre deux arbres, Aude est allongée et lit un livre, bien reconnaissable (peau brune foncée, deux nattes noires avec nœuds orange, t-shirt orange, salopette vert-bleu). Jardin sobre et actuel, peu chargé : peu d'objets, uniquement les éléments utiles à la scène. Aucun autre personnage.
 ```
 
 ### img80 : Aude
@@ -404,7 +405,7 @@ Petit jardin à l'arrière d'une maison, vue de face : un portillon en bois gran
 Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Même jardin que l'image jointe img79, le portillon ouvert derrière. Aude est debout, mains sur les hanches, souriante. Derrière elle, une licorne en bois à moitié sculptée sur un établi, des copeaux au sol, un ciseau à la main.
+Même jardin que l'image jointe img79 (même portillon, même pelouse, même hamac, même établi), mais cette fois Aude est debout au premier plan, hors du hamac. Aude est debout, mains sur les hanches, souriante. Derrière elle, une licorne en bois à moitié sculptée sur un établi, des copeaux au sol, un ciseau à la main.
 Décor : maison de famille d'un grand-père, sobre et actuelle (mobilier simple des années 2010, couleurs chaudes, quelques touches de vieux souvenirs), pièce aérée et peu chargée : peu d'objets, surfaces dégagées, uniquement les éléments utiles à la scène.
 ```
 
