@@ -33,6 +33,8 @@
   .step .diag .dot { fill: #d6c9b4; }
   .step .diag .dot.on { fill: #c2410c; }
   .step .diag text { font-size: 7px; fill: #2a1d15; }
+  .step .ico { display: flex; align-items: center; justify-content: center; background: #0001; font-size: 2rem; }
+  .step .mini.ico { font-size: 1.2rem; }
   .step .mini { width: 40px; height: 40px; object-fit: cover; border-radius: 8px; flex: none; }
   form { display: flex; gap: .5rem; margin: 1rem 0; }
   input { flex: 1; padding: .6rem; border-radius: 10px; border: 1px solid #b8a78f; text-transform: uppercase; }
@@ -75,7 +77,7 @@
   function solutionHtml(sol, pic) {
     if (sol === null) return '<div class="locked">Verrouillée pour le moment</div>';
     var parts = [];
-    (sol.links || []).forEach(function (l) { parts.push('<div class="lnk">' + pic(l.image, 'mini') + '<span><b>' + esc(l.label) + ' :</b> ' + esc(l.value) + '</span></div>'); });
+    (sol.links || []).forEach(function (l) { parts.push('<div class="lnk">' + pic(l.image, 'mini', l.locked) + '<span><b>' + esc(l.label) + ' :</b> ' + esc(l.value) + '</span></div>'); });
     (sol.lock || []).forEach(function (l) { parts.push('<div class="lock"><b>' + esc(l.label) + '</b>' + lockVisual(l) + '</div>'); });
     if (sol.text) parts.push('<div>' + esc(sol.text) + '</div>');
     return parts.length ? parts.join('') : '<div>—</div>';
@@ -93,11 +95,11 @@
     document.getElementById('kitLink').href = 'kit.html?code=' + encodeURIComponent(code);
     document.getElementById('kitLinkWrap').hidden = false;
     var img = function (file) { return file ? 'scenarios/' + encodeURIComponent(d.scenarioCode) + '/img/' + encodeURIComponent(file) : ''; };
-    var pic = function (file, cls) { return file ? '<img class="' + cls + '" src="' + img(file) + '" alt="" loading="lazy" onerror="this.remove()">' : ''; };
+    var pic = function (file, cls, locked) { if (locked) return '<span class="ico ' + cls + '" aria-label="Cadenas virtuel">🔒</span>'; return file ? '<img class="' + cls + '" src="' + img(file) + '" alt="" loading="lazy" onerror="this.remove()">' : ''; };
     document.getElementById('steps').innerHTML = d.steps.map(function (s) {
       var sol = s.solution;
       return '<div class="card step">' +
-        '<div class="head">' + pic(s.image, 'thumb') + '<div><div class="lbl">Étape ' + s.index + '</div><h2>' + esc(s.name) + '</h2></div></div>' +
+        '<div class="head">' + pic(s.image, 'thumb', s.locked) + '<div><div class="lbl">Étape ' + s.index + '</div><h2>' + esc(s.name) + '</h2></div></div>' +
         (s.description ? '<p class="sdesc">' + esc(s.description) + '</p>' : '') +
         (s.hint ? '<div class="lbl">Indice</div><div>' + esc(s.hint) + '</div>' : '') +
         '<div class="lbl" style="margin-top:.5rem">Solution</div>' + solutionHtml(sol, pic) + '</div>';

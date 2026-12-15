@@ -77,7 +77,9 @@ function linkLines(step, stepsById) {
     const id = step?.[field];
     if (id === null || id === undefined || id === '') return;
     const name = stepName(stepsById, id);
-    if (name) out.push({ label, value: name, image: firstImage(stepsById.get(id)) });
+    if (!name) return;
+    const target = stepsById.get(id);
+    out.push({ label, value: name, locked: !!target?.lockType, image: target?.lockType ? null : firstImage(target) });
   };
   add('needBefore', 'Requiert d\'abord');
   add('toAssociate', 'Objet à associer');

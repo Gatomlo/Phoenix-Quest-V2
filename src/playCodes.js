@@ -284,7 +284,9 @@ function guideFor(playCode) {
       hint: step?.hint || '',
       // Image et description : seulement une fois les solutions débloquées
       // (sinon elles dévoileraient des étapes pas encore atteintes).
-      image: unlocked && step ? guideText.firstImage(step) : null,
+      // Étape à cadenas virtuel : une icône plutôt que l'image du décor, qui ne montre pas le cadenas.
+      locked: !!(unlocked && step && step.lockType),
+      image: unlocked && step && !step.lockType ? guideText.firstImage(step) : null,
       description: unlocked && step ? guideText.plainDescription(step) : '',
       // Solution lisible par un joueur (jamais la note brute de l'animateur) ;
       // null tant que les solutions sont verrouillées.
