@@ -35,12 +35,13 @@ const FILE_KINDS = {
   logo: { exts: ['.png', '.jpg', '.jpeg', '.svg', '.webp'], max: 2 * 1024 * 1024 },
   'logo-dark': { exts: ['.png', '.jpg', '.jpeg', '.svg', '.webp'], max: 2 * 1024 * 1024 },
   icon: { exts: ['.png'], max: 2 * 1024 * 1024 },
+  favicon: { exts: ['.png', '.ico', '.svg'], max: 512 * 1024 },
   'font-display': { exts: ['.woff2', '.woff', '.ttf', '.otf'], max: 3 * 1024 * 1024 },
   'font-text': { exts: ['.woff2', '.woff', '.ttf', '.otf'], max: 3 * 1024 * 1024 }
 };
 
 const MIME = {
-  '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.svg': 'image/svg+xml', '.webp': 'image/webp',
+  '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.ico': 'image/x-icon',
   '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf', '.otf': 'font/otf'
 };
 

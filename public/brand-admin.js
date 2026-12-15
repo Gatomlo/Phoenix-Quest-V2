@@ -7,6 +7,7 @@ const FILES = [
   { kind: 'logo', label: 'Logo (fond clair)', accept: '.png,.jpg,.jpeg,.svg,.webp', image: true },
   { kind: 'logo-dark', label: 'Logo (fond sombre, optionnel)', accept: '.png,.jpg,.jpeg,.svg,.webp', image: true },
   { kind: 'icon', label: 'Icône de l\'app installable (PNG 512×512)', accept: '.png', image: true },
+  { kind: 'favicon', label: 'Favicon de l\'onglet (PNG, ICO ou SVG, optionnel)', accept: '.png,.ico,.svg', image: true },
   { kind: 'font-display', label: 'Police des titres (fichier, optionnel)', accept: '.woff2,.woff,.ttf,.otf', image: false },
   { kind: 'font-text', label: 'Police du texte (fichier, optionnel)', accept: '.woff2,.woff,.ttf,.otf', image: false }
 ];

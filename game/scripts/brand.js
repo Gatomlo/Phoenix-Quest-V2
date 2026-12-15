@@ -103,16 +103,25 @@
       var url = onDark ? logoDark : logo;
       if (!imgs[i].getAttribute('data-brand-default')) imgs[i].setAttribute('data-brand-default', imgs[i].getAttribute('src') || '');
       var fallback = imgs[i].getAttribute('data-brand-default');
+      // Aucun fichier téléversé : on revient toujours à l'image d'origine.
       if (url) imgs[i].src = url;
-      else if (fallback && !brand.custom) imgs[i].src = fallback;
-      imgs[i].hidden = !url && (brand.custom || !fallback);
+      else if (fallback) imgs[i].src = fallback;
+      imgs[i].hidden = !url && !fallback;
     }
+    // Le pictogramme d'origine reste affiché tant qu'aucun logo n'est téléversé.
     var marks = document.querySelectorAll('[data-brand-mark]');
-    for (i = 0; i < marks.length; i++) marks[i].hidden = !!brand.custom;
+    for (i = 0; i < marks.length; i++) marks[i].hidden = !!logo;
     var icon = fileUrl(brand, 'icon');
-    if (icon) {
-      var touch = document.querySelector('link[rel="apple-touch-icon"]');
-      if (touch) touch.href = icon;
+    var touch = document.querySelector('link[rel="apple-touch-icon"]');
+    if (touch) {
+      if (!touch.getAttribute('data-brand-default')) touch.setAttribute('data-brand-default', touch.getAttribute('href') || '');
+      touch.href = icon || touch.getAttribute('data-brand-default');
+    }
+    var fav = fileUrl(brand, 'favicon');
+    var favLink = document.getElementById('favicon');
+    if (favLink) {
+      if (!favLink.getAttribute('data-brand-default')) favLink.setAttribute('data-brand-default', favLink.getAttribute('href') || '');
+      favLink.href = fav || favLink.getAttribute('data-brand-default');
     }
     var title = document.querySelector('meta[name="apple-mobile-web-app-title"]');
     if (title) title.content = brand.shortName;
