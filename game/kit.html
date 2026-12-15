@@ -46,9 +46,7 @@
       '<li>Prévoyez un smartphone avec connexion internet par équipe.</li>' +
       '<li>Posez tous les QR avant de lancer le jeu : le temps démarre dès que le code est saisi dans le jeu.</li></ol>' +
       '<h2>Où poser les QR</h2>' +
-      (n ? (kit.steps.some(function (q) { return q.location; })
-        ? '<p class="lead">Emplacements imposés :</p><ol class="where">' + kit.steps.filter(function (q) { return q.location; }).map(function (q) { return '<li><b>' + esc(q.ref) + '</b> — ' + esc(q.location) + '</li>'; }).join('') + '</ol><p class="lead">Les autres QR : emplacement libre.</p>'
-        : '<p class="lead">Les QR peuvent être posés où vous voulez : leur référence est écrite sous chaque QR.</p>')
+      (n ? '<p class="lead">Chaque QR porte sa référence sous le code. L\'ordre de pose n\'a pas d\'importance : les équipes les scannent dans l\'ordre de leur enquête.</p><ul class="where">' + kit.steps.map(function (q) { return '<li><b>' + esc(q.ref) + '</b> — ' + esc(q.name) + (q.location ? ' : ' + esc(q.location) : '') + '</li>'; }).join('') + '</ul>'
       : '<p class="lead"><i>Aucun QR à poser pour ce scénario.</i></p>') +
       '<h2>Pour jouer</h2><ol>' +
       '<li>Ouvrez <b>' + esc((brand && brand.site) || gameRoot) + '</b> sur le téléphone et saisissez le code <b>' + esc(code) + '</b>.</li>' +

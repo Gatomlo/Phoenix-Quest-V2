@@ -42,8 +42,8 @@ $('sheetSetup').innerHTML = `
   </ol>
   <h2>Où poser les QR</h2>
   ${qrSteps.length
-    ? `<p class="lead">${qrSteps.some((q) => q.location) ? 'Emplacements imposés :' : 'Les QR peuvent être posés où vous voulez : leur référence est écrite sous chaque QR.'}</p>
-       ${qrSteps.some((q) => q.location) ? `<ol class="where">${qrSteps.filter((q) => q.location).map((q) => `<li><b>${escapeHtml(q.code)}</b> — ${escapeHtml(q.location)}</li>`).join('')}</ol><p class="lead">Les autres QR : emplacement libre.</p>` : ''}`
+    ? `<p class="lead">Chaque QR porte sa référence sous le code. L'ordre de pose n'a pas d'importance : les équipes les scannent dans l'ordre de leur enquête.</p>
+       <ul class="where">${qrSteps.map((q) => `<li><b>${escapeHtml(q.code)}</b> — ${escapeHtml(q.name)}${q.location ? ` : ${escapeHtml(q.location)}` : ''}</li>`).join('')}</ul>`
     : '<p class="lead"><i>Aucun QR à poser pour ce scénario.</i></p>'}
   <h2>Pour jouer</h2>
   <ol>

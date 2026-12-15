@@ -42,8 +42,8 @@ body.kit-page { background: var(--bg); }
 
 /* Liste « Où poser les QR » : deux colonnes, numéros jamais coupés. */
 .sheet ol, .sheet ul { padding-left: 2rem; }
-.sheet ol.where { columns: 2; column-gap: 8mm; }
-.sheet ol.where li { break-inside: avoid; font-size: .85rem; margin: .15rem 0; }
+.sheet ul.where { columns: 2; column-gap: 8mm; list-style: none; padding-left: 0; }
+.sheet ul.where li { break-inside: avoid; font-size: .85rem; margin: .15rem 0; }
 
 /* Marque et scénario sur chaque QR (une fois découpé, il reste identifiable). */
 .sheet.a5 .cell-brand { display: flex; align-items: center; justify-content: center; gap: 2mm; margin-bottom: .5mm; }
