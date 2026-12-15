@@ -557,3 +557,48 @@ Style : illustration semi-réaliste façon bande dessinée « ligne claire » mo
 Format portrait 5:7 (à recadrer ensuite en 1414 × 2000 px).
 Un « Plan des lieux » vu de dessus, titre manuscrit « Plan des lieux » sur un bandeau beige en haut, rose des vents en haut à droite. Plan d'une maison : ligne 1 hall d'entrée, salle à manger, salon ; ligne 2 cuisine, salle de bain avec les toilettes (WC) à côté, garage ; ligne 3 chambre de Josette, chambre d'Aude, vestiaire. Une rue devant, en haut (extérieur avant) ; un jardin derrière, en bas (extérieur arrière). Chaque pièce porte une lettre. Légende en bas à gauche, dans l'ordre alphabétique : A vestiaire, B chambre d'Aude, C chambre de Josette, D cuisine, E devant la maison, F derrière la maison, G garage, H hall d'entrée, I salle à manger, J salle de bain, K salon, L toilettes (WC).
 ```
+
+### img19 : Carte de la bibliothèque des Romantiques
+Étape(s) : 19 · Taille finale : 1000 × 707 · Joindre : —
+
+```
+Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Une carte d'abonné de bibliothèque en carton crème, posée à plat, avec un petit cœur stylisé en en-tête et le texte exact « BIBLIOTHÈQUE DES ROMANTIQUES », « Carte d'abonnée », « Josette ». Un tableau de dates de prêt tamponnées en bleu, la dernière ligne portant un tampon récent sans date de retour. Coins légèrement usés. Fond blanc uni.
+```
+
+### img91 : Photo d'Hamlet tout neuf
+Étape(s) : 91 · Taille finale : 1000 × 707 · Joindre : une image où Hamlet apparaît (ex. img1)
+
+```
+Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Une vieille photo (tirage ancien aux couleurs un peu passées, bord blanc, coins cornés) : le grand cheval à bascule Hamlet (celui de l'image jointe, mais tout neuf, peinture éclatante) avec une famille jeune qui joue autour, des parents d'une trentaine d'années souriants et deux enfants qui montent dessus. Salon des années 1970. Aucun texte. Fond blanc uni.
+```
+
+### img10 (facultatif) : Livre avec tampon
+Étape(s) : 10 · Taille finale : 1000 × 707 · Joindre : img10 actuelle
+
+```
+Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Reprends l'image jointe (même roman d'amour) en ajoutant sur la tranche un tampon rond bleu lisible « BIBLIOTHÈQUE DES ROMANTIQUES ». Fond blanc uni.
+```
+
+### img72a : Carnet de Papi, page 1 (inutile)
+Joindre : img72 (facture, pour la même feuille de carnet)
+
+```
+Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Un petit carnet à couverture de cuir brun, ouvert, deux pages de papier quadrillé jaunies avec une écriture manuscrite à l'encre bleue et au crayon, style de vieil homme. Contenu : listes de courses (« pain, piles, café, vis »), scores de parties de pétanque au crayon, un petit croquis de bouliste, une adresse de quincaillier. Aucune date importante, aucun chiffre à quatre chiffres, aucun indice. Fond blanc uni.
+```
+
+### img72b : Carnet de Papi, page 2 (inutile)
+Joindre : img72 (facture, pour la même feuille de carnet)
+
+```
+Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Un petit carnet à couverture de cuir brun, ouvert, deux pages de papier quadrillé jaunies avec une écriture manuscrite à l'encre bleue et au crayon, style de vieil homme. Contenu : rendez-vous (« dentiste jeudi », « rappeler Gérard », « repeindre les boules »), un numéro de téléphone, des gribouillis en marge, une tache de café. Aucune date importante, aucun chiffre à quatre chiffres, aucun indice. Fond blanc uni.
+```
