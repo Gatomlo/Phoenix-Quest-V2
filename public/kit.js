@@ -15,20 +15,15 @@ const gameRoot = new URL('../', location.href).href;
 const validityText = (h) => (h >= 48 && h % 24 === 0 ? `${h / 24} jours` : `${h} heures`);
 
 const { batch, codes } = await apiFetch(`/code-batches/${batchId}`);
-const [{ scenario }, guide, brand] = await Promise.all([
-  apiFetch(`/scenarios/${encodeURIComponent(batch.scenarioCode)}`),
-  apiFetch(`/scenario-editor/scenarios/${encodeURIComponent(batch.scenarioCode)}/guide`),
+const [{ steps: qrList }, brand] = await Promise.all([
+  apiFetch(`/scenario-editor/scenarios/${encodeURIComponent(batch.scenarioCode)}/qr-steps`),
   fetch('../api/brand').then((r) => r.json())
 ]);
 
-// Étapes à imprimer : celles du guide de résolution (dans l'ordre du parcours)
-// qui possèdent un QR code. Les notes du guide (solutions) ne sont JAMAIS
-// imprimées : seule la localisation du QR l'est.
-const stepsById = new Map((scenario.steps || []).map((s) => [s.id, s]));
-const qrSteps = (guide.entries || [])
-  .map((entry) => ({ entry, step: stepsById.get(entry.stepId) }))
-  .filter((x) => x.step && x.step.code)
-  .map((x, i) => ({ index: i + 1, name: x.step.name, code: String(x.step.code), location: x.entry.location || '' }));
+// QR à imprimer : seulement ceux qui doivent être scannés (règle automatique
+// côté serveur, surchargeable dans le guide de solution). Les notes du guide
+// (solutions) ne sont JAMAIS imprimées : seule la localisation du QR l'est.
+const qrSteps = qrList.map((q) => ({ index: q.index, name: q.name, code: q.code, location: q.location }));
 
 const brandHeader = `<div class="kit-brand">${brand.files.logo ? `<img src="../api/brand/file/logo?v=${brand.version}" alt="">` : ''}<b>${escapeHtml(brand.name)}</b></div>`;
 const contact = [brand.site, brand.supportEmail].filter(Boolean).map(escapeHtml).join(' · ');

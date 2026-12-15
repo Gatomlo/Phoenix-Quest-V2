@@ -7,6 +7,7 @@ const db = require('./db');
 const { randomCode } = require('./codes');
 const sessionOps = require('./sessionOps');
 const scenarios = require('./scenarios');
+const guideText = require('./guideText');
 
 const DEFAULT_SETTINGS = {
   hints: true,
@@ -281,7 +282,15 @@ function guideFor(playCode) {
       index: i + 1,
       name: step ? step.name : `Étape ${e.stepId}`,
       hint: step?.hint || '',
-      solution: unlocked ? (e.note || '') : null
+      // Solution lisible par un joueur (jamais la note brute de l'animateur) ;
+      // null tant que les solutions sont verrouillées.
+      solution: unlocked
+        ? {
+            text: String(e.playerNote || '').trim() || guideText.cleanNote(e.note),
+            lock: step ? guideText.lockLines(step, stepsById) : [],
+            links: step ? guideText.linkLines(step, stepsById) : []
+          }
+        : null
     };
   });
   return {
@@ -316,11 +325,8 @@ function kitFor(playCode) {
   const scenario = scenarios.getScenario(batch.scenario_code);
   if (!scenario) return { error: 'Scénario introuvable.', status: 404 };
   const settings = snap.settings || sanitizeSettings(parseJson(batch.settings, {}));
-  const stepsById = new Map((scenario.steps || []).map((s) => [s.id, s]));
-  const steps = (scenarios.getGuide(batch.scenario_code).entries || [])
-    .map((e) => ({ entry: e, step: stepsById.get(e.stepId) }))
-    .filter((x) => x.step && x.step.code)
-    .map((x, i) => ({ index: i + 1, name: x.step.name, location: x.entry.location || '', qr: String(x.step.code) }));
+  const steps = guideText.qrSteps(scenario, scenarios.getGuide(batch.scenario_code))
+    .map((q) => ({ index: q.index, name: q.name, location: q.location, qr: q.code }));
   return {
     scenarioName: scenario.nameStory || batch.scenario_code,
     validityHours: snap.validityHours ?? batch.validity_hours,

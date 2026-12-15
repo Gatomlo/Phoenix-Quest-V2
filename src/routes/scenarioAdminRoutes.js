@@ -6,6 +6,7 @@ const multer = require('multer');
 const QRCode = require('qrcode');
 const auth = require('../auth');
 const scenarios = require('../scenarios');
+const guideText = require('../guideText');
 const { exportScenarioZip, importScenarioZip } = require('../scenarioPackage');
 
 const router = express.Router();
@@ -125,6 +126,15 @@ router.put('/scenario-editor/scenarios/:code/guide', (req, res) => {
   } catch (err) {
     res.status(400).json({ error: err.message });
   }
+});
+
+// QR à imprimer pour ce scénario (règle automatique + surcharges du guide) :
+// utilisé par le kit imprimable de l'animateur.
+router.get('/scenario-editor/scenarios/:code/qr-steps', (req, res) => {
+  const scenario = scenarios.getScenario(req.params.code);
+  if (!scenario) return res.status(404).json({ error: 'Scénario introuvable' });
+  const all = (scenarios.getGuide(req.params.code).entries || []).length;
+  res.json({ steps: guideText.qrSteps(scenario, scenarios.getGuide(req.params.code)), guideEntries: all });
 });
 
 // Génère l'image du QR code d'une étape (le texte encodé est exactement

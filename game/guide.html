@@ -35,6 +35,14 @@
 (function () {
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var fmt = function (iso) { return new Date(iso).toLocaleString('fr-BE', { dateStyle: 'medium', timeStyle: 'short' }); };
+  function solutionHtml(sol) {
+    if (sol === null) return '<div class="locked">Verrouillée pour le moment</div>';
+    var parts = [];
+    (sol.links || []).forEach(function (l) { parts.push('<div><b>' + esc(l.label) + ' :</b> ' + esc(l.value) + '</div>'); });
+    (sol.lock || []).forEach(function (l) { parts.push('<div><b>' + esc(l.label) + ' :</b> ' + esc(l.value) + '</div>'); });
+    if (sol.text) parts.push('<div>' + esc(sol.text) + '</div>');
+    return parts.length ? parts.join('') : '<div>—</div>';
+  }
   async function load(code) {
     var msg = document.getElementById('msg'); msg.textContent = '';
     document.getElementById('steps').innerHTML = ''; document.getElementById('meta').innerHTML = '';
@@ -50,8 +58,7 @@
     document.getElementById('steps').innerHTML = d.steps.map(function (s) {
       return '<div class="card"><h2>' + s.index + '. ' + esc(s.name) + '</h2>' +
         (s.hint ? '<div class="lbl">Indice</div><div>' + esc(s.hint) + '</div>' : '') +
-        '<div class="lbl" style="margin-top:.4rem">Solution</div>' +
-        (s.solution === null ? '<div class="locked">Verrouillée pour le moment</div>' : '<div>' + esc(s.solution || '—') + '</div>') + '</div>';
+        '<div class="lbl" style="margin-top:.4rem">Solution</div>' + solutionHtml(s.solution) + '</div>';
     }).join('');
   }
   var c = new URL(location.href).searchParams.get('code') || '';

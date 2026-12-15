@@ -344,11 +344,24 @@ function noteLocationHtml(entry) {
     const rows = [];
     if (entry.note) rows.push(`<p class="guide-entry-readonly-field"><strong>Information :</strong> ${escapeHtml(entry.note)}</p>`);
     if (entry.location) rows.push(`<p class="guide-entry-readonly-field"><strong>Localisation :</strong> ${escapeHtml(entry.location)}</p>`);
+    if (entry.playerNote) rows.push(`<p class="guide-entry-readonly-field"><strong>Texte pour les joueurs :</strong> ${escapeHtml(entry.playerNote)}</p>`);
+    if (typeof entry.qr === 'boolean') rows.push(`<p class="guide-entry-readonly-field"><strong>QR à imprimer :</strong> ${entry.qr ? 'oui (forcé)' : 'non (forcé)'}</p>`);
     return rows.join('');
   }
   return `<div class="form-grid">
     <label class="span-2">Texte informatif (aide pour l'animateur)
       <textarea class="guide-entry-note" rows="2">${escapeHtml(entry.note || '')}</textarea>
+    </label>
+    <label class="span-2">Texte pour les joueurs (solution du guide public)
+      <textarea class="guide-entry-player" rows="2" placeholder="Vide = le texte de l'animateur, nettoyé (sans codes couleurs ni numéros d'étapes)">${escapeHtml(entry.playerNote || '')}</textarea>
+    </label>
+    <label>QR à imprimer dans le kit
+      <select class="guide-entry-qr">
+        <option value=""${typeof entry.qr !== 'boolean' ? ' selected' : ''}>Automatique</option>
+        <option value="yes"${entry.qr === true ? ' selected' : ''}>Oui (forcé)</option>
+        <option value="no"${entry.qr === false ? ' selected' : ''}>Non (forcé)</option>
+      </select>
+      <small class="muted">Automatique : pas de QR pour une étape ajoutée par une autre (liste) ni pour celles qui se remplacent (labyrinthe)</small>
     </label>
     <label class="span-2">Localisation (où se trouve le QR code à scanner)
       <input type="text" class="guide-entry-location" value="${escapeHtml(entry.location || '')}" placeholder="ex : sous le tapis rouge, dans le tiroir de gauche...">
@@ -414,6 +427,17 @@ guideList.addEventListener('input', (event) => {
   const index = Number(li.dataset.index);
   if (event.target.classList.contains('guide-entry-note')) guide.entries[index].note = event.target.value;
   if (event.target.classList.contains('guide-entry-location')) guide.entries[index].location = event.target.value;
+  if (event.target.classList.contains('guide-entry-player')) guide.entries[index].playerNote = event.target.value;
+});
+
+guideList.addEventListener('change', (event) => {
+  if (isViewMode || !event.target.classList.contains('guide-entry-qr')) return;
+  const li = event.target.closest('.guide-entry');
+  if (!li) return;
+  const entry = guide.entries[Number(li.dataset.index)];
+  if (event.target.value === 'yes') entry.qr = true;
+  else if (event.target.value === 'no') entry.qr = false;
+  else delete entry.qr;
 });
 
 guideList.addEventListener('click', async (event) => {
