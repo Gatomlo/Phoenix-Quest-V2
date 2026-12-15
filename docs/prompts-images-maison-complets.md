@@ -549,15 +549,6 @@ Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Un petit carnet intime à couverture de cuir brun, fermé par un cadenas à code à quatre chiffres (quatre molettes). Fond blanc uni.
 ```
 
-### map : Plan des lieux (carte du jeu)
-Étape(s) : carte · Taille finale : 1414 × 2000 · Joindre : —
-
-```
-Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
-Format portrait 5:7 (à recadrer ensuite en 1414 × 2000 px).
-Un « Plan des lieux » vu de dessus, titre manuscrit « Plan des lieux » sur un bandeau beige en haut, rose des vents en haut à droite. Plan d'une maison : ligne 1 hall d'entrée, salle à manger, salon ; ligne 2 cuisine, salle de bain avec les toilettes (WC) à côté, garage ; ligne 3 chambre de Josette, chambre d'Aude, vestiaire. Une rue devant, en haut (extérieur avant) ; un jardin derrière, en bas (extérieur arrière). Chaque pièce porte une lettre. Légende en bas à gauche, dans l'ordre alphabétique : A vestiaire, B chambre d'Aude, C chambre de Josette, D cuisine, E devant la maison, F derrière la maison, G garage, H hall d'entrée, I salle à manger, J salle de bain, K salon, L toilettes (WC).
-```
-
 ### img19 : Carte de la bibliothèque des Romantiques
 Étape(s) : 19 · Taille finale : 1000 × 707 · Joindre : planche P0
 
