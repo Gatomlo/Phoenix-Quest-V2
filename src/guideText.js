@@ -90,7 +90,9 @@ function linkLines(step, stepsById) {
 //    une autre étape (`toAdd`), sauf un lieu encore fermé (`closed`), qui doit
 //    être scanné pour s'ouvrir ;
 //  - une étape qui en remplace une autre (`replaceBy`, ex. les étapes du
-//    labyrinthe : on rescanne le même QR).
+//    labyrinthe : on rescanne le même QR) ;
+//  - une étape ciblée par une zone cliquable d'un verrou `selector` (ex. les
+//    « Accuser … » du neveu policier).
 // Surcharge manuelle possible dans le guide : entry.qr = true | false.
 function flat(v) {
   if (v === null || v === undefined) return [];
@@ -100,21 +102,30 @@ function flat(v) {
 function needsQr(step, ctx) {
   if (!step || !step.code) return false;
   if (ctx.replaced.has(String(step.code))) return false;
+  // Cible d'une zone cliquable (verrou « selector ») : s'ouvre en touchant l'image.
+  if (ctx.targeted.has(step.id)) return false;
   const added = step.default === true || ctx.added.has(step.id);
   if (!added) return true;
   return step.type === 'location' && step.closed === true;
 }
 
 function qrSteps(scenario, guide) {
+  // Scénario sans lecteur de QR code dans l'app : rien à scanner, donc rien à imprimer.
+  if (scenario.qrCodeReader === false) return [];
   const steps = scenario.steps || [];
-  const ctx = { added: new Set(), replaced: new Set() };
+  const ctx = { added: new Set(), replaced: new Set(), targeted: new Set() };
   steps.forEach((s) => {
     flat(s.toAdd).forEach((id) => ctx.added.add(id));
     flat(s.replaceBy).forEach((c) => ctx.replaced.add(String(c)));
+    if (s.lockType === 'selector' && Array.isArray(s.lockCode)) {
+      s.lockCode.forEach((zone) => { if (Array.isArray(zone) && zone[1] !== undefined) ctx.targeted.add(zone[1]); });
+    }
   });
   const stepsById = new Map(steps.map((s) => [s.id, s]));
   const out = [];
-  (guide.entries || []).forEach((entry) => {
+  // Scénario sans guide de résolution : on part de toutes ses étapes.
+  const entries = (guide.entries || []).length ? guide.entries : steps.map((st) => ({ stepId: st.id }));
+  entries.forEach((entry) => {
     const step = stepsById.get(entry.stepId);
     if (!step || !step.code) return;
     const wanted = typeof entry.qr === 'boolean' ? entry.qr : needsQr(step, ctx);
