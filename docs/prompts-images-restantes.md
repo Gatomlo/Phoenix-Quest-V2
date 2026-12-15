@@ -213,7 +213,7 @@ Une carte d'abonné de bibliothèque en carton crème, posée à plat sur un fon
 ```
 
 ### img91 : Photo d'Hamlet tout neuf
-Joindre : une image où Hamlet apparaît (ex. img1)
+Joindre : img99 (Hamlet sur la rampe du van)
 
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.

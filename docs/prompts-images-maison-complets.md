@@ -569,12 +569,12 @@ Une carte d'abonné de bibliothèque en carton crème, posée à plat, avec un p
 ```
 
 ### img91 : Photo d'Hamlet tout neuf
-Étape(s) : 91 · Taille finale : 1000 × 707 · Joindre : une image où Hamlet apparaît (ex. img1)
+Étape(s) : 91 · Taille finale : 1000 × 707 · Joindre : img99 (Hamlet sur la rampe du van)
 
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Une vieille photo (tirage ancien aux couleurs un peu passées, bord blanc, coins cornés) : le grand cheval à bascule Hamlet (celui de l'image jointe, mais tout neuf, peinture éclatante) avec une famille jeune qui joue autour, des parents d'une trentaine d'années souriants et deux enfants qui montent dessus. Salon des années 1970. Aucun texte. Fond blanc uni.
+Une vieille photo (tirage ancien aux couleurs un peu passées, bord blanc, coins cornés) : le grand cheval à bascule Hamlet (grand cheval blanc à crinière grise, selle rouge, deux patins courbes, celui de l'image jointe img99, mais tout neuf, peinture éclatante) avec une famille jeune qui joue autour, des parents d'une trentaine d'années souriants et deux enfants qui montent dessus. Salon des années 1970. Aucun texte. Fond blanc uni.
 ```
 
 ### img10 (facultatif) : Livre avec tampon
