@@ -10,6 +10,7 @@ const DATA_DIR = process.env.DATA_DIR || path.join(__dirname, '..', 'data');
 if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });
 
 const db = new DatabaseSync(path.join(DATA_DIR, 'game.db'));
+console.log('Base de données :', path.resolve(DATA_DIR, 'game.db'));
 
 // WAL : les lectures (tableau de bord, classement) ne bloquent pas les
 // écritures concurrentes de plusieurs équipes qui scannent au même moment.
