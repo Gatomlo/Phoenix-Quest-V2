@@ -559,12 +559,13 @@ Un « Plan des lieux » vu de dessus, titre manuscrit « Plan des lieux » sur u
 ```
 
 ### img19 : Carte de la bibliothèque des Romantiques
-Étape(s) : 19 · Taille finale : 1000 × 707 · Joindre : —
+Étape(s) : 19 · Taille finale : 1000 × 707 · Joindre : planche P0
 
 ```
+Utilise exactement le même personnage que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs).
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Une carte d'abonné de bibliothèque en carton crème, posée à plat, avec un petit cœur stylisé en en-tête et le texte exact « BIBLIOTHÈQUE DES ROMANTIQUES », « Carte d'abonnée », « Josette ». Un tableau de dates de prêt tamponnées en bleu, la dernière ligne portant un tampon récent sans date de retour. Coins légèrement usés. Fond blanc uni.
+Une carte d'abonné de bibliothèque en carton crème, posée à plat, avec un petit cœur stylisé en en-tête. En haut à gauche, une petite photo d'identité de Josette (chignon noir, frange, lunettes noires rectangulaires, créoles dorées, blazer rouge à revers bleus, conforme à la planche jointe), dans le même style que le reste. Texte exact : « BIBLIOTHÈQUE DES ROMANTIQUES », « Carte d'abonnée », « Josette ». Un tableau de dates de prêt tamponnées en bleu, la dernière ligne portant un tampon récent sans date de retour. Coins légèrement usés. Fond blanc uni.
 ```
 
 ### img91 : Photo d'Hamlet tout neuf

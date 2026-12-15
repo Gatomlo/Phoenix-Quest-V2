@@ -246,7 +246,7 @@ Couleurs exactes : rose #F06292, vert #0c9411, jaune #fafa1e, orange #ff8d0d, bl
 **map (1414 × 2000, portrait).** [STYLE] Un « Plan des lieux » vu de dessus, titre manuscrit « Plan des lieux » sur bandeau beige en haut, rose des vents en haut à droite. Plan d'une maison : ligne 1 hall d'entrée, salle à manger, salon ; ligne 2 cuisine, salle de bain avec WC à côté, garage ; ligne 3 chambre de Josette, chambre d'Aude, vestiaire. Une rue devant, en haut (extérieur avant), un jardin derrière, en bas (extérieur arrière). Chaque pièce porte une lettre. Légende en bas à gauche, ordre alphabétique : A vestiaire, B chambre d'Aude, C chambre de Josette, D cuisine, E devant la maison, F derrière la maison, G garage, H hall d'entrée, I salle à manger, J salle de bain, K salon, L toilettes (WC).
 
 
-**img19, carte de la bibliothèque des Romantiques.** [STYLE] Carte d'abonné en carton crème, cœur stylisé, texte « BIBLIOTHÈQUE DES ROMANTIQUES », « Carte d'abonnée », « Josette », tableau de prêts tamponnés en bleu, dernier tampon sans date de retour. Fond blanc.
+**img19, carte de la bibliothèque des Romantiques.** [STYLE] Carte d'abonné en carton crème, cœur stylisé, petite photo d'identité de Josette en haut à gauche (conforme à la planche jointe), texte « BIBLIOTHÈQUE DES ROMANTIQUES », « Carte d'abonnée », « Josette », tableau de prêts tamponnés en bleu, dernier tampon sans date de retour. Fond blanc.
 
 **img91, photo d'Hamlet tout neuf.** [STYLE] Vieille photo aux couleurs passées : Hamlet tout neuf, famille jeune qui joue autour, salon des années 1970. Joindre une image d'Hamlet.
 
