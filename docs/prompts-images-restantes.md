@@ -2,16 +2,6 @@
 
 Chaque prompt est autonome : le style est collé dans chacun. Joindre les images indiquées sur la ligne « Joindre ».
 
-### P0bis : Papi Jack jeune (à faire avant img18)
-Joindre : planche P0
-
-```
-Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
-Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
-Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Dessine UN SEUL personnage : Papi Jack (le grand-père à barbe blanche et gilet bleu canard de la planche jointe), mais à 28 ans, dans les années 1970. Mêmes traits du visage, mais cheveux courts et barbe brun foncé, polo bleu clair, pantalon blanc, debout, de face, de la tête aux pieds, sourire fier. Un seul personnage sur l'image, aucun texte. Fond blanc uni.
-```
-
 ### img17 : Caisse de chips
 Joindre : img23B
 
@@ -75,14 +65,14 @@ Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Une grande feuille légèrement penchée avec un cadre orange tracé au pinceau, titre « Anniversaires de la famille », puis six mois soulignés en orange, chacun avec un prénom en brun : « Février : Josette », « Mars : Aude », « Avril : Gérard », « Mai : Julian », « Juin : Mika », « Juillet : Papi Jack ». Fond blanc uni.
 ```
 
-### img18 : Polaroïd de 1978
-Joindre : P0bis (validée)
+### img18 : Polaroïd de Papi Jack, 1978 (génère lui-même la version jeune)
+Joindre : planche P0 (seule)
 
 ```
-Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Utilise exactement le même personnage (Papi Jack) que sur la planche de personnages jointe (visage, proportions), en version jeune comme décrit ci-dessous.
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Une photo polaroïd légèrement penchée : le jeune Papi Jack (le personnage de l'image jointe) sur la plus haute marche d'un podium n° 1, il tient un trophée doré et des boules de pétanque, ciel bleu. Une banderole orange en haut avec le texte exact « CONCOURS NATIONAL DE PÉTANQUE 1978 ». L'année 1978 doit être parfaitement lisible. Fond blanc uni autour du polaroïd.
+Le personnage de cette photo est Papi Jack (le grand-père à barbe blanche et gilet bleu canard de la planche jointe) mais à 28 ans, dans les années 1970 : mêmes traits du visage, cheveux courts et barbe brun foncé à la place du blanc, polo bleu clair, pantalon blanc. Une photo polaroïd légèrement penchée, aux couleurs un peu passées : le jeune Papi Jack, souriant et fier, sur la plus haute marche d'un podium n° 1, tient un trophée doré et des boules de pétanque, ciel bleu. Une banderole orange en haut avec le texte exact « CONCOURS NATIONAL DE PÉTANQUE 1978 ». L'année 1978 doit être parfaitement lisible. Un seul personnage sur la photo. Fond blanc uni autour du polaroïd.
 ```
 
 ### img48 : Bracelet de festival

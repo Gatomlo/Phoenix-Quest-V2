@@ -115,9 +115,6 @@ PERSONNAGES (respecter exactement ces descriptions, ne rien inventer d'autre) :
 Chaque personnage doit rester parfaitement reconnaissable (visage, coiffure, vêtements, couleurs), car cette planche servira de référence pour tous les dessins suivants.
 ```
 
-### P0bis. Papi Jack jeune (pour img18)
-> [STYLE] Même personnage que Papi Jack de la planche jointe, mais jeune (années 1970) : cheveux et barbe brun foncé, même visage. Il porte un polo bleu clair et un pantalon blanc, de face, debout, sur fond blanc.
-
 ### Scènes et personnages (1000 × 707)
 
 **img0, hall d'entrée.** [STYLE] Hall d'entrée sobre et lumineux, vue de face : porte d'entrée avec vitrage, porte-manteaux mural avec un seul manteau, petit meuble bas avec un trophée de pétanque, miroir simple, meuble à chaussures, tapis, miroir, une guirlande de fête et quelques ballons. Personne. Lumière du soir.
@@ -233,7 +230,7 @@ Couleurs exactes : rose #F06292, vert #0c9411, jaune #fafa1e, orange #ff8d0d, bl
 - Juin : barbecue de la fête des pères
 - Juillet : pique-nique du 14 juillet
 
-**img18, polaroïd de 1978 (énigme du code).** [STYLE] Une photo polaroïd légèrement penchée : le jeune Papi Jack (version jeune de la planche, P0bis) en haut d'un podium n° 1 qui tient un trophée doré et des boules de pétanque, ciel bleu. Une banderole orange en haut avec le texte exact « CONCOURS NATIONAL DE PÉTANQUE 1978 ». L'année 1978 doit être parfaitement lisible.
+**img18, polaroïd de 1978 (génère lui-même la version jeune, joindre la planche).** [STYLE] Le personnage de cette photo est Papi Jack (le grand-père à barbe blanche et gilet bleu canard de la planche jointe) mais à 28 ans, dans les années 1970 : mêmes traits du visage, cheveux courts et barbe brun foncé à la place du blanc, polo bleu clair, pantalon blanc. Une photo polaroïd légèrement penchée, aux couleurs un peu passées : le jeune Papi Jack, souriant et fier, sur la plus haute marche d'un podium n° 1, tient un trophée doré et des boules de pétanque, ciel bleu. Une banderole orange en haut avec le texte exact « CONCOURS NATIONAL DE PÉTANQUE 1978 ». L'année 1978 doit être parfaitement lisible. Un seul personnage sur la photo. Fond blanc uni autour du polaroïd.
 
 **img48, bracelet de festival.** [STYLE] Un bracelet en papier jaune fluo, fermé en anneau avec de l'adhésif, posé sur fond blanc. Texte exact : « FESTIVAL » en petit, « JULIAN » en gros.
 

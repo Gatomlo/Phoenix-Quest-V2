@@ -2,16 +2,6 @@
 
 Pour chaque image : joindre la planche de personnages (P0) quand la colonne « Joindre » la cite, et les images déjà validées indiquées (même décor). Chaque prompt est autonome : le style est inclus.
 
-### P0bis : Papi Jack jeune (référence pour img18)
-Étape(s) : (support) · Taille finale : 1000 × 707 · Joindre : planche
-
-```
-Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
-Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
-Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Le même personnage que Papi Jack de la planche, mais jeune (années 1970) : mêmes traits du visage, cheveux et barbe brun foncé à la place du blanc, polo bleu clair, pantalon blanc, debout, de face, de la tête aux pieds. Fond blanc uni.
-```
-
 ### img0 : Hall d'entrée
 Étape(s) : 0 · Taille finale : 1000 × 707 · Joindre : —
 
@@ -503,15 +493,14 @@ Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Une grande feuille légèrement penchée avec un cadre orange tracé au pinceau, titre « Anniversaires de la famille », puis six mois soulignés en orange, chacun avec un prénom en brun : « Février : Josette », « Mars : Aude », « Avril : Gérard », « Mai : Julian », « Juin : Mika », « Juillet : Papi Jack ». Fond blanc uni.
 ```
 
-### img18 : Polaroïd de Papi Jack, 1978 (énigme du code)
-Étape(s) : 18 · Taille finale : 1000 × 707 · Joindre : P0bis
+### img18 : Polaroïd de Papi Jack, 1978 (génère lui-même la version jeune)
+Joindre : planche P0 (seule)
 
 ```
-Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
-Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
+Utilise exactement le même personnage (Papi Jack) que sur la planche de personnages jointe (visage, proportions), en version jeune comme décrit ci-dessous.
+Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Une photo polaroïd légèrement penchée : le jeune Papi Jack (image jointe P0bis) sur la plus haute marche d'un podium n° 1, il tient un trophée doré et des boules de pétanque, ciel bleu. Une banderole orange en haut avec le texte exact « CONCOURS NATIONAL DE PÉTANQUE 1978 ». L'année 1978 doit être parfaitement lisible.
-Décor : maison de famille d'un grand-père, sobre et actuelle (mobilier simple des années 2010, couleurs chaudes, quelques touches de vieux souvenirs), pièce aérée et peu chargée : peu d'objets, surfaces dégagées, uniquement les éléments utiles à la scène.
+Le personnage de cette photo est Papi Jack (le grand-père à barbe blanche et gilet bleu canard de la planche jointe) mais à 28 ans, dans les années 1970 : mêmes traits du visage, cheveux courts et barbe brun foncé à la place du blanc, polo bleu clair, pantalon blanc. Une photo polaroïd légèrement penchée, aux couleurs un peu passées : le jeune Papi Jack, souriant et fier, sur la plus haute marche d'un podium n° 1, tient un trophée doré et des boules de pétanque, ciel bleu. Une banderole orange en haut avec le texte exact « CONCOURS NATIONAL DE PÉTANQUE 1978 ». L'année 1978 doit être parfaitement lisible. Un seul personnage sur la photo. Fond blanc uni autour du polaroïd.
 ```
 
 ### img48 : Bracelet de festival
