@@ -16,7 +16,7 @@ router.use(auth.requireAdmin);
 const MAX_QUANTITY = 2000;
 
 const CODE_SELECT = `
-  SELECT p.id, p.code, p.status, p.batch_id, p.session_id, p.activated_at, p.expires_at, p.ended_at, p.archived_at,
+  SELECT p.id, p.code, p.status, p.batch_id, p.session_id, p.activated_at, p.expires_at, p.ended_at, p.archived_at, p.solutions_unlocked_at,
          b.name AS batch_name, b.scenario_code, b.validity_hours,
          (SELECT GROUP_CONCAT(t.name, ' / ') FROM teams t WHERE t.session_id = p.session_id) AS teams,
          (SELECT MAX(t.progress_percent) FROM teams t WHERE t.session_id = p.session_id) AS progress,
@@ -38,6 +38,7 @@ function formatCode(r) {
     expiresAt: r.expires_at,
     endedAt: r.ended_at,
     archivedAt: r.archived_at,
+    solutionsUnlocked: !!r.solutions_unlocked_at,
     teams: r.teams || '',
     teamCount: r.team_count,
     progress: r.progress == null ? null : Math.round(r.progress)
@@ -293,6 +294,18 @@ router.post('/play-codes/:id/reset', (req, res) => {
   if (pc.status === 'ended') {
     db.prepare("UPDATE play_codes SET status = 'active', ended_at = NULL WHERE id = ?").run(pc.id);
   }
+  respondWithCode(res, pc.id);
+});
+
+// Débloque (ou reverrouille) les solutions du guide pour ce code, sans attendre
+// le délai du lot. Le guide public tient compte de ce réglage côté serveur.
+router.post('/play-codes/:id/solutions', (req, res) => {
+  const pc = loadCode(req, res);
+  if (!pc) return;
+  if (pc.status === 'revoked') return res.status(409).json({ error: 'Ce code est révoqué' });
+  const unlock = req.body?.unlock !== false;
+  db.prepare('UPDATE play_codes SET solutions_unlocked_at = ? WHERE id = ?')
+    .run(unlock ? new Date().toISOString() : null, pc.id);
   respondWithCode(res, pc.id);
 });
 

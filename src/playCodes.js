@@ -269,7 +269,8 @@ function guideFor(playCode) {
   }
   const minutes = snap.settings?.guideUnlockMinutes ?? DEFAULT_SETTINGS.guideUnlockMinutes;
   const playedMs = now - new Date(playCode.activated_at).getTime();
-  const unlocked = finished || playedMs >= minutes * 60000;
+  const manual = !!playCode.solutions_unlocked_at;
+  const unlocked = finished || manual || playedMs >= minutes * 60000;
   const scenario = scenarios.getScenario(batch.scenario_code);
   if (!scenario) return { error: 'Scénario introuvable.', status: 404 };
   const stepsById = new Map((scenario.steps || []).map((s) => [s.id, s]));
@@ -288,6 +289,7 @@ function guideFor(playCode) {
     code: playCode.code,
     status: playCode.status,
     solutionsUnlocked: unlocked,
+    unlockedByAdmin: manual,
     unlockAt: unlocked ? null : new Date(new Date(playCode.activated_at).getTime() + minutes * 60000).toISOString(),
     accessUntil: finished
       ? new Date(new Date(playCode.ended_at || playCode.expires_at).getTime() + (snap.guideDaysAfterEnd ?? batch.guide_days_after_end) * 86400000).toISOString()

@@ -157,6 +157,12 @@ db.exec(`
   CREATE INDEX IF NOT EXISTS idx_play_codes_status ON play_codes(status);
 `);
 
+// Déblocage manuel des solutions du guide pour un code (avant le délai du lot).
+const playCodeColumns = db.prepare('PRAGMA table_info(play_codes)').all().map((c) => c.name);
+if (!playCodeColumns.includes('solutions_unlocked_at')) {
+  db.exec('ALTER TABLE play_codes ADD COLUMN solutions_unlocked_at TEXT');
+}
+
 // Sessions créées par un code : origine, expiration, nombre d'équipes max.
 // Une session animée (créée depuis l'admin) garde origin = 'admin'.
 ['origin TEXT NOT NULL DEFAULT \'admin\'', 'expires_at TEXT', 'max_teams INTEGER', 'archived_at TEXT'].forEach((def) => {

@@ -50,6 +50,7 @@ async function loadList() {
   renderKpis();
   renderBatches();
   renderCodesTable('all');
+  if ($('searchInput')?.value) renderSearch();
 }
 
 async function loadBatch(id) {
@@ -139,22 +140,31 @@ function filterControl(scope, col) {
     options.map(([v, l]) => `<option value="${escapeHtml(v)}"${value === v ? ' selected' : ''}>${escapeHtml(l)}</option>`).join('')}</select>`;
 }
 
-function rowActions(c) {
+// Boutons d'action d'un code (même contenu dans le menu ⋯ et dans la fiche de recherche).
+function actionButtons(c) {
   const d = `data-id="${c.id}"`;
-  if (c.status === 'expired') return `<button type="button" class="btn btn-sm btn-secondary" data-act="reopen" ${d}>Rouvrir +24 h</button>`;
-  if (c.status === 'revoked') return `<button type="button" class="btn btn-sm btn-secondary" data-act="restore" ${d}>Rétablir</button>`;
+  if (c.status === 'expired') return `<button type="button" data-act="reopen" ${d}>Rouvrir +24 h</button>`;
+  if (c.status === 'revoked') return `<button type="button" data-act="restore" ${d}>Rétablir le code</button>`;
   const live = c.sessionId
     ? `<button type="button" data-act="live" ${d} data-session="${c.sessionId}">Voir la partie en direct<small>Vue d'équipe : étapes, indices, chat, déblocage</small></button>`
     : '';
   const running = c.status === 'active'
     ? `${live}
        <div class="inl"><button type="button" class="btn btn-sm btn-ghost" data-act="extend" data-hours="1" ${d}>+1 h</button><button type="button" class="btn btn-sm btn-ghost" data-act="extend" data-hours="6" ${d}>+6 h</button><button type="button" class="btn btn-sm btn-ghost" data-act="extend" data-hours="24" ${d}>+24 h</button></div>
+       <button type="button" data-act="solutions" ${d}>${c.solutionsUnlocked ? 'Reverrouiller les solutions' : 'Débloquer les solutions'}<small>${c.solutionsUnlocked ? 'Débloquées pour ce code : le délai du lot ne compte plus' : 'Accès au guide sans attendre le délai du lot'}</small></button>
        <button type="button" data-act="live" ${d} data-session="${c.sessionId}">Débloquer une étape<small>Dans la vue en direct (scan ou cadenas)</small></button>
        <button type="button" data-act="message" ${d}>Envoyer un message<small>Visible dans le chat du joueur (si activé)</small></button>
        <button type="button" data-act="qr" ${d}>Lien de reprise / QR<small>Pour changer de téléphone</small></button>
        <button type="button" class="d" data-act="reset" ${d}>Réinitialiser la progression</button>`
     : c.status === 'ended' ? live : '';
-  return `<div class="menu"><button type="button" class="btn btn-sm btn-secondary" data-menu aria-label="Actions">⋯</button><div class="pop">${running}<button type="button" class="d" data-act="revoke" ${d}>Révoquer le code</button></div></div>`;
+  return `${running}<button type="button" class="d" data-act="revoke" ${d}>Révoquer le code</button>`;
+}
+
+function rowActions(c) {
+  if (c.status === 'expired' || c.status === 'revoked') {
+    return actionButtons(c).replace('<button type="button"', '<button type="button" class="btn btn-sm btn-secondary"');
+  }
+  return `<div class="menu"><button type="button" class="btn btn-sm btn-secondary" data-menu aria-label="Actions">⋯</button><div class="pop">${actionButtons(c)}</div></div>`;
 }
 
 function rowHtml(c, scope) {
@@ -383,6 +393,11 @@ async function handleAction(button) {
       await apiFetch(`/play-codes/${id}/revoke`, { method: 'POST' });
       toast('Code révoqué');
       await refreshAfterAction();
+    } else if (act === 'solutions') {
+      const unlock = !(code && code.solutionsUnlocked);
+      await apiFetch(`/play-codes/${id}/solutions`, jsonBody('POST', { unlock }));
+      toast(unlock ? 'Solutions débloquées pour ce code' : 'Solutions reverrouillées');
+      await refreshAfterAction();
     } else if (act === 'reset') {
       const ok = await confirmAction(`L'équipe ${code?.teams || ''} repartira de la première étape ; le temps restant ne change pas.`, { title: 'Réinitialiser la progression ?', confirmLabel: 'Réinitialiser' });
       if (!ok) return;
@@ -472,16 +487,41 @@ $('archiveBatchButton').addEventListener('click', async () => {
   } catch (err) { toast(err.message, { error: true }); }
 });
 
-// Recherche rapide (liste) : code ou équipe, tous lots confondus.
-$('searchInput').addEventListener('input', () => {
+// Recherche rapide (liste) : code ou équipe, tous lots confondus. Un code
+// saisi en entier (avec ou sans tirets) ouvre directement sa fiche, avec toutes
+// les actions possibles.
+const squash = (t) => String(t || '').toLowerCase().replace(/[\s-]/g, '');
+
+function codeCard(c) {
+  return `<div class="code-card">
+    <div class="row" style="margin-bottom:.4rem"><code class="c" style="font-size:1.05rem">${escapeHtml(c.code)}</code>${badge(c)}<span class="muted">${escapeHtml(scenarioLabel(c.scenarioCode))} · lot « ${escapeHtml(c.batchName)} »</span><button type="button" class="btn btn-sm btn-ghost" style="margin-left:auto" data-open-batch="${c.batchId}">Ouvrir le lot</button></div>
+    <div class="row muted" style="margin-bottom:.5rem">
+      <span>Équipe : <b>${escapeHtml(c.teams) || '—'}</b></span>
+      <span>Activé : <b>${c.activatedAt ? formatDateTime(c.activatedAt) : '—'}</b></span>
+      <span>Temps restant : <b>${remainingText(c)}</b></span>
+      <span>Progression : <b>${c.progress != null ? c.progress + ' %' : '—'}</b></span>
+      <span>Solutions : <b>${c.solutionsUnlocked ? 'débloquées (manuel)' : 'selon le délai du lot'}</b></span>
+    </div>
+    <div class="pop code-pop">${actionButtons(c)}</div>
+  </div>`;
+}
+
+function renderSearch() {
   const q = $('searchInput').value.trim().toLowerCase();
   const box = $('searchResults');
   if (q.length < 3) { box.hidden = true; return; }
-  const found = allCodes.filter((c) => c.code.toLowerCase().includes(q) || c.teams.toLowerCase().includes(q)).slice(0, 8);
+  const exact = allCodes.find((c) => squash(c.code) === squash(q));
   box.hidden = false;
+  if (exact) { box.innerHTML = codeCard(exact); return; }
+  const found = allCodes.filter((c) => c.code.toLowerCase().includes(q) || squash(c.code).includes(squash(q)) || c.teams.toLowerCase().includes(q)).slice(0, 8);
   box.innerHTML = found.length
-    ? found.map((c) => `<div class="row" style="padding:.3rem 0"><code class="c">${escapeHtml(c.code)}</code>${badge(c)}<span class="muted">${escapeHtml(c.teams)} · ${escapeHtml(c.batchName)}</span><button type="button" class="btn btn-sm btn-ghost" style="margin-left:auto" data-open-batch="${c.batchId}">Ouvrir le lot</button></div>`).join('')
+    ? found.map((c) => `<div class="row" style="padding:.3rem 0"><code class="c">${escapeHtml(c.code)}</code>${badge(c)}<span class="muted">${escapeHtml(c.teams)} · ${escapeHtml(c.batchName)}</span><button type="button" class="btn btn-sm btn-ghost" style="margin-left:auto" data-show-code="${escapeHtml(c.code)}">Afficher ce code</button><button type="button" class="btn btn-sm btn-ghost" data-open-batch="${c.batchId}">Ouvrir le lot</button></div>`).join('')
     : '<span class="muted">Aucun résultat</span>';
+}
+$('searchInput').addEventListener('input', renderSearch);
+document.addEventListener('click', (event) => {
+  const show = event.target.closest('[data-show-code]');
+  if (show) { $('searchInput').value = show.dataset.showCode; renderSearch(); }
 });
 
 // Temps restant à jour sans recharger la page.
