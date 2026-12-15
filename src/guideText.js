@@ -121,7 +121,9 @@ function qrSteps(scenario, guide) {
     if (!wanted) return;
     out.push({ index: out.length + 1, stepId: step.id, name: step.name, code: String(step.code), location: entry.location || '', auto: typeof entry.qr !== 'boolean' });
   });
-  return out;
+  // Ordre alphabétique : un ordre « de parcours » laisserait croire qu'il faut
+  // scanner les QR dans cette séquence. `index` reste l'identifiant technique.
+  return out.sort((a, b) => a.name.localeCompare(b.name, 'fr') || a.code.localeCompare(b.code));
 }
 
 module.exports = { firstImage, plainDescription, lockLines, linkLines, qrSteps, needsQr };

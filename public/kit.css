@@ -52,6 +52,8 @@ body.kit-page { background: var(--bg); }
 .sheet.a5 .cell-scn { font-size: .66rem; font-weight: 600; color: var(--brand-primary, #c2410c); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 1.5mm; text-align: center; }
 .sheet.a5 .qr-cell img.cell-qr, .sheet.a5 .qr-cell > img { width: 100%; max-width: 46mm; }
 
+.sheet.a5 .qr-cell b.ref { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 1rem; letter-spacing: .08em; }
+
 @media print {
   @page { size: A4; margin: 12mm; }
   @page qr { size: A5; margin: 6mm; }

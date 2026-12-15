@@ -42,8 +42,9 @@ $('sheetSetup').innerHTML = `
   </ol>
   <h2>Où poser les QR</h2>
   ${qrSteps.length
-    ? `<p class="lead">Emplacement libre sauf mention contraire.</p><ol class="where">${qrSteps.map((q) => `<li><b>Étape ${q.index} — ${escapeHtml(q.name)}</b>${q.location ? ` : ${escapeHtml(q.location)}` : ''}</li>`).join('')}</ol>`
-    : '<p class="lead"><i>Aucune étape avec QR dans le guide de résolution de ce scénario : complétez-le dans « Scénarios ».</i></p>'}
+    ? `<p class="lead">${qrSteps.some((q) => q.location) ? 'Emplacements imposés :' : 'Les QR peuvent être posés où vous voulez : leur référence est écrite sous chaque QR.'}</p>
+       ${qrSteps.some((q) => q.location) ? `<ol class="where">${qrSteps.filter((q) => q.location).map((q) => `<li><b>${escapeHtml(q.code)}</b> — ${escapeHtml(q.location)}</li>`).join('')}</ol><p class="lead">Les autres QR : emplacement libre.</p>` : ''}`
+    : '<p class="lead"><i>Aucun QR à poser pour ce scénario.</i></p>'}
   <h2>Pour jouer</h2>
   <ol>
     <li>Scannez le QR de la carte-code avec l'appareil photo du téléphone, ou ouvrez <b>${escapeHtml(brand.site || gameRoot)}</b> et saisissez le code.</li>
@@ -58,10 +59,10 @@ for (let i = 0; i < qrSteps.length; i += PER_PAGE) qrPages.push(qrSteps.slice(i,
 // Chaque QR garde son identité une fois découpé : logo, nom de marque et scénario.
 const cellBrand = `<div class="cell-brand">${brand.files.logo ? `<img src="../api/brand/file/logo?v=${brand.version}" alt="">` : ''}<span>${escapeHtml(brand.name)}</span></div><div class="cell-scn">${escapeHtml(batch.scenarioName)}</div>`;
 const qrCell = (q) => `
-  <div class="qr-cell">${cellBrand}<img src="${qrUrl(q.code)}" alt="QR étape ${q.index}" loading="lazy"><b>Étape ${q.index}</b><small>${escapeHtml(q.name)}</small>${q.location ? `<small>${escapeHtml(q.location)}</small>` : ''}</div>`;
+  <div class="qr-cell">${cellBrand}<img src="${qrUrl(q.code)}" alt="QR ${escapeHtml(q.code)}" loading="lazy"><b class="ref">${escapeHtml(q.code)}</b>${q.location ? `<small>${escapeHtml(q.location)}</small>` : ''}</div>`;
 $('sheetSteps').innerHTML = qrPages.map((page, n) => `
   <section class="sheet a5">
-    <div class="a5-head">${brandHeader}<span>${escapeHtml(batch.scenarioName)} · QR d'étapes ${n + 1}/${qrPages.length}</span></div>
+    <div class="a5-head">${brandHeader}<span>${escapeHtml(batch.scenarioName)} · QR d'étapes · page ${n + 1}/${qrPages.length}</span></div>
     <div class="qr4">${page.map(qrCell).join('')}</div>
   </section>`).join('') || '<section class="sheet a5"><p class="lead"><i>Aucun QR à imprimer pour ce scénario.</i></p></section>';
 
