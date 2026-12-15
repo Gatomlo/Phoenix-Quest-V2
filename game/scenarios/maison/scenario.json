@@ -1480,7 +1480,7 @@
       "name": "Un smartphone",
       "media": "img84.png",
       "description": "Super, le smartphone est déverrouillé. Il y a une application de localisation de véhicule de location sur le téléphone. Il semble que le van soit garé <b>dans la rue</b> depuis le début.",
-      "hint": "Il est temps de sortir dans la rue pour trouver le van.",
+      "hint": "Où pourrait-on garer le van ?",
       "toAdd": [
         92
       ],
