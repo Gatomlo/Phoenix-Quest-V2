@@ -282,6 +282,10 @@ function guideFor(playCode) {
       index: i + 1,
       name: step ? step.name : `Étape ${e.stepId}`,
       hint: step?.hint || '',
+      // Image et description : seulement une fois les solutions débloquées
+      // (sinon elles dévoileraient des étapes pas encore atteintes).
+      image: unlocked && step ? guideText.firstImage(step) : null,
+      description: unlocked && step ? guideText.plainDescription(step) : '',
       // Solution lisible par un joueur (jamais la note brute de l'animateur) ;
       // null tant que les solutions sont verrouillées.
       solution: unlocked
@@ -295,6 +299,7 @@ function guideFor(playCode) {
   });
   return {
     scenarioName: scenario.nameStory || batch.scenario_code,
+    scenarioCode: batch.scenario_code,
     code: playCode.code,
     status: playCode.status,
     solutionsUnlocked: unlocked,

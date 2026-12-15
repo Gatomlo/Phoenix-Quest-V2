@@ -15,6 +15,11 @@
   .card h2 { font-size: 1rem; margin: 0 0 .4rem; }
   .lbl { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; opacity: .65; }
   .locked { font-style: italic; opacity: .7; }
+  .step .head { display: flex; gap: .7rem; align-items: center; margin-bottom: .4rem; }
+  .step .thumb { width: 84px; height: 84px; object-fit: cover; border-radius: 10px; flex: none; background: #0001; }
+  .step .sdesc { font-size: .88rem; opacity: .8; margin: .3rem 0; }
+  .step .chip { display: flex; gap: .5rem; align-items: center; margin: .25rem 0; }
+  .step .mini { width: 40px; height: 40px; object-fit: cover; border-radius: 8px; flex: none; }
   form { display: flex; gap: .5rem; margin: 1rem 0; }
   input { flex: 1; padding: .6rem; border-radius: 10px; border: 1px solid #b8a78f; text-transform: uppercase; }
   button, .back { padding: .6rem 1rem; border-radius: 10px; border: 0; background: var(--brand-primary, #c2410c); color: #fff; text-decoration: none; font-weight: 600; }
@@ -35,10 +40,10 @@
 (function () {
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var fmt = function (iso) { return new Date(iso).toLocaleString('fr-BE', { dateStyle: 'medium', timeStyle: 'short' }); };
-  function solutionHtml(sol) {
+  function solutionHtml(sol, pic) {
     if (sol === null) return '<div class="locked">Verrouillée pour le moment</div>';
     var parts = [];
-    (sol.links || []).forEach(function (l) { parts.push('<div><b>' + esc(l.label) + ' :</b> ' + esc(l.value) + '</div>'); });
+    (sol.links || []).forEach(function (l) { parts.push('<div class="chip">' + pic(l.image, 'mini') + '<span><b>' + esc(l.label) + ' :</b> ' + esc(l.value) + '</span></div>'); });
     (sol.lock || []).forEach(function (l) { parts.push('<div><b>' + esc(l.label) + ' :</b> ' + esc(l.value) + '</div>'); });
     if (sol.text) parts.push('<div>' + esc(sol.text) + '</div>');
     return parts.length ? parts.join('') : '<div>—</div>';
@@ -55,10 +60,15 @@
     document.getElementById('meta').innerHTML = meta;
     document.getElementById('kitLink').href = 'kit.html?code=' + encodeURIComponent(code);
     document.getElementById('kitLinkWrap').hidden = false;
+    var img = function (file) { return file ? 'scenarios/' + encodeURIComponent(d.scenarioCode) + '/img/' + encodeURIComponent(file) : ''; };
+    var pic = function (file, cls) { return file ? '<img class="' + cls + '" src="' + img(file) + '" alt="" loading="lazy" onerror="this.remove()">' : ''; };
     document.getElementById('steps').innerHTML = d.steps.map(function (s) {
-      return '<div class="card"><h2>' + s.index + '. ' + esc(s.name) + '</h2>' +
+      var sol = s.solution;
+      return '<div class="card step">' +
+        '<div class="head">' + pic(s.image, 'thumb') + '<div><div class="lbl">Étape ' + s.index + '</div><h2>' + esc(s.name) + '</h2></div></div>' +
+        (s.description ? '<p class="sdesc">' + esc(s.description) + '</p>' : '') +
         (s.hint ? '<div class="lbl">Indice</div><div>' + esc(s.hint) + '</div>' : '') +
-        '<div class="lbl" style="margin-top:.4rem">Solution</div>' + solutionHtml(s.solution) + '</div>';
+        '<div class="lbl" style="margin-top:.5rem">Solution</div>' + solutionHtml(sol, pic) + '</div>';
     }).join('');
   }
   var c = new URL(location.href).searchParams.get('code') || '';

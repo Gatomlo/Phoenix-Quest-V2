@@ -44,6 +44,18 @@ function lockLines(step, stepsById) {
   return [];
 }
 
+// Première image d'une étape (fichier du dossier img du scénario), ou null.
+function firstImage(step) {
+  const file = String(step?.media || '').split('|')[0].trim();
+  return file && !/[\\/]/.test(file) ? file : null;
+}
+
+// Description sans balises, tronquée (comme dans le guide de l'animateur).
+function plainDescription(step, max = 220) {
+  const text = String(step?.description || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  return text.length > max ? text.slice(0, max).trimEnd() + '…' : text;
+}
+
 // Liens automatiques (comme dans le guide de l'animateur), sans identifiants.
 function linkLines(step, stepsById) {
   const out = [];
@@ -51,7 +63,7 @@ function linkLines(step, stepsById) {
     const id = step?.[field];
     if (id === null || id === undefined || id === '') return;
     const name = stepName(stepsById, id);
-    if (name) out.push({ label, value: name });
+    if (name) out.push({ label, value: name, image: firstImage(stepsById.get(id)) });
   };
   add('needBefore', 'Requiert d\'abord');
   add('toAssociate', 'Objet à associer');
@@ -108,4 +120,4 @@ function qrSteps(scenario, guide) {
   return out;
 }
 
-module.exports = { lockLines, linkLines, cleanNote, qrSteps, needsQr };
+module.exports = { firstImage, plainDescription, lockLines, linkLines, cleanNote, qrSteps, needsQr };
