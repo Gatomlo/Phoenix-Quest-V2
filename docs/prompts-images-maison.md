@@ -248,7 +248,7 @@ Couleurs exactes : rose #F06292, vert #0c9411, jaune #fafa1e, orange #ff8d0d, bl
 
 **img19, carte de la bibliothèque des Romantiques.** [STYLE] Carte d'abonné en carton crème, cœur stylisé, petite photo d'identité de Josette en haut à gauche (conforme à la planche jointe), texte « BIBLIOTHÈQUE DES ROMANTIQUES », « Carte d'abonnée », « Josette », tableau de prêts tamponnés en bleu, dernier tampon sans date de retour. Fond blanc.
 
-**img91, photo d'Hamlet tout neuf.** [STYLE] Même style que les autres images (pas d'effet photo ancienne), fine bordure blanche. Les six personnages de la planche tels qu'ils étaient il y a trente ans (vêtements différents, années 1990, sans le petit neveu ; Aude est un bébé dans les bras d'un adulte) posent autour d'Hamlet tout neuf et étincelant, salon des années 1990. Joindre planche P0 + img99.
+**img91, photo d'Hamlet tout neuf.** [STYLE] Même style que les autres images (pas d'effet photo ancienne), fine bordure blanche. Les six personnages de la planche tels qu'ils étaient il y a trente ans (vêtements différents, années 1990, sans le petit neveu ; Aude est un bébé dans les bras d'un adulte ; Josette sans lunettes, tenue jeune) posent autour d'Hamlet tout neuf et étincelant, salon des années 1990. Joindre planche P0 + img99.
 
 **img10 (facultatif).** Même livre avec tampon rond « BIBLIOTHÈQUE DES ROMANTIQUES » sur la tranche.
 
