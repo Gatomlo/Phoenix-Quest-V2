@@ -250,6 +250,6 @@ Couleurs exactes : rose #F06292, vert #0c9411, jaune #fafa1e, orange #ff8d0d, bl
 
 **img91, photo d'Hamlet tout neuf.** [STYLE] Même style que les autres images (pas d'effet photo ancienne), fine bordure blanche. Les six personnages de la planche tels qu'ils étaient il y a trente ans (vêtements différents, années 1990, sans le petit neveu (pas encore né) ni personne d'autre que les six ; Aude est un bébé dans les bras d'un adulte ; Josette sans lunettes, tenue jeune) posent autour d'Hamlet tout neuf et étincelant, salon des années 1990. Joindre planche P0 + img99.
 
-**img10 (facultatif).** Même livre avec tampon rond « BIBLIOTHÈQUE DES ROMANTIQUES » sur la tranche.
+**img10, livre de la bibliothèque des Romantiques.** [STYLE] Roman d'amour de poche en biais, couverture bordeaux avec cœur doré et titre « Un cœur à bascule », tampon rond bleu « BIBLIOTHÈQUE DES ROMANTIQUES » sur la tranche, étiquette de cote. Fond blanc.
 
 **img72a, img72b.** [STYLE] Pages quadrillées jaunies du carnet de Papi (listes de courses, scores de pétanque, rendez-vous), sans aucun indice.
