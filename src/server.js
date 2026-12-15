@@ -38,7 +38,14 @@ app.get('/manifest.json', brandRoutes.manifestHandler(path.join(__dirname, '..',
 app.use('/admin', express.static(path.join(__dirname, '..', 'public'), {
   setHeaders: (res) => res.setHeader('Cache-Control', 'no-cache')
 }));
-app.use(express.static(path.join(__dirname, '..', 'game')));
+// Jeu : code (html/js/css/json) revalidé à chaque chargement, pour qu'un
+// déploiement ne laisse pas d'anciens scripts en cache ; images et médias
+// gardent le cache normal du navigateur.
+app.use(express.static(path.join(__dirname, '..', 'game'), {
+  setHeaders: (res, filePath) => {
+    if (/\.(html|js|css|json)$/i.test(filePath)) res.setHeader('Cache-Control', 'no-cache');
+  }
+}));
 
 // Codes de jeu : expiration des sessions échues (30 s) et archivage des codes
 // terminés depuis plus longtemps que le délai de leur lot (1 h). Les routes
