@@ -228,3 +228,21 @@ Style : illustration semi-réaliste façon bande dessinée « ligne claire » mo
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Reprends l'image jointe (même roman d'amour) en ajoutant sur la tranche un tampon rond bleu lisible « BIBLIOTHÈQUE DES ROMANTIQUES ». Fond blanc uni.
 ```
+
+### img72a : Carnet de Papi, page 1 (inutile)
+Joindre : img72 (facture, pour la même feuille de carnet)
+
+```
+Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Un petit carnet à couverture de cuir brun, ouvert, deux pages de papier quadrillé jaunies avec une écriture manuscrite à l'encre bleue et au crayon, style de vieil homme. Contenu : listes de courses (« pain, piles, café, vis »), scores de parties de pétanque au crayon, un petit croquis de bouliste, une adresse de quincaillier. Aucune date importante, aucun chiffre à quatre chiffres, aucun indice. Fond blanc uni.
+```
+
+### img72b : Carnet de Papi, page 2 (inutile)
+Joindre : img72 (facture, pour la même feuille de carnet)
+
+```
+Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Un petit carnet à couverture de cuir brun, ouvert, deux pages de papier quadrillé jaunies avec une écriture manuscrite à l'encre bleue et au crayon, style de vieil homme. Contenu : rendez-vous (« dentiste jeudi », « rappeler Gérard », « repeindre les boules »), un numéro de téléphone, des gribouillis en marge, une tache de café. Aucune date importante, aucun chiffre à quatre chiffres, aucun indice. Fond blanc uni.
+```
