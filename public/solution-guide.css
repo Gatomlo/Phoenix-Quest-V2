@@ -45,7 +45,7 @@
   flex-shrink: 0;
 }
 .guide-entry-thumb { width: 44px; height: 44px; object-fit: cover; border-radius: .4rem; border: 1px solid var(--border); flex-shrink: 0; }
-.guide-entry-thumb[src=""], .guide-entry-thumb:not([src]) { display: none; }
+img.guide-entry-thumb[src=""], img.guide-entry-thumb:not([src]) { display: none; }
 .guide-entry-title { display: flex; flex-direction: column; flex: 1; min-width: 120px; }
 .guide-entry-code { font-size: .78rem; }
 .guide-entry-actions { display: flex; gap: .35rem; flex-wrap: wrap; }
@@ -97,3 +97,6 @@
 .lock-solution .lock-diagram-svg.readonly { pointer-events: none; }
 
 .guide-list .card { margin-bottom: 0; }
+
+.lock-ico { display: inline-flex; align-items: center; justify-content: center; background: var(--surface-2, rgba(0,0,0,.06)); font-size: 1.3rem; border-radius: .4rem; flex-shrink: 0; width: 1.8rem; height: 1.8rem; }
+.lock-ico.guide-entry-thumb { width: 44px; height: 44px; font-size: 1.7rem; }

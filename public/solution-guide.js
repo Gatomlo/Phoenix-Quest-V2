@@ -87,6 +87,11 @@ function stepImageSrc(step) {
 // `onerror` masque l'image plutôt que de laisser l'icône "image cassée" du
 // navigateur si le serveur de l'app joueur (qui héberge les images) n'est
 // pas joignable ou n'a pas encore fini de démarrer.
+// Étape à cadenas virtuel : l'image du décor ne montre pas le cadenas, on affiche une icône.
+function stepVisual(step, extraClass = '') {
+  if (step?.lockType) return `<span class="lock-ico ${extraClass}" title="Cadenas virtuel" aria-label="Cadenas virtuel">🔒</span>`;
+  return imgTag(stepImageSrc(step), extraClass);
+}
 function imgTag(src, extraClass = '') {
   return src ? `<img class="${extraClass}" src="${src}" alt="" onerror="this.remove()">` : '';
 }
@@ -209,7 +214,7 @@ function renderAutoLink(step, field, label) {
   if (!linked) return '';
   return `<div class="guide-entry-link-chip">
     <span class="link-tag">${label}</span>
-    ${imgTag(stepImageSrc(linked))}
+    ${stepVisual(linked)}
     <span>${escapeHtml(linked.name || '(sans nom)')}${linked.code ? ` (${escapeHtml(linked.code)})` : ''}</span>
   </div>`;
 }
@@ -405,7 +410,7 @@ function renderGuideList() {
       ${ribbon ? `<div class="guide-entry-ribbon" title="${escapeHtml(ribbon.title)}">${escapeHtml(ribbon.text)}</div>` : ''}
       <div class="guide-entry-header">
         <span class="guide-entry-index">${rank}</span>
-        ${imgTag(stepImageSrc(step), 'guide-entry-thumb')}
+        ${stepVisual(step, 'guide-entry-thumb')}
         <div class="guide-entry-title">
           <strong class="guide-entry-name">${step ? escapeHtml(step.name || '(sans nom)') : '(étape introuvable — supprimée du scénario ?)'}</strong>
           <span class="guide-entry-code muted">${step?.code ? `Code QR : ${escapeHtml(step.code)}` : ''}</span>
