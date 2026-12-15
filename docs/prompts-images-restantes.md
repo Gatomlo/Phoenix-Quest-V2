@@ -45,7 +45,25 @@ Joindre : —
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Un cahier à spirale à couverture rose, ouvert, deux pages d'écriture manuscrite avec de grosses taches de café et d'eau. Page de gauche, tout en haut : « 04 », puis une tache qui cache le mois, puis « 2019 ». Texte : « Chère journal, Quelle soirée ! On a fêté l'anniversaire de Gérard et j'ai enfin remporté le concours du meilleur cadeau : mon marque-page en bois a battu la cravate de Josette. Julian fait la tête et Papi est très fier de moi. » Page de droite : « Je suis extrêmement satisfaite de cette victoire. Gérard a soufflé ses bougies en trois fois. Vivement l'année prochaine ! » Le mois ne doit apparaître nulle part. Fond blanc uni.
+Un cahier à spirale à couverture rose, ouvert, deux pages d'écriture manuscrite avec de grosses taches de café et d'eau. Page de gauche, tout en haut : « 04 », puis une tache qui cache le mois, puis « 2019 ». Texte : « Cher journal, Quelle soirée ! On a fêté l'anniversaire de Gérard et j'ai enfin remporté le concours du meilleur cadeau : mon marque-page en bois a battu la cravate de Josette. Julian fait la tête et Papi est très fier de moi. » Page de droite : « Je suis extrêmement satisfaite de cette victoire. Gérard a soufflé ses bougies en trois fois. Vivement l'année prochaine ! » Le mois ne doit apparaître nulle part. Fond blanc uni.
+```
+
+### img35a : Journal d'Aude, page 1 (inutile)
+Joindre : img35 (validée, même cahier)
+
+```
+Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Un cahier à spirale à couverture rose, ouvert, deux pages d'écriture manuscrite (même cahier, même style d'écriture que l'image jointe img35, mêmes taches de café), sans aucune date ni aucun mois. Page de gauche : « Cher journal, j'ai enfin fini mon roman policier. Le coupable était le jardinier (évidemment). Je me suis couchée à trois heures du matin, Papi dit que je vais finir par ressembler à un hibou. » Page de droite : « Liste de lecture : un polar, un recueil de poèmes, un livre de cuisine (pour faire croire que je sais cuisiner). » Fond blanc uni.
+```
+
+### img35b : Journal d'Aude, page 3 (inutile)
+Joindre : img35 (validée, même cahier)
+
+```
+Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Un cahier à spirale à couverture rose, ouvert, deux pages d'écriture manuscrite (même cahier, même style d'écriture que l'image jointe img35, mêmes taches de café), sans aucune date ni aucun mois. Page de gauche : « Cher journal, Josette a encore rangé mes livres par couleur. Je ne retrouve plus rien. Mika dit que ça fait joli, mais Mika n'a jamais lu un livre. » Page de droite : « Note à moi-même : racheter du café. Beaucoup de café. » avec une grosse tache de café et un petit dessin de tasse. Fond blanc uni.
 ```
 
 ### img27 : Calendrier des anniversaires

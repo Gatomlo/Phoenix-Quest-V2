@@ -1,3 +1,4 @@
+const firstMedia = (m) => String(m || '').split('|')[0].trim();
 const API = '/api/admin';
 
 async function apiFetch(path, options = {}) {
@@ -828,7 +829,7 @@ function renderTeamCard(team) {
         preview.innerHTML = '';
         return;
       }
-      const imgSrc = step.media ? scenarioImageUrl(currentScenarioCode, step.media) : '';
+      const imgSrc = step.media ? scenarioImageUrl(currentScenarioCode, firstMedia(step.media)) : '';
       const description = (step.description || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 100);
       preview.innerHTML = `<div class="unlock-step-preview-item">
         ${imgSrc ? `<img src="${imgSrc}" alt="" onerror="this.remove()">` : ''}
@@ -1084,7 +1085,7 @@ async function openStepPreview(stepId, event) {
     title.textContent = step.name || `Étape ${step.id}`;
     meta.textContent = event ? `Vu le ${toDate(event.created_at).toLocaleString('fr-FR')}` : '';
     if (step.media) {
-      image.innerHTML = `<img src="${scenarioImageUrl(currentScenarioCode, step.media)}" alt="">`;
+      image.innerHTML = `<img src="${scenarioImageUrl(currentScenarioCode, firstMedia(step.media))}" alt="">`;
     }
     description.innerHTML = step.description || '<em>Pas de description.</em>';
 
