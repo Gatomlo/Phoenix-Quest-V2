@@ -222,13 +222,13 @@ Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Une photo de famille dessinée dans exactement le même style que le reste du jeu (pas d'effet photo ancienne, pas de sépia, pas de grain, simplement une fine bordure blanche autour de l'image). Dans un salon des années 1990 sobre (mobilier et décor d'époque), exactement six personnes (Julian, Aude, Josette, Mika, Papi Jack, Gérard), et personne d'autre, posent joyeusement autour du grand cheval à bascule Hamlet, tout neuf et étincelant : peinture blanche éclatante, crinière grise brillante, selle rouge vernie, patins courbes lustrés, petits reflets et éclats de lumière. Reprendre exactement la forme de Hamlet de l'image jointe img99. Certains sont assis dessus ou à côté, d'autres l'entourent, ambiance chaleureuse. Aucun texte. Fond de pièce simple.
 ```
 
-### img10 (facultatif) : Le livre avec le tampon de la bibliothèque
-Joindre : img10 actuelle
+### img10 : Livre emprunté à la bibliothèque des Romantiques
+Étape(s) : 10 · Taille finale : 1000 × 707 · Joindre : —
 
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Reprends l'image jointe (même roman d'amour) en ajoutant sur la tranche un tampon rond bleu lisible « BIBLIOTHÈQUE DES ROMANTIQUES ». Fond blanc uni.
+Un roman d'amour de poche posé en biais, vu de trois quarts : couverture bordeaux avec un grand cœur doré stylisé et un titre inventé en lettres dorées « Un cœur à bascule » ; la tranche porte un tampon rond bleu bien lisible « BIBLIOTHÈQUE DES ROMANTIQUES », une petite étiquette de cote collée en bas de la tranche, pages légèrement jaunies, coins un peu usés. Fond blanc uni.
 ```
 
 ### img72a : Carnet de Papi, page 1 (inutile)
