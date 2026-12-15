@@ -509,7 +509,7 @@ Le personnage de cette photo est Papi Jack (le grand-père à barbe blanche et g
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Un bracelet en papier jaune fluo, fermé en anneau avec un adhésif, posé à plat. Texte exact : « FESTIVAL » en petit, « JULIAN » en gros. Fond blanc uni.
+Un bracelet de festival en papier jaune fluo, fermé en anneau avec un adhésif, posé à plat. Le mot « FESTIVAL » est imprimé en petit sur le bracelet, en lettres noires régulières. Sur la partie lisse en dessous, le prénom « JULIAN » est écrit à la main, au gros marqueur noir, en grandes lettres un peu irrégulières. Aucun autre texte. Fond blanc uni.
 ```
 
 ### img91 : Devis du restaurateur
