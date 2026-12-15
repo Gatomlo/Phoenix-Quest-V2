@@ -518,7 +518,7 @@ Un bracelet de festival en papier jaune fluo, fermé en anneau avec un adhésif,
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Un devis sur papier crème avec un trombone. En-tête : « Atelier du Vieux Bois, restauration de meubles anciens ». Titre « DEVIS ». « Objet : cheval à bascule grandeur nature, trois générations ». Trois lignes : « Poncer », « Repeindre en blanc », « Crinière neuve ». « Total : 480 € ». Un petit dessin d'un cheval à bascule. Fond blanc uni.
+Un devis sur papier crème avec, accrochée au coin supérieur du papier, une petite attache métallique en fil de fer plié (trombone de bureau pour papiers, PAS l'instrument de musique). En-tête : « Atelier du Vieux Bois, restauration de meubles anciens ». Titre « DEVIS ». « Objet : cheval à bascule grandeur nature, trois générations ». Trois lignes : « Poncer », « Repeindre en blanc », « Crinière neuve ». « Total : 480 € ». Un petit dessin d'un cheval à bascule. Fond blanc uni.
 ```
 
 ### img77 : Agenda de Josette (énigme du plan)
