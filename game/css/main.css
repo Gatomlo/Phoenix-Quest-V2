@@ -133,7 +133,7 @@ body {
   background: var(--timer-bg) !important; color: var(--timer-ink) !important;
   border-radius: 999px; padding: 7px 14px;
   font-weight: 700; font-size: 14px; font-variant-numeric: tabular-nums; letter-spacing: .02em;
-  width: auto; min-width: 0; text-align: center; margin: 0;
+  width: auto; min-width: 0; text-align: center; margin: 0; flex: none; white-space: nowrap;
 }
 
 .iconbtn {
@@ -522,7 +522,12 @@ line { stroke: var(--accent-d) !important; }
 .desc:has(.desc-text:empty) { display: none; }
 
 /* Codes de jeu : validité + confirmation de démarrage */
-.validity { font-size: .78rem; font-weight: 600; color: var(--muted, #7a6a58); white-space: nowrap; }
+.validity { flex: 1 1 0; min-width: 0; font-size: .74rem; line-height: 1.2; font-weight: 600; color: var(--muted, #7a6a58); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .validity.warn { color: #c2410c; }
+/* Code de jeu avec compte à rebours de validité : en-tête resserré pour tenir sur 360 px */
+.app-hdr:has(.validity:not([hidden])) { gap: 6px; padding-left: 10px; padding-right: 10px; }
+.app-hdr:has(.validity:not([hidden])) .iconbtn, .app-hdr:has(.validity:not([hidden])) .ring { width: 40px; height: 40px; }
+.app-hdr:has(.validity:not([hidden])) .timer { padding: 7px 10px; font-size: 13px; }
+.app-hdr:has(.validity:not([hidden])) .validity { overflow: visible; text-overflow: clip; font-size: .7rem; }
 .code-confirm { background: var(--soft); border-radius: 14px; padding: .75rem 1rem; margin: .5rem 0; }
 .code-confirm .btn { margin-right: .4rem; }
