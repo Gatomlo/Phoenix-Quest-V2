@@ -68,7 +68,8 @@
     {
       "stepId": 53,
       "note": "Débloque le grand placard (54).",
-      "location": ""
+      "location": "Cuisine : sur la porte du grand placard (la réserve), au fond de la pièce.",
+      "qr": true
     },
     {
       "stepId": 13,
