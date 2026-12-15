@@ -1002,9 +1002,7 @@
       "media": "img53.png",
       "description": "Il y a un grand <b>placard</b> au fond de la cuisine mais la porte semble verrouillée. Vous devriez fouiller un peu la zone, il y aura peut-être des indices.",
       "hint": "Avez-vous déjà essayé d'accéder au grand placard de la cuisine ?",
-      "toAdd": [
-        54
-      ],
+      "toAdd": [],
       "toRemove": [],
       "needBefore": 52,
       "toAssociate": null,
@@ -1029,7 +1027,7 @@
         "0b30d9",
         "7B1FA2"
       ],
-      "code": "TR6499",
+      "code": "DF9789-3",
       "default": false,
       "closed": true,
       "name": "Le grand placard",
