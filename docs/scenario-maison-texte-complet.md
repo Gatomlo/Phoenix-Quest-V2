@@ -244,7 +244,7 @@ Un vieux plan de la maison.
 *Indice : On retrouve sur ce plan les 9 pièces emblématiques de la maison. Leur alignement ne vous fait pas penser à quelque chose ?*
 
 **77 · L'agenda de Josette** (object)
-En premiere page, on retrouve sa journée type.
+En première page, on retrouve sa journée type.
 *Indice : Il semble que Josette traverse presque toute la maison chaque jour.*
 
 **82 · Un smartphone** (object)
