@@ -1226,12 +1226,10 @@
       "default": false,
       "closed": false,
       "name": "Facture de location",
-      "media": "img72.png",
-      "description": "Dans le carnet de Papi vous avez trouvé <b>une facture</b> pour la location d'un van de déménagement (il en faut un pour transporter un cheval à bascule grandeur nature). La location date de hier. Quelle étrange coïncidence. Dans le carnet vous trouvez également qu'il adore s'isoler aux <b>toilettes</b> avec son journal. Vous devriez, maintenant, pouvoir le retrouver pour l'interroger.",
+      "media": "img72a.png|img72b.png|img72.png",
+      "description": "Dans le carnet de Papi, qui n'a rien d'un journal intime, <b>une facture</b> est agrafée à la troisième page : la location d'un van de déménagement (il en faut un pour transporter un cheval à bascule grandeur nature). La location date de hier. Quelle étrange coïncidence. Il y est aussi écrit qu'il adore s'isoler aux <b>toilettes</b> avec son journal. <i>Tournez les pages avec les flèches.</i> Vous devriez, maintenant, pouvoir le retrouver pour l'interroger.",
       "hint": "Vous devriez aller voir ce que Jack a à dire sur cette facture.",
-      "toAdd": [
-        73
-      ],
+      "toAdd": [],
       "toRemove": [
         76
       ],
@@ -1240,7 +1238,12 @@
       "definitiveReplace": null,
       "replaceBy": null,
       "progressBar": true,
-      "role": "mecanique"
+      "role": "mecanique",
+      "pageAdd": {
+        "3": [
+          73
+        ]
+      }
     },
     {
       "id": 73,

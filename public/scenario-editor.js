@@ -959,7 +959,8 @@ stepForm.addEventListener('submit', (event) => {
     toAssociate: toAssociateRaw === '' ? null : Number(toAssociateRaw),
     replaceBy: replaceByValues.length > 1 ? replaceByValues : (replaceByValues[0] || null),
     lockType: lockTypeValue,
-    lockCode: lockCode ?? null
+    lockCode: lockCode ?? null,
+    ...(editingStepIndex !== -1 && currentScenario.steps[editingStepIndex].pageAdd ? { pageAdd: currentScenario.steps[editingStepIndex].pageAdd } : {})
   };
 
   if (editingStepIndex === -1) {
