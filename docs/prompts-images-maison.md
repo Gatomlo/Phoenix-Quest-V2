@@ -202,7 +202,7 @@ Chaque personnage doit rester parfaitement reconnaissable (visage, coiffure, vê
 
 **img150 à img155.** Même image que img149, mais un seul avis de recherche est visible, agrandi, à droite : 150 Aude, 151 Josette, 152 Julian, 153 Gérard, 154 Jack, 155 Mika. Les portraits sont dessinés par le petit neveu : dessin d'enfant naïf aux crayons de couleur, titre et prénom en capitales d'enfant (seule exception au style adulte). Le plus simple est de retirer les autres avis de img149 dans un éditeur.
 
-**img156.** [STYLE] Fond blanc. À gauche, le petit neveu devant sa pile de coussins. À droite, quatre objets bien séparés : une clé de voiture avec télécommande (en haut au centre), un agenda à couverture rouge (en haut à droite), un plan de maison plié (en bas au centre), un smartphone (en bas à droite).
+**img156.** [STYLE] Fond blanc. À gauche, le petit neveu devant sa pile de coussins. À droite, les quatre objets REPRIS À L'IDENTIQUE des images jointes : clé de voiture avec télécommande (img90, en haut au centre), agenda bordeaux (img77, en haut à droite), plan de maison (img81, en bas au centre), smartphone (img84, en bas à droite). Joindre planche + img149 + img77 + img81 + img84 + img90.
 
 ### Objets et documents
 
