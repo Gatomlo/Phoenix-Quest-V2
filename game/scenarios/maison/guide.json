@@ -67,7 +67,7 @@
     },
     {
       "stepId": 53,
-      "note": "Ouvre la cuisine (remplace la porte fermée). Le placard est un QR à part (DF9789-3).",
+      "note": "Ouvre la cuisine (remplace la porte fermée). Le placard (54) se scanne à part (TR6499).",
       "location": ""
     },
     {
@@ -353,7 +353,7 @@
     {
       "stepId": 90,
       "note": "Clé du van, à associer à la rue (92).",
-      "location": "Extérieur (van) : sur la clé du van (porte-clés de voiture), posée près du van ou sur la boîte aux lettres."
+      "location": ""
     },
     {
       "stepId": 92,

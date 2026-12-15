@@ -1027,7 +1027,7 @@
         "0b30d9",
         "7B1FA2"
       ],
-      "code": "DF9789-3",
+      "code": "TR6499",
       "default": false,
       "closed": true,
       "name": "Le grand placard",
@@ -1499,7 +1499,7 @@
       "type": "object",
       "lockType": null,
       "lockCode": null,
-      "code": "TR6499",
+      "code": "TR6510",
       "default": false,
       "closed": false,
       "name": "Une clé",
