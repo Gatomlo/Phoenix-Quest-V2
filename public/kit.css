@@ -70,3 +70,8 @@ body.kit-page { background: var(--bg); }
   .qr-cell, .gcard, .sheet li { break-inside: avoid; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+.sheet .room-group { break-inside: avoid; margin: .35rem 0 .5rem; }
+.sheet .room-group h3 { font-size: .85rem; margin: 0 0 .15rem; padding-bottom: .1rem; border-bottom: 1px solid #999; }
+.sheet .room-group ul.where { columns: 1; }
+.sheet.a5 .qr-cell .room { display: block; margin-top: 1mm; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; text-align: center; }

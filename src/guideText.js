@@ -109,6 +109,16 @@ function needsQr(step, ctx) {
   return step.type === 'location' && step.closed === true;
 }
 
+// « Salon : sur le canapé… » → { room: 'Salon', advice: 'Sur le canapé…' }.
+// Sans « lieu : », tout le texte est le conseil et la pièce reste vide.
+function splitLocation(text) {
+  const t = String(text || '').trim();
+  const m = t.match(/^([^:]{2,40}?)\s*:\s*([\s\S]+)$/);
+  if (!m) return { room: '', advice: t };
+  const advice = m[2].trim();
+  return { room: m[1].trim(), advice: advice.charAt(0).toUpperCase() + advice.slice(1) };
+}
+
 function qrSteps(scenario, guide) {
   // Scénario sans lecteur de QR code dans l'app : rien à scanner, donc rien à imprimer.
   if (scenario.qrCodeReader === false) return [];
@@ -130,12 +140,14 @@ function qrSteps(scenario, guide) {
     if (!step || !step.code) return;
     const wanted = typeof entry.qr === 'boolean' ? entry.qr : needsQr(step, ctx);
     if (!wanted) return;
-    out.push({ index: out.length + 1, stepId: step.id, name: step.name, code: String(step.code), location: entry.location || '', auto: typeof entry.qr !== 'boolean' });
+    out.push({ index: out.length + 1, stepId: step.id, name: step.name, code: String(step.code), location: entry.location || '', ...splitLocation(entry.location), auto: typeof entry.qr !== 'boolean' });
   });
   // Tri par référence : un ordre « de parcours » ou alphabétique par nom laisserait
   // croire à une séquence de scan ou dévoilerait les étapes. `index` reste
   // l'identifiant technique.
-  return out.sort((a, b) => a.code.localeCompare(b.code));
+  // Regroupés par pièce (ordre alphabétique : ne suggère aucun parcours) pour
+  // faciliter l'installation, puis par référence ; sans pièce, à la fin.
+  return out.sort((a, b) => (a.room ? 0 : 1) - (b.room ? 0 : 1) || a.room.localeCompare(b.room, 'fr') || a.code.localeCompare(b.code));
 }
 
 module.exports = { firstImage, plainDescription, lockLines, linkLines, qrSteps, needsQr };

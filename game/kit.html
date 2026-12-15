@@ -38,6 +38,17 @@
     var contact = brand ? [brand.site, brand.supportEmail].filter(Boolean).map(esc).join(' · ') : '';
     var timerText = !kit.timer ? 'sans chrono' : kit.timerType === 'countdown' ? 'compte à rebours de ' + kit.timerMinutes + ' min' : 'chronomètre libre';
     var n = kit.steps.length;
+    function whereHtml(list) {
+      var groups = [];
+      list.forEach(function (q) {
+        var room = q.room || 'Emplacement libre', g = groups[groups.length - 1];
+        if (!g || g.room !== room) { g = { room: room, items: [] }; groups.push(g); }
+        g.items.push(q);
+      });
+      return groups.map(function (g) {
+        return '<div class="room-group"><h3>' + esc(g.room) + '</h3><ul class="where">' + g.items.map(function (q) { return '<li><b>' + esc(q.ref) + '</b> — ' + esc(q.advice || 'à votre convenance') + '</li>'; }).join('') + '</ul></div>';
+      }).join('');
+    }
     $('sheetSetup').innerHTML = head +
       '<h1>' + esc(kit.scenarioName) + ' — Guide de mise en place</h1>' +
       '<p class="lead">Temps de jeu : ' + esc(timerText) + ' · code valable <b>' + validity(kit.validityHours) + '</b> à partir de la première connexion · ' + kit.maxTeams + ' équipe' + (kit.maxTeams > 1 ? 's' : '') + ' par code · ' + n + ' QR à poser</p>' +
@@ -46,7 +57,7 @@
       '<li>Prévoyez un smartphone avec connexion internet par équipe.</li>' +
       '<li>Posez tous les QR avant de lancer le jeu : le temps démarre dès que le code est saisi dans le jeu.</li></ol>' +
       '<h2>Où poser les QR</h2>' +
-      (n ? '<p class="lead">Conseils pour déposer chaque QR dans la maison, par référence (écrite sous chaque QR). L\'ordre de pose n\'a pas d\'importance : les équipes les scannent dans l\'ordre de leur enquête.</p><ul class="where">' + kit.steps.map(function (q) { return '<li><b>' + esc(q.ref) + '</b> — ' + (q.location ? esc(q.location) : '<i>emplacement libre</i>') + '</li>'; }).join('') + '</ul>'
+      (n ? '<p class="lead">Ce sont des <b>conseils</b> : adaptez-les librement selon la réalité de votre logement (une pièce qui n\'existe pas, un autre meuble…). Les QR sont regroupés par pièce ; la pièce est aussi indiquée sur chaque QR pour faciliter la pose. L\'ordre de pose n\'a pas d\'importance : les équipes les scannent dans l\'ordre de leur enquête.</p>' + whereHtml(kit.steps)
       : '<p class="lead"><i>Aucun QR à poser pour ce scénario.</i></p>') +
       '<h2>Pour jouer</h2><ol>' +
       '<li>Ouvrez <b>' + esc((brand && brand.site) || gameRoot) + '</b> sur le téléphone et saisissez le code <b>' + esc(code) + '</b>.</li>' +
@@ -58,7 +69,7 @@
     $('sheetSteps').innerHTML = pages.map(function (page, n) {
       return '<section class="sheet a5"><div class="a5-head">' + head + '<span>' + esc(kit.scenarioName) + ' · QR d\'étapes · page ' + (n + 1) + '/' + pages.length + '</span></div><div class="qr4">' +
         page.map(function (q) {
-          return '<div class="qr-cell">' + cell + '<img src="api/kit/qr?code=' + encodeURIComponent(code) + '&n=' + q.index + '" alt="QR ' + esc(q.ref) + '" loading="lazy"><b class="ref">' + esc(q.ref) + '</b>' + '</div>';
+          return '<div class="qr-cell">' + cell + '<img src="api/kit/qr?code=' + encodeURIComponent(code) + '&n=' + q.index + '" alt="QR ' + esc(q.ref) + '" loading="lazy"><b class="ref">' + esc(q.ref) + '</b>' + (q.room ? '<span class="room">' + esc(q.room) + '</span>' : '') + '</div>';
         }).join('') + '</div></section>';
     }).join('') || '<section class="sheet a5"><p class="lead"><i>Aucun QR à imprimer pour ce scénario.</i></p></section>';
     $('ask').hidden = true;

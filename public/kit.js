@@ -23,7 +23,19 @@ const [{ steps: qrList }, brand] = await Promise.all([
 // QR à imprimer : seulement ceux qui doivent être scannés (règle automatique
 // côté serveur, surchargeable dans le guide de solution). Les notes du guide
 // (solutions) ne sont JAMAIS imprimées : seule la localisation du QR l'est.
-const qrSteps = qrList.map((q) => ({ index: q.index, name: q.name, code: q.code, location: q.location }));
+const qrSteps = qrList.map((q) => ({ index: q.index, name: q.name, code: q.code, location: q.location, room: q.room, advice: q.advice }));
+
+// Conseils de pose regroupés par pièce (les QR arrivent déjà triés par pièce).
+function whereHtml(list) {
+  const groups = [];
+  list.forEach((q) => {
+    const room = q.room || 'Emplacement libre';
+    let g = groups[groups.length - 1];
+    if (!g || g.room !== room) { g = { room, items: [] }; groups.push(g); }
+    g.items.push(q);
+  });
+  return groups.map((g) => `<div class="room-group"><h3>${escapeHtml(g.room)}</h3><ul class="where">${g.items.map((q) => `<li><b>${escapeHtml(q.code)}</b> — ${escapeHtml(q.advice || 'à votre convenance')}</li>`).join('')}</ul></div>`).join('');
+}
 
 const brandHeader = `<div class="kit-brand">${brand.files.logo ? `<img src="../api/brand/file/logo?v=${brand.version}" alt="">` : ''}<b>${escapeHtml(brand.name)}</b></div>`;
 const contact = [brand.site, brand.supportEmail].filter(Boolean).map(escapeHtml).join(' · ');
@@ -42,8 +54,7 @@ $('sheetSetup').innerHTML = `
   </ol>
   <h2>Où poser les QR</h2>
   ${qrSteps.length
-    ? `<p class="lead">Conseils pour déposer chaque QR dans la maison, par référence (écrite sous chaque QR). L'ordre de pose n'a pas d'importance : les équipes les scannent dans l'ordre de leur enquête.</p>
-       <ul class="where">${qrSteps.map((q) => `<li><b>${escapeHtml(q.code)}</b> — ${q.location ? escapeHtml(q.location) : '<i>emplacement libre</i>'}</li>`).join('')}</ul>`
+    ? `<p class="lead">Ce sont des <b>conseils</b> : adaptez-les librement selon la réalité de votre logement (une pièce qui n'existe pas, un autre meuble…). Les QR sont regroupés par pièce ; la pièce est aussi indiquée sur chaque QR pour faciliter la pose. L'ordre de pose n'a pas d'importance : les équipes les scannent dans l'ordre de leur enquête.</p>${whereHtml(qrSteps)}`
     : '<p class="lead"><i>Aucun QR à poser pour ce scénario.</i></p>'}
   <h2>Pour jouer</h2>
   <ol>
@@ -59,7 +70,7 @@ for (let i = 0; i < qrSteps.length; i += PER_PAGE) qrPages.push(qrSteps.slice(i,
 // Chaque QR garde son identité une fois découpé : logo, nom de marque et scénario.
 const cellBrand = `<div class="cell-brand">${brand.files.logo ? `<img src="../api/brand/file/logo?v=${brand.version}" alt="">` : ''}<span>${escapeHtml(brand.name)}</span></div><div class="cell-scn">${escapeHtml(batch.scenarioName)}</div>`;
 const qrCell = (q) => `
-  <div class="qr-cell">${cellBrand}<img src="${qrUrl(q.code)}" alt="QR ${escapeHtml(q.code)}" loading="lazy"><b class="ref">${escapeHtml(q.code)}</b></div>`;
+  <div class="qr-cell">${cellBrand}<img src="${qrUrl(q.code)}" alt="QR ${escapeHtml(q.code)}" loading="lazy"><b class="ref">${escapeHtml(q.code)}</b>${q.room ? `<span class="room">${escapeHtml(q.room)}</span>` : ''}</div>`;
 $('sheetSteps').innerHTML = qrPages.map((page, n) => `
   <section class="sheet a5">
     <div class="a5-head">${brandHeader}<span>${escapeHtml(batch.scenarioName)} · QR d'étapes · page ${n + 1}/${qrPages.length}</span></div>

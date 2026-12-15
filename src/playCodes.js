@@ -333,7 +333,7 @@ function kitFor(playCode) {
   if (!scenario) return { error: 'Scénario introuvable.', status: 404 };
   const settings = snap.settings || sanitizeSettings(parseJson(batch.settings, {}));
   const steps = guideText.qrSteps(scenario, scenarios.getGuide(batch.scenario_code))
-    .map((q) => ({ index: q.index, ref: q.code, name: q.name, location: q.location, qr: q.code }));
+    .map((q) => ({ index: q.index, ref: q.code, name: q.name, location: q.location, room: q.room, advice: q.advice, qr: q.code }));
   return {
     scenarioName: scenario.nameStory || batch.scenario_code,
     validityHours: snap.validityHours ?? batch.validity_hours,
