@@ -33,7 +33,11 @@ app.use('/api/admin', codeAdminRoutes);
 // (même origine). L'ordre compte : /admin doit être vérifié avant la racine.
 // Manifest de l'app joueur généré avec la marque (avant le service statique).
 app.get('/manifest.json', brandRoutes.manifestHandler(path.join(__dirname, '..', 'game')));
-app.use('/admin', express.static(path.join(__dirname, '..', 'public')));
+// no-cache = le navigateur revalide à chaque chargement (ETag) : un déploiement
+// est visible tout de suite sur toutes les pages admin, sans vider le cache.
+app.use('/admin', express.static(path.join(__dirname, '..', 'public'), {
+  setHeaders: (res) => res.setHeader('Cache-Control', 'no-cache')
+}));
 app.use(express.static(path.join(__dirname, '..', 'game')));
 
 // Codes de jeu : expiration des sessions échues (30 s) et archivage des codes
