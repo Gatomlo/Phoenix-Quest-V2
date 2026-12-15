@@ -81,7 +81,7 @@ Joindre : —
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Un bracelet de festival en papier jaune fluo, fermé en anneau avec un adhésif, posé à plat. Au milieu du bracelet, le nom « Rock'stival » est imprimé en gros, en lettres noires de style rock (anguleuses, légèrement irrégulières). Sur le côté, en petit, le prénom « Julian » est écrit à la main au marqueur noir, comme griffonné par le propriétaire. Aucun autre texte. Fond blanc uni.
+Un bracelet de festival en papier jaune fluo, fermé en anneau avec un adhésif, posé à plat. Au milieu du bracelet, le nom « Rock'stival » est imprimé en gros, en lettres noires de style rock (anguleuses, légèrement irrégulières). Le bracelet est légèrement ouvert pour qu'on voie l'intérieur : à l'intérieur, en petit, le prénom « Julian » est écrit à la main au marqueur noir, comme griffonné par le propriétaire. Aucun autre texte. Fond blanc uni.
 ```
 
 ### img91 : Devis du restaurateur
