@@ -54,7 +54,7 @@ $('sheetSetup').innerHTML = `
   </ol>
   <h2>Où poser les QR</h2>
   ${qrSteps.length
-    ? `<p class="lead">Ce sont des <b>conseils</b> : adaptez-les librement selon la réalité de votre logement (une pièce qui n'existe pas, un autre meuble…). Les QR sont regroupés par pièce ; la pièce est aussi indiquée sur chaque QR pour faciliter la pose. <b>Ne fermez rien physiquement à clé</b> : tout se débloque dans l'application. L'ordre de pose n'a pas d'importance : les équipes les scannent dans l'ordre de leur enquête.</p>${whereHtml(qrSteps)}`
+    ? `<p class="lead">Ce sont des <b>conseils</b> : adaptez-les librement selon la réalité de votre logement (une pièce qui n'existe pas, un autre meuble…). Les objets suggérés (cadre photo, peluche, livre…) ne servent qu'à améliorer l'immersion : <b>chaque QR se suffit à lui-même</b> et peut simplement être déposé au bon endroit. Les QR sont regroupés par pièce ; la pièce est aussi indiquée sur chaque QR pour faciliter la pose. <b>Ne fermez rien physiquement à clé</b> : tout se débloque dans l'application. L'ordre de pose n'a pas d'importance : les équipes les scannent dans l'ordre de leur enquête.</p>${whereHtml(qrSteps)}`
     : '<p class="lead"><i>Aucun QR à poser pour ce scénario.</i></p>'}
   <h2>Pour jouer</h2>
   <ol>
