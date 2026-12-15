@@ -7,7 +7,7 @@
 3. Chaque prompt rappelle aussi les 2-3 signes distinctifs du personnage, au cas où la planche serait ignorée.
 4. Collez le bloc **STYLE** en tête de chaque prompt.
 5. Gemini ne respecte pas toujours le ratio : demandez du 3:2, puis recadrez à **1000 × 707 px** (ratio 1,41). Les images « grand format » font 2000 × 1414 px, et la carte 1414 × 2000 px (portrait).
-6. **Texte dans les images** : Gemini fait des fautes. Les images avec énigme (13, 205, 35, 27, 77, 81, map) sont à vérifier de près. Au moindre doute, générez-les sans texte et ajoutez le texte dans Canva avec les chaînes exactes données ci-dessous.
+6. **Texte dans les images** : Gemini fait des fautes. Les images avec énigme (13, 205, 35, 27, 77, 81) sont à vérifier de près. Au moindre doute, générez-les sans texte et ajoutez le texte dans Canva avec les chaînes exactes données ci-dessous.
 7. Les personnages des images 149 à 156 étaient découpés sur fond blanc. Gardez un fond blanc uni.
 
 **STYLE (à coller en tête de chaque prompt)**
@@ -83,7 +83,6 @@
 | `img81` | 81 | Plan de la maison (2000 × 1414) |
 | `img84` | 84 | Smartphone, application de localisation |
 | `img76` (optionnelle, absente chez Hamlet aussi) | 76 | Carnet de Papi |
-| `map` | Carte | Plan des lieux (1414 × 2000) |
 
 ## Prompts
 
@@ -243,7 +242,6 @@ Couleurs exactes : rose #F06292, vert #0c9411, jaune #fafa1e, orange #ff8d0d, bl
 
 **img76 (optionnelle).** [STYLE] Un petit carnet intime à couverture de cuir brun, fermé par un cadenas à code à quatre chiffres (quatre molettes), fond blanc.
 
-**map (1414 × 2000, portrait).** [STYLE] Un « Plan des lieux » vu de dessus, titre manuscrit « Plan des lieux » sur bandeau beige en haut, rose des vents en haut à droite. Plan d'une maison : ligne 1 hall d'entrée, salle à manger, salon ; ligne 2 cuisine, salle de bain avec WC à côté, garage ; ligne 3 chambre de Josette, chambre d'Aude, vestiaire. Une rue devant, en haut (extérieur avant), un jardin derrière, en bas (extérieur arrière). Chaque pièce porte une lettre. Légende en bas à gauche, ordre alphabétique : A vestiaire, B chambre d'Aude, C chambre de Josette, D cuisine, E devant la maison, F derrière la maison, G garage, H hall d'entrée, I salle à manger, J salle de bain, K salon, L toilettes (WC).
 
 
 **img19, carte de la bibliothèque des Romantiques.** [STYLE] Carte d'abonné en carton crème, cœur stylisé, petite photo d'identité de Josette en haut à gauche (conforme à la planche jointe), texte « BIBLIOTHÈQUE DES ROMANTIQUES », « Carte d'abonnée », « Josette », tableau de prêts tamponnés en bleu, dernier tampon sans date de retour. Fond blanc.
