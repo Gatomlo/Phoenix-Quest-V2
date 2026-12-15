@@ -793,13 +793,16 @@ function wireSessionModal() {
     }
   }
 
-  document.getElementById('codeConfirmNo')?.addEventListener('click', () => { confirmBox.hidden = true; });
+  const joinButton = document.getElementById('sessionJoinButton');
+  // La confirmation remplace le bouton principal : un seul choix à la fois.
+  const hideConfirm = () => { confirmBox.hidden = true; if (joinButton) joinButton.hidden = false; };
+  document.getElementById('codeConfirmNo')?.addEventListener('click', hideConfirm);
 
   document.getElementById('sessionJoinButton')?.addEventListener('click', async () => {
     const code = input.value.trim();
     const teamName = document.getElementById('teamNameInput').value.trim();
     errorZone.innerHTML = '';
-    confirmBox.hidden = true;
+    hideConfirm();
     if (!code || !teamName) {
       showError('Indiquez le code de session et le nom de votre équipe.');
       return;
@@ -815,9 +818,10 @@ function wireSessionModal() {
     // on demande donc confirmation avant de l'activer.
     if (info.kind === 'play' && info.status === 'unused') {
       document.getElementById('codeConfirmText').textContent =
-        `Le chrono de « ${info.scenarioName} » démarre maintenant et le code reste valable ${info.validityHours} h. Démarrer ?`;
+        `Tu as ${info.validityHours} h pour terminer « ${info.scenarioName} », à partir de maintenant. Passé ce délai, la partie se ferme toute seule. Commencer maintenant ?`;
       confirmBox.hidden = false;
-      document.getElementById('codeConfirmYes').onclick = () => { confirmBox.hidden = true; doJoin(code, teamName); };
+      if (joinButton) joinButton.hidden = true;
+      document.getElementById('codeConfirmYes').onclick = () => { hideConfirm(); doJoin(code, teamName); };
       return;
     }
     doJoin(code, teamName);
