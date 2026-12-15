@@ -231,7 +231,7 @@
       "closed": false,
       "name": "Julian",
       "media": "img9.png",
-      "description": "Bonjour, je suis Julian, le cousin qui organise toutes les fêtes de famille. Je ne suis pas du tout impliqué dans la disparition d'Hamlet. Par contre, j'ai souvent vu Aude traîner près du coin d'Hamlet. Vous la trouverez <b>derrière la maison</b>, où elle lit à l'abri des regards. Elle a posé un cadenas sur l'accès, mais je connais le code : c'est la date de sa plus belle victoire au concours du meilleur cadeau d'anniversaire de la famille. Vous trouverez sûrement des indices dans <b>sa chambre</b>. Si je peux encore vous être utile, n'hésitez pas à me poser d'autres questions.",
+      "description": "Bonjour, je suis Julian, le cousin qui organise toutes les fêtes de famille. Je ne suis pas du tout impliqué dans la disparition d'Hamlet. Par contre, j'ai souvent vu Aude traîner près du coin d'Hamlet. Vous la trouverez <b>derrière la maison</b>, où elle lit à l'abri des regards. Elle a posé un cadenas sur l'accès, mais je connais le code : c'est la date de sa plus belle victoire au concours du meilleur cadeau. Vous trouverez sûrement des indices dans <b>sa chambre</b>. Si je peux encore vous être utile, n'hésitez pas à me poser d'autres questions.",
       "hint": null,
       "toAdd": [
         71
@@ -693,7 +693,7 @@
       "closed": false,
       "name": "Le journal d'Aude",
       "media": "img35.png",
-      "description": "Il s'agit du journal de Aude. Beaucoup de pages ne sont plus lisibles à cause des taches de café et d'eau. On y devine tout de même le jour et l'année de sa plus belle victoire au concours du meilleur cadeau d'anniversaire de la famille.",
+      "description": "Il s'agit du journal de Aude. Beaucoup de pages ne sont plus lisibles à cause des taches de café et d'eau. On y devine tout de même le jour et l'année de sa plus belle victoire au concours du meilleur cadeau.",
       "hint": "Cela semble avoir été un moment important pour Aude. Dommage que le mois ne soit pas lisible. Si seulement vous saviez quand tombe l'anniversaire de la personne fêtée ?",
       "toAdd": [],
       "toRemove": [],
