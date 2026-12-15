@@ -11,7 +11,7 @@
   "itemIcon": null,
   "qrCodeReader": true,
   "mediaRules": "rules1.png|rules2.png|rules3.png|rules4.png|rules5.png",
-  "rules": "Quand vous êtes prêt, touchez <b>Lieux</b> en bas de l'écran et choisissez <b>Le hall d'entrée</b> pour démarrer la partie : le chrono se lance. Vous pouvez relire ces règles à tout moment avec le menu <b>⋯</b>, puis « Règles du jeu ».",
+  "rules": "Touchez <b>Lieux</b> en bas de l'écran, puis <b>Le hall d'entrée</b> pour démarrer. Règles à relire à tout moment : menu <b>⋯</b>, « Règles du jeu ».",
   "hints": true,
   "hintsCount": true,
   "hintsLimit": null,
