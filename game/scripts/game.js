@@ -747,7 +747,9 @@ function refreshValidity() {
     const ms = new Date(expiresAt).getTime() - Date.now();
     if (ms <= 0) { el.textContent = 'Code expiré'; el.classList.add('warn'); el.hidden = false; return; }
     const m = Math.floor(ms / 60000);
-    el.textContent = `Code valable encore ${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')}`;
+    const left = `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')}`;
+    el.innerHTML = `Valable<br>${left}`;
+    el.title = `Code valable encore ${left}`;
     el.classList.toggle('warn', ms < 3600000);
     el.hidden = false;
   };
