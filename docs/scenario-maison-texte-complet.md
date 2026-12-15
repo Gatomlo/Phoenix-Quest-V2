@@ -197,7 +197,7 @@ Je sais que les apparences sont contre moi, mais je vous assure que je ne suis p
 *Indice : Il a l'air sincère. Si vous alliez en parler avec Josette ?*
 
 **45 · Le manteau de Josette** (location)
-C'est le manteau de Josette, accroché au vestiaire. Dans son grand sac, il y a une collection de livres.
+C'est le manteau de Josette, accroché au vestiaire. Une photo dépasse de la poche et, dans son portefeuille, on trouve une carte de bibliothèque.
 
 **19 · Une collection de livres** (object)
 Il s'agit d'une pile de romans d'amour empruntés à la bibliothèque municipale. Il en manque un, cela doit être celui qui traînait dans le coin d'Hamlet. Vous devriez interroger Josette à propos de ces livres.
