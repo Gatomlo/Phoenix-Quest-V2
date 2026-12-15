@@ -61,7 +61,8 @@ export function showMediaImage(step, onPage) {
   const count = box.querySelector('.pager-count');
   // Image en portrait (ex. règles) : les flèches se rangent à côté du titre, toujours visibles.
   const markTall = () => {
-    if (img.naturalHeight <= img.naturalWidth || count.parentElement.classList.contains('pager-ctl')) return;
+    // L'image a pu être remplacée (autre étape) avant la fin de son chargement : ne rien ajouter au nouveau titre.
+    if (!img.isConnected || img.naturalHeight <= img.naturalWidth || count.parentElement.classList.contains('pager-ctl')) return;
     const ctl = document.createElement('span');
     ctl.className = 'pager-ctl';
     ctl.append(prev, count, next);
