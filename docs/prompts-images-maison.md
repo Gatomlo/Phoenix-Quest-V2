@@ -200,7 +200,7 @@ Chaque personnage doit rester parfaitement reconnaissable (visage, coiffure, vê
 
 **img149, le petit neveu policier et les six avis (zones cliquables).** [STYLE] Fond blanc. À gauche, le petit neveu (casquette de police trop grande, badge doré en carton, bras croisés, très sérieux) devant une pile de coussins. À droite, six avis de recherche dessinés aux crayons de couleur, en grille de 3 colonnes × 2 lignes, occupant environ : colonnes à 37-52 %, 56-71 % et 74-90 % de la largeur, rangées à 6-34 % et 48-76 % de la hauteur. Titre de chaque avis : « RECHERCHÉ ». Bustes au crayon : ligne 1 Aude, Josette, Julian ; ligne 2 Gérard, Jack, Mika. Prénom écrit sous chaque buste. Personnages conformes à la planche jointe.
 
-**img150 à img155.** Même image que img149, mais un seul avis de recherche est visible, agrandi, à droite : 150 Aude, 151 Josette, 152 Julian, 153 Gérard, 154 Jack, 155 Mika. Le plus simple est de retirer les autres avis de img149 dans un éditeur.
+**img150 à img155.** Même image que img149, mais un seul avis de recherche est visible, agrandi, à droite : 150 Aude, 151 Josette, 152 Julian, 153 Gérard, 154 Jack, 155 Mika. Les portraits sont dessinés par le petit neveu : dessin d'enfant naïf aux crayons de couleur, titre et prénom en capitales d'enfant (seule exception au style adulte). Le plus simple est de retirer les autres avis de img149 dans un éditeur.
 
 **img156.** [STYLE] Fond blanc. À gauche, le petit neveu devant sa pile de coussins. À droite, quatre objets bien séparés : une clé de voiture avec télécommande (en haut au centre), un agenda à couverture rouge (en haut à droite), un plan de maison plié (en bas au centre), un smartphone (en bas à droite).
 

@@ -443,7 +443,7 @@ Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Même image que l'image jointe img149, mais un seul avis de recherche est visible, agrandi, à droite (les cinq autres sont supprimés). Faire six versions : 150 = Aude, 151 = Josette, 152 = Julian, 153 = Gérard, 154 = Jack, 155 = Mika. Fond blanc uni.
+Même image que l'image jointe img149, mais un seul avis de recherche est visible, agrandi, à droite (les cinq autres sont supprimés). Les portraits sont dessinés par le petit neveu : dessin d'enfant naïf aux crayons de couleur et feutres, traits maladroits mais reconnaissables, titre et prénom en capitales d'enfant irrégulières (seule exception au « aucun aspect enfantin » ; le reste de l'image garde le style semi-réaliste). Faire six versions : 150 = Aude, 151 = Josette, 152 = Julian, 153 = Gérard, 154 = Jack, 155 = Mika. Fond blanc uni.
 ```
 
 ### img156 : Petit neveu et les quatre objets
