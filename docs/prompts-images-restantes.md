@@ -2,16 +2,7 @@
 
 Seules figurent les images à faire ou à refaire. Chaque prompt est autonome (style collé). Joindre les images indiquées sur la ligne « Joindre ».
 
-À faire : `map`, `img91`, `img72b`. À refaire (corrections de texte) : `img27`, `img35`.
-
-### map : Plan des lieux (1414 × 2000)
-Joindre : —
-
-```
-Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
-Format portrait 5:7 (à recadrer ensuite en 1414 × 2000 px).
-Un « Plan des lieux » vu de dessus, titre manuscrit « Plan des lieux » sur un bandeau beige en haut, rose des vents en haut à droite. Plan d'une maison : ligne 1 hall d'entrée, salle à manger, salon ; ligne 2 cuisine, salle de bain avec les toilettes (WC) à côté, garage ; ligne 3 chambre de Josette, chambre d'Aude, vestiaire. Une rue devant, en haut (extérieur avant) ; un jardin derrière, en bas (extérieur arrière). Chaque pièce porte une lettre. Légende en bas à gauche, dans l'ordre alphabétique : A vestiaire, B chambre d'Aude, C chambre de Josette, D cuisine, E devant la maison, F derrière la maison, G garage, H hall d'entrée, I salle à manger, J salle de bain, K salon, L toilettes (WC).
-```
+À faire : `img91`, `img72b`. À refaire (corrections de texte) : `img27`, `img35`.
 
 ### img91 : Photo d'Hamlet tout neuf avec la famille d'il y a trente ans
 Joindre : planche P0 + img99 (Hamlet)
