@@ -30,10 +30,10 @@
 - 9 · Julian Immator (person) — Julian donne l'indice du code (date) et ouvre 71. Lui associer le bracelet (48) pour 56.
 - 56 · Julian Immator (person) [facult.] — Julian sincère : piste suivante.
 - 71 · La chambre d'Aude (location) — Cadenas « avec objet » : associer le trousseau (12).
-- 83 · La chambre d'Aude (location) — Chambre d'Aude : calendrier des fêtes de famille (27) et journal d'Aude (35).
-- 27 · Un calendrier des fêtes de famille (object) — Indice du mois.
+- 83 · La chambre d'Aude (location) — Chambre d'Aude : calendrier des anniversaires (27) et journal d'Aude (35).
+- 27 · Un calendrier des anniversaires (object) — Indice du mois.
 - 35 · Le journal d'Aude (object) — Indice du jour et de l'année.
-- 8 · Derrière la maison (location) — Derrière la maison (accès verrouillé) : CADENAS DATE : 04/04/2019 (format mm/jj/aaaa). Le journal (35) donne le jour (04) et l'année (2019) du premier événement d'Aude avec la famille (chasse aux œufs de Pâques) ; le calendrier (27) place la chasse aux œufs en avril.
+- 8 · Derrière la maison (location) — Derrière la maison (accès verrouillé) : CADENAS DATE : 04/04/2019 (format mm/jj/aaaa). Le journal (35) donne le jour (04) et l'année (2019) du premier événement d'Aude avec la famille (concours du meilleur cadeau pour l'anniversaire de Gérard) ; le calendrier des anniversaires (27) place la chasse aux œufs en avril.
 - 79 · Derrière la maison (location) — Derrière la maison : Débloque Aude (80).
 - 80 · Aude Hergine (person) — Aude donne l'affiche du spectacle (14) et renvoie vers Gérard.
 - 14 · Affiche du spectacle (object) — À montrer à Gérard (21).
