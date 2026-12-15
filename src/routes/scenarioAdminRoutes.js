@@ -7,6 +7,7 @@ const QRCode = require('qrcode');
 const auth = require('../auth');
 const scenarios = require('../scenarios');
 const guideText = require('../guideText');
+const qrStyle = require('../qrStyle');
 const { exportScenarioZip, importScenarioZip } = require('../scenarioPackage');
 
 const router = express.Router();
@@ -145,7 +146,9 @@ router.get('/scenario-editor/qrcode', async (req, res) => {
   const text = typeof req.query.text === 'string' ? req.query.text.trim() : '';
   if (!text) return res.status(400).json({ error: 'Paramètre text requis' });
   try {
-    const buffer = await QRCode.toBuffer(text, { type: 'png', width: 400, margin: 2 });
+    // style=brand : couleurs de la marque, haute définition (kit imprimable).
+    const branded = req.query.style === 'brand';
+    const buffer = await QRCode.toBuffer(text, qrStyle.qrOptions({ branded, width: branded ? 700 : 400 }));
     res.set('Content-Type', 'image/png');
     res.send(buffer);
   } catch (err) {

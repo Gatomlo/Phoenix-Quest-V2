@@ -23,7 +23,7 @@
 </div>
 <main class="kit-main">
   <section class="sheet" id="sheetSetup" hidden></section>
-  <section class="sheet" id="sheetSteps" hidden></section>
+  <div class="sheets" id="sheetSteps" hidden></div>
 </main>
 <script>
 (function () {
@@ -46,16 +46,20 @@
       '<li>Prévoyez un smartphone avec connexion internet par équipe.</li>' +
       '<li>Posez tous les QR avant de lancer le jeu : le temps démarre dès que le code est saisi dans le jeu.</li></ol>' +
       '<h2>Où poser les QR</h2>' +
-      (n ? '<ol>' + kit.steps.map(function (q) { return '<li><b>Étape ' + q.index + ' — ' + esc(q.name) + '</b> : ' + (q.location ? esc(q.location) : '<i>emplacement libre (à votre convenance)</i>') + '</li>'; }).join('') + '</ol>' : '<p class="lead"><i>Aucun QR à poser pour ce scénario.</i></p>') +
+      (n ? '<p class="lead">Emplacement libre sauf mention contraire.</p><ol class="where">' + kit.steps.map(function (q) { return '<li><b>Étape ' + q.index + ' — ' + esc(q.name) + '</b>' + (q.location ? ' : ' + esc(q.location) : '') + '</li>'; }).join('') + '</ol>' : '<p class="lead"><i>Aucun QR à poser pour ce scénario.</i></p>') +
       '<h2>Pour jouer</h2><ol>' +
       '<li>Ouvrez <b>' + esc((brand && brand.site) || gameRoot) + '</b> sur le téléphone et saisissez le code <b>' + esc(code) + '</b>.</li>' +
       '<li>Choisissez un nom d\'équipe et suivez les instructions à l\'écran.</li></ol>' +
       '<p class="foot">' + (contact ? 'Un problème ? ' + contact : '') + '</p>';
-    $('sheetSteps').innerHTML = head + '<h1>QR d\'étapes</h1>' +
-      '<p class="lead">À découper et à poser aux emplacements indiqués dans la fiche de mise en place.</p>' +
-      '<div class="qr-grid">' + kit.steps.map(function (q) {
-        return '<div class="qr-cell"><img src="api/kit/qr?code=' + encodeURIComponent(code) + '&n=' + q.index + '" alt="QR étape ' + q.index + '"><b>Étape ' + q.index + '</b><small>' + esc(q.name) + '</small>' + (q.location ? '<small>' + esc(q.location) + '</small>' : '') + '</div>';
-      }).join('') + '</div>';
+    var cell = '<div class="cell-brand">' + (logo ? '<img src="' + logo + '" alt="">' : '') + '<span>' + esc(brand ? brand.name : '') + '</span></div><div class="cell-scn">' + esc(kit.scenarioName) + '</div>';
+    var pages = [];
+    for (var i = 0; i < kit.steps.length; i += 4) pages.push(kit.steps.slice(i, i + 4));
+    $('sheetSteps').innerHTML = pages.map(function (page, n) {
+      return '<section class="sheet a5"><div class="a5-head">' + head + '<span>' + esc(kit.scenarioName) + ' · QR d\'étapes ' + (n + 1) + '/' + pages.length + '</span></div><div class="qr4">' +
+        page.map(function (q) {
+          return '<div class="qr-cell">' + cell + '<img src="api/kit/qr?code=' + encodeURIComponent(code) + '&n=' + q.index + '" alt="QR étape ' + q.index + '" loading="lazy"><b>Étape ' + q.index + '</b><small>' + esc(q.name) + '</small>' + (q.location ? '<small>' + esc(q.location) + '</small>' : '') + '</div>';
+        }).join('') + '</div></section>';
+    }).join('') || '<section class="sheet a5"><p class="lead"><i>Aucun QR à imprimer pour ce scénario.</i></p></section>';
     $('ask').hidden = true;
     ['printButton', 'optSetupLabel', 'optStepsLabel'].forEach(function (id) { $(id).hidden = false; });
     apply();

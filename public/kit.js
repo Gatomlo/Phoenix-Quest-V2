@@ -7,7 +7,7 @@ const batchId = new URLSearchParams(location.search).get('batch');
 if (!batchId) location.href = 'codes.html';
 $('backLink').href = `codes.html#lot-${batchId}`;
 
-const qrUrl = (text) => `../api/admin/scenario-editor/qrcode?text=${encodeURIComponent(text)}`;
+const qrUrl = (text) => `../api/admin/scenario-editor/qrcode?style=brand&text=${encodeURIComponent(text)}`;
 // Racine du jeu (là où l'app joueur est servie), déduite de l'adresse de cette
 // page : fonctionne aussi quand l'app est montée sous un préfixe.
 const gameRoot = new URL('../', location.href).href;
@@ -42,7 +42,7 @@ $('sheetSetup').innerHTML = `
   </ol>
   <h2>Où poser les QR</h2>
   ${qrSteps.length
-    ? `<ol>${qrSteps.map((q) => `<li><b>Étape ${q.index} — ${escapeHtml(q.name)}</b> : ${q.location ? escapeHtml(q.location) : '<i>emplacement libre (à votre convenance)</i>'}</li>`).join('')}</ol>`
+    ? `<p class="lead">Emplacement libre sauf mention contraire.</p><ol class="where">${qrSteps.map((q) => `<li><b>Étape ${q.index} — ${escapeHtml(q.name)}</b>${q.location ? ` : ${escapeHtml(q.location)}` : ''}</li>`).join('')}</ol>`
     : '<p class="lead"><i>Aucune étape avec QR dans le guide de résolution de ce scénario : complétez-le dans « Scénarios ».</i></p>'}
   <h2>Pour jouer</h2>
   <ol>
@@ -51,12 +51,19 @@ $('sheetSetup').innerHTML = `
   </ol>
   <p class="foot">${contact ? `Un problème ? ${contact}` : ''}</p>`;
 
-$('sheetSteps').innerHTML = `
-  ${brandHeader}
-  <h1>QR d'étapes</h1>
-  <p class="lead">À découper et à poser aux emplacements indiqués dans la fiche de mise en place.</p>
-  <div class="qr-grid">${qrSteps.map((q) => `
-    <div class="qr-cell"><img src="${qrUrl(q.code)}" alt="QR étape ${q.index}"><b>Étape ${q.index}</b><small>${escapeHtml(q.name)}</small>${q.location ? `<small>${escapeHtml(q.location)}</small>` : ''}</div>`).join('')}</div>`;
+// QR d'étapes : 4 par page A5 (2 × 2), aux couleurs de la marque, à découper.
+const PER_PAGE = 4;
+const qrPages = [];
+for (let i = 0; i < qrSteps.length; i += PER_PAGE) qrPages.push(qrSteps.slice(i, i + PER_PAGE));
+// Chaque QR garde son identité une fois découpé : logo, nom de marque et scénario.
+const cellBrand = `<div class="cell-brand">${brand.files.logo ? `<img src="../api/brand/file/logo?v=${brand.version}" alt="">` : ''}<span>${escapeHtml(brand.name)}</span></div><div class="cell-scn">${escapeHtml(batch.scenarioName)}</div>`;
+const qrCell = (q) => `
+  <div class="qr-cell">${cellBrand}<img src="${qrUrl(q.code)}" alt="QR étape ${q.index}" loading="lazy"><b>Étape ${q.index}</b><small>${escapeHtml(q.name)}</small>${q.location ? `<small>${escapeHtml(q.location)}</small>` : ''}</div>`;
+$('sheetSteps').innerHTML = qrPages.map((page, n) => `
+  <section class="sheet a5">
+    <div class="a5-head">${brandHeader}<span>${escapeHtml(batch.scenarioName)} · QR d'étapes ${n + 1}/${qrPages.length}</span></div>
+    <div class="qr4">${page.map(qrCell).join('')}</div>
+  </section>`).join('') || '<section class="sheet a5"><p class="lead"><i>Aucun QR à imprimer pour ce scénario.</i></p></section>';
 
 function renderCards() {
   const includeUsed = $('optUsed').checked;

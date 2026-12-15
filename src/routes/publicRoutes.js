@@ -1,5 +1,6 @@
 const express = require('express');
 const QRCode = require('qrcode');
+const qrStyle = require('../qrStyle');
 const db = require('../db');
 const { generateTeamToken } = require('../codes');
 const { computeScore } = require('../scoring');
@@ -226,7 +227,7 @@ router.get('/kit/qr', codeLimiter, async (req, res) => {
   const step = kit.steps.find((s) => s.index === Number(req.query.n));
   if (!step) return res.status(404).json({ error: 'Étape introuvable.' });
   try {
-    const buffer = await QRCode.toBuffer(step.qr, { type: 'png', width: 400, margin: 2 });
+    const buffer = await QRCode.toBuffer(step.qr, qrStyle.qrOptions({ branded: true, width: 700 }));
     res.set('Content-Type', 'image/png');
     res.set('Cache-Control', 'private, max-age=3600');
     res.send(buffer);

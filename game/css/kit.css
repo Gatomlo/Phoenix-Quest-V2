@@ -18,25 +18,46 @@ body.kit-page { background: #f1e8d9; margin: 0; }
 .sheet .kit-brand b { font-family: var(--brand-font-display, 'Amatic SC', cursive); font-size: 1.4rem; }
 .sheet .foot { margin-top: 1.4rem; font-size: .82rem; color: #6b5a48; }
 
-.qr-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6mm; margin-top: .6rem; }
-.qr-cell { border: 1.5px dashed #999; border-radius: 3mm; padding: 4mm; text-align: center; break-inside: avoid; }
-.qr-cell img { width: 100%; max-width: 44mm; height: auto; }
-.qr-cell b { display: block; font-size: .95rem; margin-top: .2rem; }
-.qr-cell small { display: block; color: #6b5a48; font-size: .72rem; }
 
+
+
+/* QR d'étapes : 4 par page A5 (2 × 2), aux couleurs de la marque. */
+.sheets[hidden] { display: none; }
+.sheet.a5 { width: 148mm; min-height: 210mm; padding: 8mm; box-sizing: border-box; page: qr; display: flex; flex-direction: column; }
+.a5-head { display: flex; align-items: center; justify-content: space-between; gap: 4mm; height: 11mm; margin-bottom: 3mm; font-size: .72rem; color: #6b5a48; }
+.a5-head .kit-brand { margin: 0; }
+.a5-head .kit-brand img { height: 9mm; }
+.a5-head .kit-brand b { font-size: 1.1rem; }
+.qr4 { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 5mm; flex: 1; min-height: 170mm; }
+.sheet.a5 .qr-cell { display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1.5px dashed #999; border-top: 2.2mm solid var(--brand-primary, #c2410c); border-radius: 3mm; padding: 3mm; break-inside: avoid; overflow: hidden; }
+.sheet.a5 .qr-cell img { width: 100%; max-width: 52mm; aspect-ratio: 1; height: auto; }
+.sheet.a5 .qr-cell b { font-family: var(--brand-font-display, "Amatic SC", cursive); font-size: 1.5rem; line-height: 1; margin-top: 1mm; color: #2a1d15; }
+.sheet.a5 .qr-cell small { font-size: .7rem; line-height: 1.2; }
+
+/* Liste « Où poser les QR » : deux colonnes, numéros jamais coupés. */
+.sheet ol, .sheet ul { padding-left: 2rem; }
+.sheet ol.where { columns: 2; column-gap: 8mm; }
+.sheet ol.where li { break-inside: avoid; font-size: .85rem; margin: .15rem 0; }
+
+/* Marque et scénario sur chaque QR (une fois découpé, il reste identifiable). */
+.sheet.a5 .cell-brand { display: flex; align-items: center; justify-content: center; gap: 2mm; margin-bottom: .5mm; }
+.sheet.a5 .cell-brand img { aspect-ratio: auto; height: 6mm; width: auto; max-width: 22mm; object-fit: contain; }
+.sheet.a5 .cell-brand span { font-family: var(--brand-font-display, "Amatic SC", cursive); font-size: 1.15rem; line-height: 1; color: #2a1d15; }
+.sheet.a5 .cell-scn { font-size: .66rem; font-weight: 600; color: var(--brand-primary, #c2410c); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 1.5mm; text-align: center; }
+.sheet.a5 .qr-cell img.cell-qr, .sheet.a5 .qr-cell > img { width: 100%; max-width: 46mm; }
 
 @media print {
-  @page { size: A4; margin: 0; }
-  body.kit-page { background: #fff; }
+  @page { size: A4; margin: 12mm; }
+  @page qr { size: A5; margin: 6mm; }
   .no-print { display: none !important; }
+  html, body, body.kit-page { background: #fff !important; margin: 0; }
   .kit-main { padding: 0; }
-  .sheet { width: auto; max-width: none; margin: 0; box-shadow: none; page-break-after: always; min-height: 0; padding: 14mm; }
-  .sheet:last-child { page-break-after: auto; }
+  .sheet { width: auto; max-width: none; min-height: 0; margin: 0; padding: 0; box-shadow: none; break-after: page; page-break-after: always; }
+  .sheet:last-child, .sheets:last-child > .sheet:last-child { break-after: auto; page-break-after: auto; }
+  .sheet.a5 { width: auto; min-height: 0; height: 190mm; padding: 0; break-after: page; overflow: hidden; }
+  .sheet.a5 .qr4 { min-height: 0; height: 168mm; flex: none; }
+  .sheet.a5 .qr-cell > img { max-width: 44mm; }
+  .sheet > :first-child { margin-top: 0; }
+  .qr-cell, .gcard, .sheet li { break-inside: avoid; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
-
-.kit-error { max-width: 520px; margin: 3rem auto; padding: 1rem; text-align: center; color: #b91c1c; }
-.kit-ask { max-width: 520px; margin: 3rem auto; padding: 0 1rem; }
-.kit-ask form { display: flex; gap: .5rem; }
-.kit-ask input { flex: 1; padding: .6rem; border-radius: 10px; border: 1px solid #b8a78f; text-transform: uppercase; }
-.kit-ask button, .kit-toolbar button, .kit-toolbar a { padding: .6rem 1rem; border-radius: 10px; border: 0; background: var(--brand-primary, #c2410c); color: #fff; font-weight: 600; text-decoration: none; cursor: pointer; }
-.kit-toolbar a { background: transparent; border: 1px solid rgba(241,228,200,.3); color: #f1e4c8; }
