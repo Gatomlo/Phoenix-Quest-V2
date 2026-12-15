@@ -1,0 +1,42 @@
+/* Kit imprimable : fiche de mise en place, QR d'étapes, cartes-code. */
+body.kit-page { background: #f1e8d9; margin: 0; }
+.kit-toolbar { position: sticky; top: 0; z-index: 20; display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; padding: .6rem 1rem; background: var(--brand-cuir, #2a1d15); color: #f1e4c8; }
+.kit-toolbar .btn-ghost { color: #f1e4c8; border-color: rgba(241, 228, 200, .3); }
+.kit-toolbar label { color: #f1e4c8; font-size: .85rem; }
+.kit-toolbar .muted { color: #bfa98f; }
+.kit-main { padding: 1rem; }
+
+.sheet { background: #fff; color: #2a1d15; width: 210mm; max-width: 100%; min-height: 120mm; margin: 0 auto 1rem; padding: 14mm; box-shadow: 0 2px 12px rgba(0, 0, 0, .2); font-family: var(--brand-font-text, Figtree, system-ui, sans-serif); }
+.sheet[hidden] { display: none; }
+.sheet h1 { font-size: 2.4rem; color: #2a1d15; margin: 0 0 .2rem; }
+.sheet h2 { font-family: var(--brand-font-text, Figtree, system-ui, sans-serif); font-size: 1rem; font-weight: 700; color: var(--brand-primary, #c2410c); margin: 1.2rem 0 .3rem; }
+.sheet ol, .sheet ul { padding-left: 1.2rem; margin: .3rem 0; }
+.sheet li { margin: .3rem 0; font-size: .92rem; }
+.sheet .lead { font-size: .92rem; color: #4a3b2e; }
+.sheet .kit-brand { display: flex; align-items: center; gap: .6rem; margin-bottom: .8rem; }
+.sheet .kit-brand img { height: 34px; max-width: 140px; object-fit: contain; }
+.sheet .kit-brand b { font-family: var(--brand-font-display, 'Amatic SC', cursive); font-size: 1.4rem; }
+.sheet .foot { margin-top: 1.4rem; font-size: .82rem; color: #6b5a48; }
+
+.qr-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6mm; margin-top: .6rem; }
+.qr-cell { border: 1.5px dashed #999; border-radius: 3mm; padding: 4mm; text-align: center; break-inside: avoid; }
+.qr-cell img { width: 100%; max-width: 44mm; height: auto; }
+.qr-cell b { display: block; font-size: .95rem; margin-top: .2rem; }
+.qr-cell small { display: block; color: #6b5a48; font-size: .72rem; }
+
+
+@media print {
+  @page { size: A4; margin: 0; }
+  body.kit-page { background: #fff; }
+  .no-print { display: none !important; }
+  .kit-main { padding: 0; }
+  .sheet { width: auto; max-width: none; margin: 0; box-shadow: none; page-break-after: always; min-height: 0; padding: 14mm; }
+  .sheet:last-child { page-break-after: auto; }
+}
+
+.kit-error { max-width: 520px; margin: 3rem auto; padding: 1rem; text-align: center; color: #b91c1c; }
+.kit-ask { max-width: 520px; margin: 3rem auto; padding: 0 1rem; }
+.kit-ask form { display: flex; gap: .5rem; }
+.kit-ask input { flex: 1; padding: .6rem; border-radius: 10px; border: 1px solid #b8a78f; text-transform: uppercase; }
+.kit-ask button, .kit-toolbar button, .kit-toolbar a { padding: .6rem 1rem; border-radius: 10px; border: 0; background: var(--brand-primary, #c2410c); color: #fff; font-weight: 600; text-decoration: none; cursor: pointer; }
+.kit-toolbar a { background: transparent; border: 1px solid rgba(241,228,200,.3); color: #f1e4c8; }

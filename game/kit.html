@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit à imprimer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/kit.css">
+<script src="scripts/brand.js"></script>
+</head>
+<body class="kit-page">
+<header class="kit-toolbar no-print">
+  <a href="./">‹ Retour au jeu</a>
+  <button type="button" id="printButton" hidden>🖨 Imprimer / Enregistrer en PDF</button>
+  <label id="optSetupLabel" hidden><input type="checkbox" id="optSetup" checked style="width:auto"> Fiche de mise en place</label>
+  <label id="optStepsLabel" hidden><input type="checkbox" id="optSteps" checked style="width:auto"> QR d'étapes</label>
+</header>
+<div class="kit-ask no-print" id="ask">
+  <h1 style="font-family:var(--brand-font-display,'Amatic SC',cursive)">Kit à imprimer</h1>
+  <p>Entrez votre code de jeu pour obtenir la fiche de mise en place et les QR à poser.</p>
+  <form id="f"><input id="code" placeholder="Code de jeu" autocomplete="off" maxlength="24"><button>Afficher</button></form>
+  <p id="msg" style="color:#b91c1c"></p>
+</div>
+<main class="kit-main">
+  <section class="sheet" id="sheetSetup" hidden></section>
+  <section class="sheet" id="sheetSteps" hidden></section>
+</main>
+<script>
+(function () {
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var $ = function (id) { return document.getElementById(id); };
+  var validity = function (h) { return h >= 48 && h % 24 === 0 ? (h / 24) + ' jours' : h + ' heures'; };
+  var gameRoot = new URL('./', location.href).href;
+
+  function render(code, kit, brand) {
+    var logo = brand && brand.files && brand.files.logo ? 'api/brand/file/logo?v=' + brand.version : '';
+    var head = '<div class="kit-brand">' + (logo ? '<img src="' + logo + '" alt="">' : '') + '<b>' + esc(brand ? brand.name : '') + '</b></div>';
+    var contact = brand ? [brand.site, brand.supportEmail].filter(Boolean).map(esc).join(' · ') : '';
+    var timerText = !kit.timer ? 'sans chrono' : kit.timerType === 'countdown' ? 'compte à rebours de ' + kit.timerMinutes + ' min' : 'chronomètre libre';
+    var n = kit.steps.length;
+    $('sheetSetup').innerHTML = head +
+      '<h1>' + esc(kit.scenarioName) + ' — Guide de mise en place</h1>' +
+      '<p class="lead">Temps de jeu : ' + esc(timerText) + ' · code valable <b>' + validity(kit.validityHours) + '</b> à partir de la première connexion · ' + kit.maxTeams + ' équipe' + (kit.maxTeams > 1 ? 's' : '') + ' par code · ' + n + ' QR à poser</p>' +
+      '<h2>Avant de commencer</h2><ol>' +
+      '<li>Imprimez la page « QR d\'étapes » et découpez les QR.</li>' +
+      '<li>Prévoyez un smartphone avec connexion internet par équipe.</li>' +
+      '<li>Posez tous les QR avant de lancer le jeu : le temps démarre dès que le code est saisi dans le jeu.</li></ol>' +
+      '<h2>Où poser les QR</h2>' +
+      (n ? '<ol>' + kit.steps.map(function (q) { return '<li><b>Étape ' + q.index + ' — ' + esc(q.name) + '</b> : ' + (q.location ? esc(q.location) : '<i>emplacement libre (à votre convenance)</i>') + '</li>'; }).join('') + '</ol>' : '<p class="lead"><i>Aucun QR à poser pour ce scénario.</i></p>') +
+      '<h2>Pour jouer</h2><ol>' +
+      '<li>Ouvrez <b>' + esc((brand && brand.site) || gameRoot) + '</b> sur le téléphone et saisissez le code <b>' + esc(code) + '</b>.</li>' +
+      '<li>Choisissez un nom d\'équipe et suivez les instructions à l\'écran.</li></ol>' +
+      '<p class="foot">' + (contact ? 'Un problème ? ' + contact : '') + '</p>';
+    $('sheetSteps').innerHTML = head + '<h1>QR d\'étapes</h1>' +
+      '<p class="lead">À découper et à poser aux emplacements indiqués dans la fiche de mise en place.</p>' +
+      '<div class="qr-grid">' + kit.steps.map(function (q) {
+        return '<div class="qr-cell"><img src="api/kit/qr?code=' + encodeURIComponent(code) + '&n=' + q.index + '" alt="QR étape ' + q.index + '"><b>Étape ' + q.index + '</b><small>' + esc(q.name) + '</small>' + (q.location ? '<small>' + esc(q.location) + '</small>' : '') + '</div>';
+      }).join('') + '</div>';
+    $('ask').hidden = true;
+    ['printButton', 'optSetupLabel', 'optStepsLabel'].forEach(function (id) { $(id).hidden = false; });
+    apply();
+  }
+  function apply() { $('sheetSetup').hidden = !$('optSetup').checked; $('sheetSteps').hidden = !$('optSteps').checked; }
+
+  async function load(code) {
+    $('msg').textContent = '';
+    var r = await fetch('api/kit?code=' + encodeURIComponent(code));
+    var d = await r.json().catch(function () { return {}; });
+    if (!r.ok) { $('msg').textContent = d.error || 'Kit indisponible.'; return; }
+    var brand = null;
+    try { brand = await (await fetch('api/brand')).json(); } catch (e) { /* marque par défaut */ }
+    render(code, d, brand);
+  }
+  $('optSetup').addEventListener('change', apply);
+  $('optSteps').addEventListener('change', apply);
+  $('printButton').addEventListener('click', function () { window.print(); });
+  var input = $('code');
+  var c = new URL(location.href).searchParams.get('code') || '';
+  input.value = c.toUpperCase();
+  $('f').addEventListener('submit', function (e) { e.preventDefault(); if (input.value.trim()) load(input.value.trim().toUpperCase()); });
+  if (c) load(c.toUpperCase());
+})();
+</script>
+</body>
+</html>

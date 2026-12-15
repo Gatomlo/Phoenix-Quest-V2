@@ -1,4 +1,5 @@
 const express = require('express');
+const QRCode = require('qrcode');
 const db = require('../db');
 const { generateTeamToken } = require('../codes');
 const { computeScore } = require('../scoring');
@@ -196,6 +197,42 @@ router.get('/guide', codeLimiter, (req, res) => {
   const guide = playCodes.guideFor(pc);
   if (guide.error) return res.status(guide.status).json({ error: guide.error });
   res.json(guide);
+});
+
+// Kit imprimable de l'acheteur (fiche de mise en place + QR d'étapes), sans les
+// solutions. Les images QR passent par /kit/qr, qui ne génère QUE les QR des
+// étapes du scénario du code (pas un générateur de QR ouvert).
+function kitAccess(req, res) {
+  const code = String(req.query.code || '').trim().toUpperCase();
+  if (!code) { res.status(400).json({ error: 'Code requis' }); return null; }
+  playCodes.expireDue();
+  const pc = playCodes.playCodeByCode(code);
+  if (!pc) { res.status(404).json({ error: 'Code inconnu.' }); return null; }
+  const kit = playCodes.kitFor(pc);
+  if (kit.error) { res.status(kit.status).json({ error: kit.error }); return null; }
+  return kit;
+}
+
+router.get('/kit', codeLimiter, (req, res) => {
+  const kit = kitAccess(req, res);
+  if (!kit) return;
+  // Le texte encodé dans chaque QR n'est pas renvoyé : seulement les métadonnées.
+  res.json({ ...kit, steps: kit.steps.map(({ qr, ...rest }) => rest) });
+});
+
+router.get('/kit/qr', codeLimiter, async (req, res) => {
+  const kit = kitAccess(req, res);
+  if (!kit) return;
+  const step = kit.steps.find((s) => s.index === Number(req.query.n));
+  if (!step) return res.status(404).json({ error: 'Étape introuvable.' });
+  try {
+    const buffer = await QRCode.toBuffer(step.qr, { type: 'png', width: 400, margin: 2 });
+    res.set('Content-Type', 'image/png');
+    res.set('Cache-Control', 'private, max-age=3600');
+    res.send(buffer);
+  } catch (err) {
+    res.status(500).json({ error: 'QR indisponible.' });
+  }
 });
 
 // Reprendre une équipe existante à partir de son jeton (transfert vers un

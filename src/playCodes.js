@@ -296,6 +296,40 @@ function guideFor(playCode) {
   };
 }
 
+// --- Kit imprimable public ---------------------------------------------------
+
+// Fiche de mise en place + QR d'étapes pour l'acheteur d'un code : jamais les
+// solutions du guide (seulement le nom de l'étape et l'emplacement du QR).
+// Disponible dès l'achat (code inutilisé) : on pose les QR AVANT de jouer.
+// Fermé selon la même fenêtre que le guide, une fois la partie terminée.
+function kitFor(playCode) {
+  const batch = batchRow(playCode.batch_id);
+  const snap = parseJson(playCode.snapshot, {});
+  if (playCode.status === 'revoked') return { error: 'Ce code a été désactivé.', status: 403 };
+  if (['expired', 'ended'].includes(playCode.status)) {
+    const days = snap.guideDaysAfterEnd ?? batch.guide_days_after_end;
+    const endedAt = new Date(playCode.ended_at || playCode.expires_at).getTime();
+    if (Date.now() > endedAt + days * 86400000) return { error: 'L\'accès au kit de ce code est terminé.', status: 410 };
+  }
+  const scenario = scenarios.getScenario(batch.scenario_code);
+  if (!scenario) return { error: 'Scénario introuvable.', status: 404 };
+  const settings = snap.settings || sanitizeSettings(parseJson(batch.settings, {}));
+  const stepsById = new Map((scenario.steps || []).map((s) => [s.id, s]));
+  const steps = (scenarios.getGuide(batch.scenario_code).entries || [])
+    .map((e) => ({ entry: e, step: stepsById.get(e.stepId) }))
+    .filter((x) => x.step && x.step.code)
+    .map((x, i) => ({ index: i + 1, name: x.step.name, location: x.entry.location || '', qr: String(x.step.code) }));
+  return {
+    scenarioName: scenario.nameStory || batch.scenario_code,
+    validityHours: snap.validityHours ?? batch.validity_hours,
+    maxTeams: snap.maxTeams ?? batch.max_teams,
+    timer: settings.timer !== false,
+    timerType: settings.timerType || 'stopWatch',
+    timerMinutes: settings.timerMinutes || 60,
+    steps
+  };
+}
+
 module.exports = {
   DEFAULT_SETTINGS,
   sanitizeSettings,
@@ -316,5 +350,6 @@ module.exports = {
   archivePlayCode,
   archiveDue,
   guideFor,
+  kitFor,
   parseJson
 };

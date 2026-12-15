@@ -28,6 +28,7 @@
   <p id="msg"></p>
   <div id="meta"></div>
   <div id="steps"></div>
+  <p id="kitLinkWrap" hidden><a class="back" id="kitLink" href="kit.html">Imprimer mon kit (QR et mise en place)</a></p>
   <p><a class="back" href="./">Retour au jeu</a></p>
 </main>
 <script>
@@ -44,6 +45,8 @@
     if (!d.solutionsUnlocked) meta += '<p class="locked">Les solutions seront disponibles à partir de ' + fmt(d.unlockAt) + '. Les indices sont déjà visibles.</p>';
     if (d.accessUntil) meta += '<p>Guide accessible jusqu\'au ' + fmt(d.accessUntil) + '.</p>';
     document.getElementById('meta').innerHTML = meta;
+    document.getElementById('kitLink').href = 'kit.html?code=' + encodeURIComponent(code);
+    document.getElementById('kitLinkWrap').hidden = false;
     document.getElementById('steps').innerHTML = d.steps.map(function (s) {
       return '<div class="card"><h2>' + s.index + '. ' + esc(s.name) + '</h2>' +
         (s.hint ? '<div class="lbl">Indice</div><div>' + esc(s.hint) + '</div>' : '') +
