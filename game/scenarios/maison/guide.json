@@ -8,62 +8,62 @@
     {
       "stepId": 2,
       "note": "Ajoute les lieux 1, 3, 5, 7, 8, 11, 20.",
-      "location": ""
+      "location": "Point de départ : sur un cadre photo de famille bien visible, dans l'entrée ou le salon."
     },
     {
       "stepId": 1,
       "note": "Salon (coin d'Hamlet) : 4 objets à scanner sur place — livre (10), polaroïd de Jack (18), bracelet de Julian (48), empreintes (97).",
-      "location": ""
+      "location": "Dans le coin du salon où se trouve le cheval à bascule (ou un jouet) : sur ou à côté de lui."
     },
     {
       "stepId": 10,
       "note": "Roman d'amour. Sert à confronter Josette (avec la carte de bibliothèque 19).",
-      "location": ""
+      "location": "Dans un livre posé sur une étagère du salon."
     },
     {
       "stepId": 18,
       "note": "Année de la photo = 1978 : code du carnet de Jack (76).",
-      "location": ""
+      "location": "Au dos d'une vieille photo ou d'une photo imprimée, dans le coin du cheval à bascule."
     },
     {
       "stepId": 48,
       "note": "Bracelet de Julian. À lui rendre (9) : il est innocent.",
-      "location": ""
+      "location": "Sur un bracelet de festival (ou un bracelet en papier/tissu), dans le coin du cheval à bascule."
     },
     {
       "stepId": 97,
       "note": "Empreintes de bottes de cow-boy. À montrer à Mika (144) : il est innocent.",
-      "location": ""
+      "location": "Au sol ou sur un meuble dans le coin du cheval à bascule, sur une feuille d'empreintes de bottes."
     },
     {
       "stepId": 11,
       "note": "Salle de bain : Jack (4) ; le trousseau de clés (12) s'y trouve.",
-      "location": ""
+      "location": "Sur la porte de la salle de bain."
     },
     {
       "stepId": 12,
       "note": "Trousseau : ouvre la cuisine (52), la chambre d'Aude (71) et le vestiaire (42).",
-      "location": ""
+      "location": "Sur un trousseau de clés posé dans la salle de bain."
     },
     {
       "stepId": 4,
       "note": "Jack se retire après avoir donné le trousseau (il revient via son manteau, 38).",
-      "location": ""
+      "location": "Dans la salle de bain, près d'une serpillière ou d'un seau."
     },
     {
       "stepId": 3,
       "note": "Garage : Mika (6).",
-      "location": ""
+      "location": "Sur la porte du garage, de la cave ou de l'atelier."
     },
     {
       "stepId": 6,
       "note": "Mika envoie chercher la caisse de décorations dans la cuisine.",
-      "location": ""
+      "location": "Dans le garage : sur un établi, un outil ou une boîte à outils."
     },
     {
       "stepId": 52,
       "note": "Cadenas « avec objet » : associer le trousseau (12).",
-      "location": ""
+      "location": "Sur la porte de la cuisine, fermée à clé si possible."
     },
     {
       "stepId": 53,
@@ -73,17 +73,17 @@
     {
       "stepId": 13,
       "note": "Affiche des décorations : nombre par type de décoration, un code couleur par type. Indice du cadenas de couleurs.",
-      "location": ""
+      "location": "Sur un mur de la salle à manger ou du salon : une affiche bien visible."
     },
     {
       "stepId": 205,
       "note": "Indice du cadenas de couleurs (ordre de la tournée).",
-      "location": ""
+      "location": "Sur un post-it collé sur le frigo ou un meuble de la cuisine."
     },
     {
       "stepId": 54,
       "note": "CADENAS COULEURS : rose, rose, vert, vert, vert, jaune, orange, bleu, bleu, violet (F06292, F06292, 0c9411, 0c9411, 0c9411, fafa1e, ff8d0d, 0b30d9, 0b30d9, 7B1FA2). Logique : affiche des décorations (13) × ordre de la tournée du post-it (205).",
-      "location": ""
+      "location": "Sur la porte d'un grand placard (cuisine ou couloir)."
     },
     {
       "stepId": 55,
@@ -93,7 +93,7 @@
     {
       "stepId": 44,
       "note": "À associer à Mika (6) pour débloquer son vrai dialogue (144).",
-      "location": ""
+      "location": "Sur une caisse ou une boîte à guirlandes, rangée dans la cuisine."
     },
     {
       "stepId": 144,
@@ -108,17 +108,17 @@
     {
       "stepId": 20,
       "note": "Salle à manger (buffet) : Gérard (23).",
-      "location": ""
+      "location": "Sur le meuble de la salle à manger qui sert de bar (buffet, desserte ou table)."
     },
     {
       "stepId": 23,
       "note": "Gérard refuse de parler sans ses chips : associer la caisse (17).",
-      "location": ""
+      "location": "Près du buffet ou du bar de la salle à manger, sur un plat ou un tablier."
     },
     {
       "stepId": 17,
       "note": "Chips à rapporter à Gérard.",
-      "location": ""
+      "location": "Sur un paquet ou une boîte de chips, dans un placard de la cuisine."
     },
     {
       "stepId": 21,
@@ -133,12 +133,12 @@
     {
       "stepId": 7,
       "note": "Salon (canapé) : Julian (9).",
-      "location": ""
+      "location": "Sur le canapé du salon, glissé derrière un coussin ou sur le dossier."
     },
     {
       "stepId": 9,
       "note": "Julian donne l'indice du code (date) et ouvre 71. Lui associer le bracelet (48) pour 56.",
-      "location": ""
+      "location": "Sur une table basse ou un jeu, près du canapé du salon (le coin des cousins)."
     },
     {
       "stepId": 56,
@@ -148,7 +148,7 @@
     {
       "stepId": 71,
       "note": "Cadenas « avec objet » : associer le trousseau (12).",
-      "location": ""
+      "location": "Sur la porte d'une chambre, fermée à clé si possible."
     },
     {
       "stepId": 83,
@@ -158,17 +158,17 @@
     {
       "stepId": 27,
       "note": "Indice du mois.",
-      "location": ""
+      "location": "Sur un calendrier, sur le frigo ou un mur de la cuisine."
     },
     {
       "stepId": 35,
       "note": "Indice du jour et de l'année. Journal de 3 pages (flèches) : seule la page 2 est utile, les pages 1 et 3 sont des leurres.",
-      "location": ""
+      "location": "Dans un carnet ou un cahier, sur une étagère ou un bureau."
     },
     {
       "stepId": 8,
       "note": "Derrière la maison (accès verrouillé) : CADENAS DATE : 04/04/2019 (format mm/jj/aaaa). Le journal (35) donne le jour (04) et l'année (2019) de la victoire d'Aude au concours du meilleur cadeau pour l'anniversaire de Gérard ; le calendrier des anniversaires (27) place l'anniversaire de Gérard en avril.",
-      "location": ""
+      "location": "Sur la porte qui donne sur le jardin, la terrasse ou le balcon (idéalement fermée par un cadenas à date)."
     },
     {
       "stepId": 79,
@@ -178,7 +178,7 @@
     {
       "stepId": 80,
       "note": "Aude donne l'affiche du spectacle (14) et renvoie vers Gérard.",
-      "location": ""
+      "location": "Dans un coin lecture : sur une étagère de livres ou entre deux livres."
     },
     {
       "stepId": 14,
@@ -188,12 +188,12 @@
     {
       "stepId": 15,
       "note": "Compagnon de Mika, à scanner dans son lieu (3). Il guide dans la cabane de coussins : le rescanner à chaque étape.",
-      "location": ""
+      "location": "Près de la gamelle, du panier ou du collier du chien (sinon une peluche)."
     },
     {
       "stepId": 26,
       "note": "Chemin vers le vestiaire : associer Ruf (chien) (15).",
-      "location": ""
+      "location": "Au début du passage qui mène à l'entrée : sur une cabane de coussins et de couvertures, ou un couloir."
     },
     {
       "stepId": 28,
@@ -228,7 +228,7 @@
     {
       "stepId": 31,
       "note": "Lettre de refus : confirme l'innocence de Gérard.",
-      "location": ""
+      "location": "Dans la chambre d'amis, sur une valise ou sur le lit."
     },
     {
       "stepId": 39,
@@ -243,7 +243,7 @@
     {
       "stepId": 76,
       "note": "CADENAS CHIFFRES : 1978 (année de la photo 18). Donne la facture de location (72).",
-      "location": ""
+      "location": "Sur un calendrier, sur le frigo ou un mur de la cuisine."
     },
     {
       "stepId": 72,
@@ -253,12 +253,12 @@
     {
       "stepId": 73,
       "note": "Toilettes de Papi : le coin tranquille de Jack (74).",
-      "location": ""
+      "location": "Sur la porte des toilettes, de préférence côté intérieur de la pièce."
     },
     {
       "stepId": 74,
       "note": "Associer la facture (72) pour obtenir son explication (75).",
-      "location": ""
+      "location": "Dans les toilettes, près d'une pile de journaux ou d'un livre."
     },
     {
       "stepId": 75,
@@ -283,12 +283,12 @@
     {
       "stepId": 5,
       "note": "Chambre de Josette : Josette (16).",
-      "location": ""
+      "location": "Sur la porte d'une autre chambre ou d'une chambre d'amis."
     },
     {
       "stepId": 16,
       "note": "Josette : associer le livre (10) ou la carte de bibliothèque (19) ET la facture (72) pour obtenir les aveux (58).",
-      "location": ""
+      "location": "Dans la chambre d'amis, sur une valise ou sur le lit."
     },
     {
       "stepId": 57,
@@ -313,7 +313,7 @@
     {
       "stepId": 149,
       "note": "CADENAS SÉLECTEUR : cliquer sur le visage de Josette.",
-      "location": ""
+      "location": "Dans un coin de jeu des enfants : sur un dessin de voiture de police ou un coin coloriage."
     },
     {
       "stepId": 151,
@@ -333,7 +333,7 @@
     {
       "stepId": 81,
       "note": "Plan : les 9 pièces forment une figure = code du smartphone.",
-      "location": ""
+      "location": "Sur la porte d'une autre chambre ou d'une chambre d'amis."
     },
     {
       "stepId": 77,
@@ -353,12 +353,12 @@
     {
       "stepId": 90,
       "note": "Clé du van, à associer à la rue (92).",
-      "location": ""
+      "location": "Sur la porte d'un grand placard (cuisine ou couloir)."
     },
     {
       "stepId": 92,
       "note": "Dans la rue : associer la clé (90).",
-      "location": ""
+      "location": "Dehors, devant la maison : sur une voiture, un van, la porte du garage ou la boîte aux lettres."
     },
     {
       "stepId": 93,
@@ -368,12 +368,12 @@
     {
       "stepId": 98,
       "note": "Mode d'emploi : combiner Manuel + Ouvert + Passerelle arrière.",
-      "location": ""
+      "location": "Sur une feuille de schémas posée près de la porte d'entrée ou sur le meuble de l'entrée."
     },
     {
       "stepId": 94,
       "note": "CADENAS FUSIBLES (grille 4×4, ligne par ligne) : ON ON OFF OFF / OFF ON ON ON / ON ON OFF OFF / OFF ON OFF OFF = Manuel + Ouvert + arrière.",
-      "location": ""
+      "location": "Sur le tableau électrique ou un boîtier mural."
     },
     {
       "stepId": 99,

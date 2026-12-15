@@ -42,8 +42,8 @@ $('sheetSetup').innerHTML = `
   </ol>
   <h2>Où poser les QR</h2>
   ${qrSteps.length
-    ? `<p class="lead">Chaque QR porte sa référence sous le code. L'ordre de pose n'a pas d'importance : les équipes les scannent dans l'ordre de leur enquête.</p>
-       <ul class="where">${qrSteps.map((q) => `<li><b>${escapeHtml(q.code)}</b> — ${escapeHtml(q.name)}${q.location ? ` : ${escapeHtml(q.location)}` : ''}</li>`).join('')}</ul>`
+    ? `<p class="lead">Conseils pour déposer chaque QR dans la maison, par référence (écrite sous chaque QR). L'ordre de pose n'a pas d'importance : les équipes les scannent dans l'ordre de leur enquête.</p>
+       <ul class="where">${qrSteps.map((q) => `<li><b>${escapeHtml(q.code)}</b> — ${q.location ? escapeHtml(q.location) : '<i>emplacement libre</i>'}</li>`).join('')}</ul>`
     : '<p class="lead"><i>Aucun QR à poser pour ce scénario.</i></p>'}
   <h2>Pour jouer</h2>
   <ol>
@@ -59,7 +59,7 @@ for (let i = 0; i < qrSteps.length; i += PER_PAGE) qrPages.push(qrSteps.slice(i,
 // Chaque QR garde son identité une fois découpé : logo, nom de marque et scénario.
 const cellBrand = `<div class="cell-brand">${brand.files.logo ? `<img src="../api/brand/file/logo?v=${brand.version}" alt="">` : ''}<span>${escapeHtml(brand.name)}</span></div><div class="cell-scn">${escapeHtml(batch.scenarioName)}</div>`;
 const qrCell = (q) => `
-  <div class="qr-cell">${cellBrand}<img src="${qrUrl(q.code)}" alt="QR ${escapeHtml(q.code)}" loading="lazy"><b class="ref">${escapeHtml(q.code)}</b>${q.location ? `<small>${escapeHtml(q.location)}</small>` : ''}</div>`;
+  <div class="qr-cell">${cellBrand}<img src="${qrUrl(q.code)}" alt="QR ${escapeHtml(q.code)}" loading="lazy"><b class="ref">${escapeHtml(q.code)}</b></div>`;
 $('sheetSteps').innerHTML = qrPages.map((page, n) => `
   <section class="sheet a5">
     <div class="a5-head">${brandHeader}<span>${escapeHtml(batch.scenarioName)} · QR d'étapes · page ${n + 1}/${qrPages.length}</span></div>

@@ -218,7 +218,7 @@ router.get('/kit', codeLimiter, (req, res) => {
   const kit = kitAccess(req, res);
   if (!kit) return;
   // Le texte encodé dans chaque QR n'est pas renvoyé : seulement les métadonnées.
-  res.json({ ...kit, steps: kit.steps.map(({ qr, ...rest }) => rest) });
+  res.json({ ...kit, steps: kit.steps.map(({ qr, name, ...rest }) => rest) });
 });
 
 router.get('/kit/qr', codeLimiter, async (req, res) => {
