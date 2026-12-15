@@ -513,12 +513,13 @@ line { stroke: var(--accent-d) !important; }
   padding: 2px 10px; border-radius: 999px;
 }
 
-/* Pages en portrait (ex. règles du jeu) : barre ‹ 1 / 5 › discrète sous l'image */
-.pager-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px; }
-.pager-bar img { order: 0; flex: 0 0 100%; }
-.pager-bar .pager-btn { position: static; transform: none; order: 1; flex: none; width: 44px; height: 44px; background: rgba(43, 29, 21, .85); }
-.pager-bar .pager-next { order: 3; }
-.pager-bar .pager-count { position: static; transform: none; order: 2; background: transparent; color: inherit; font-weight: 700; padding: 0 4px; }
+/* Pages en portrait (ex. règles du jeu) : flèches ‹ 1 / 5 › à droite du titre */
+#stepName:has(.pager-ctl) { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.pager-ctl { display: inline-flex; align-items: center; gap: 8px; flex: none; font-family: var(--font-text); font-size: 1rem; font-weight: 700; }
+.pager-ctl .pager-btn { position: static; transform: none; width: 40px; height: 40px; background: rgba(43, 29, 21, .85); }
+.pager-ctl .pager-count { position: static; transform: none; background: transparent; color: inherit; padding: 0; }
+/* Texte d'étape vide (ex. règles) : pas de feuille vide */
+.desc:has(.desc-text:empty) { display: none; }
 
 /* Codes de jeu : validité + confirmation de démarrage */
 .validity { font-size: .78rem; font-weight: 600; color: var(--muted, #7a6a58); white-space: nowrap; }

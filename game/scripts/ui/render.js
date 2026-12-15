@@ -56,12 +56,19 @@ export function showMediaImage(step, onPage) {
     `<button type="button" class="pager-btn pager-next" aria-label="Page suivante">&#8250;</button>` +
     `<div class="pager-count" aria-live="polite"></div></div>`;
   const img = box.querySelector('img');
-  const markTall = () => { if (img.naturalHeight > img.naturalWidth) box.querySelector('.pager').classList.add('pager-bar'); };
-  img.addEventListener('load', markTall);
-  if (img.complete) markTall();
   const prev = box.querySelector('.pager-prev');
   const next = box.querySelector('.pager-next');
   const count = box.querySelector('.pager-count');
+  // Image en portrait (ex. règles) : les flèches se rangent à côté du titre, toujours visibles.
+  const markTall = () => {
+    if (img.naturalHeight <= img.naturalWidth || count.parentElement.classList.contains('pager-ctl')) return;
+    const ctl = document.createElement('span');
+    ctl.className = 'pager-ctl';
+    ctl.append(prev, count, next);
+    document.getElementById('stepName').appendChild(ctl);
+  };
+  img.addEventListener('load', markTall);
+  if (img.complete) markTall();
   pages.slice(1).forEach((p) => { new Image().src = scenarioImg(p); }); // préchargement
   const go = (i) => {
     index = Math.max(0, Math.min(pages.length - 1, i));
