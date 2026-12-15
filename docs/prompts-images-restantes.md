@@ -121,6 +121,16 @@ Format portrait 5:7 (à recadrer ensuite en 1414 × 2000 px).
 Un « Plan des lieux » vu de dessus, titre manuscrit « Plan des lieux » sur un bandeau beige en haut, rose des vents en haut à droite. Plan d'une maison : ligne 1 hall d'entrée, salle à manger, salon ; ligne 2 cuisine, salle de bain avec les toilettes (WC) à côté, garage ; ligne 3 chambre de Josette, chambre d'Aude, vestiaire. Une rue devant, en haut (extérieur avant) ; un jardin derrière, en bas (extérieur arrière). Chaque pièce porte une lettre. Légende en bas à gauche, dans l'ordre alphabétique : A vestiaire, B chambre d'Aude, C chambre de Josette, D cuisine, E devant la maison, F derrière la maison, G garage, H hall d'entrée, I salle à manger, J salle de bain, K salon, L toilettes (WC).
 ```
 
+### img149 : Petit neveu policier et six avis de recherche (à refaire : portraits dessinés par le petit neveu)
+Joindre : planche P0
+
+```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
+Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+À gauche, le petit neveu policier, bras croisés, très sérieux, devant une pile de coussins. À droite, six avis de recherche en grille de 3 colonnes × 2 lignes (feuilles blanches un peu froissées, scotchées au mur), dont les portraits ont été dessinés par le petit neveu lui-même, occupant environ : colonnes à 37-52 %, 56-71 % et 74-90 % de la largeur, rangées à 6-34 % et 48-76 % de la hauteur (cette disposition doit être respectée : les zones cliquables du jeu en dépendent). Titre de chaque avis : « RECHERCHÉ ». Bustes en dessin d'enfant naïf aux crayons de couleur et feutres, traits maladroits, proportions approximatives mais reconnaissables grâce aux détails de la planche : ligne 1 Aude, Josette, Julian ; ligne 2 Gérard, Jack, Mika. Prénom écrit sous chaque buste en capitales d'enfant irrégulières. Seuls ces portraits sont volontairement des dessins d'enfant (exception au « aucun aspect enfantin ») ; le petit neveu et le décor restent semi-réalistes. Fond blanc uni.
+```
+
 ### img150 : Avis de recherche (Aude)
 Joindre : planche P0 + img149
 
