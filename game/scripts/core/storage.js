@@ -52,5 +52,8 @@ export const KEYS = {
   // Réglages du scénario propres à cette session (indices, minuteur,
   // chat...), reçus une fois en rejoignant la session et réappliqués à
   // chaque chargement par-dessus le scenario.json par défaut.
-  SESSION_SETTINGS_OVERRIDE: 'sessionSettingsOverride'
+  SESSION_SETTINGS_OVERRIDE: 'sessionSettingsOverride',
+  // Session issue d'un code de jeu : origine + fin de validité (ISO).
+  SESSION_ORIGIN: 'sessionOrigin',
+  SESSION_EXPIRES_AT: 'sessionExpiresAt'
 };

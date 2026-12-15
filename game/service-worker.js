@@ -48,6 +48,7 @@ const APP_SHELL_FILES = [
   '/medias/icon-maskable-192.png',
   '/medias/icon-maskable-512.png',
   '/medias/apple-touch-icon.png',
+  '/scripts/brand.js',
   '/scripts/main.js',
   '/scripts/game.js',
   '/scripts/patternlock.js',

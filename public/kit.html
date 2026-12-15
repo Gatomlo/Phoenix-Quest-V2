@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr" data-brand-title="Kit imprimable">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Kit imprimable — Les Enquêtes du Phoenix</title>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Figtree:wght@400;500;600;700&display=swap">
+	<link rel="stylesheet" href="admin.css">
+	<link rel="stylesheet" href="kit.css">
+	<script src="../scripts/brand.js"></script>
+</head>
+<body class="kit-page">
+	<header class="kit-toolbar no-print">
+		<a class="btn btn-ghost" id="backLink" href="codes.html">‹ Retour au lot</a>
+		<button type="button" id="printButton" class="btn btn-primary">🖨 Imprimer / Enregistrer en PDF</button>
+		<label class="row"><input type="checkbox" id="optSetup" checked style="width:auto"> Fiche de mise en place</label>
+		<label class="row"><input type="checkbox" id="optSteps" checked style="width:auto"> QR d'étapes</label>
+		<label class="row"><input type="checkbox" id="optCards" checked style="width:auto"> Cartes-code</label>
+		<label class="row"><input type="checkbox" id="optUsed" style="width:auto"> Inclure les codes déjà utilisés</label>
+		<span class="muted" id="kitStatus"></span>
+	</header>
+
+	<main class="kit-main">
+		<section class="sheet" id="sheetSetup"></section>
+		<section class="sheet" id="sheetSteps"></section>
+		<section class="sheet" id="sheetCards"></section>
+	</main>
+
+	<script src="kit.js" type="module"></script>
+</body>
+</html>
