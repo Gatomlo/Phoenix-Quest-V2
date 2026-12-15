@@ -83,7 +83,7 @@
     {
       "stepId": 54,
       "note": "CADENAS COULEURS : rose, rose, vert, vert, vert, jaune, orange, bleu, bleu, violet (F06292, F06292, 0c9411, 0c9411, 0c9411, fafa1e, ff8d0d, 0b30d9, 0b30d9, 7B1FA2). Logique : affiche des décorations (13) × ordre de la tournée du post-it (205).",
-      "location": "Cuisine : sur la porte du grand placard (la réserve), au fond de la pièce."
+      "location": "Extérieur (van) : sur la clé du van (porte-clés de voiture), posée près du van ou sur la boîte aux lettres."
     },
     {
       "stepId": 55,
@@ -353,7 +353,7 @@
     {
       "stepId": 90,
       "note": "Clé du van, à associer à la rue (92).",
-      "location": "Cuisine : sur la porte du grand placard (la réserve), au fond de la pièce."
+      "location": "Extérieur (van) : sur la clé du van (porte-clés de voiture), posée près du van ou sur la boîte aux lettres."
     },
     {
       "stepId": 92,
