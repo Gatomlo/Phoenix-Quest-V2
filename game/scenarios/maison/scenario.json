@@ -254,7 +254,7 @@
       "closed": false,
       "name": "Un livre",
       "media": "img10.png",
-      "description": "Un roman d'amour qui semble avoir été emprunté à la bibliothèque municipale.",
+      "description": "Un roman d'amour qui semble avoir été emprunté à la bibliothèque des Romantiques : un tampon est visible sur la tranche.",
       "hint": "Visiblement, un lecteur distrait a oublié son roman d'amour près du cheval à bascule. À qui peut-il bien appartenir ?",
       "toAdd": [],
       "toRemove": [],
@@ -449,10 +449,10 @@
       "code": "AB2800",
       "default": false,
       "closed": false,
-      "name": "Une collection de livres",
+      "name": "La carte de la bibliothèque des Romantiques",
       "media": "img19.png",
-      "description": "Il s'agit d'une pile de romans d'amour empruntés à la bibliothèque municipale. Il en manque un, cela doit être celui qui traînait dans le coin d'Hamlet. Vous devriez interroger Josette à propos de ces livres.",
-      "hint": "Le livre manquant doit être celui qui traînait dans le coin d'Hamlet. Vous devriez interroger Josette à propos de ces livres.",
+      "description": "Il s'agit de la carte d'abonnée de Josette à la bibliothèque des Romantiques. Son dernier emprunt est un roman d'amour qui n'a pas été rendu : cela doit être celui qui traînait dans le coin d'Hamlet. Vous devriez interroger Josette à propos de ce livre.",
+      "hint": "Le livre oublié doit être celui qui traînait dans le coin d'Hamlet. Vous devriez interroger Josette à propos de cette carte.",
       "toAdd": [],
       "toRemove": [
         10
@@ -911,10 +911,11 @@
       "closed": false,
       "name": "Le manteau de Josette",
       "media": "img45.png",
-      "description": "C'est le manteau de Josette, accroché au vestiaire. Dans son grand sac, il y a <b>une collection de livres</b>.",
+      "description": "C'est le manteau de Josette, accroché au vestiaire. Une <b>photo</b> dépasse de la poche et, dans son portefeuille, on trouve <b>une carte de bibliothèque</b>.",
       "hint": null,
       "toAdd": [
-        19
+        19,
+        91
       ],
       "toRemove": [],
       "needBefore": 43,
@@ -1907,6 +1908,27 @@
       "replaceBy": null,
       "progressBar": true,
       "role": "mecanique"
+    },
+    {
+      "id": 91,
+      "type": "object",
+      "lockType": null,
+      "lockCode": null,
+      "code": "AC8986",
+      "default": false,
+      "closed": false,
+      "name": "Une photo d'Hamlet tout neuf",
+      "media": "img91.png",
+      "description": "Une vieille photo trouvée dans la poche du manteau de Josette : Hamlet, tout neuf, avec une famille jeune qui joue autour de lui. On comprend que Josette tient beaucoup à ce cheval à bascule.",
+      "hint": null,
+      "toAdd": [],
+      "toRemove": [],
+      "needBefore": 45,
+      "toAssociate": null,
+      "definitiveReplace": true,
+      "replaceBy": null,
+      "progressBar": true,
+      "role": "narration"
     }
   ]
 }

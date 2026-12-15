@@ -201,3 +201,30 @@ Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Même jardin que l'image jointe img79, même cadrage, mais le portillon en bois est grand ouvert et le cadenas ouvert pend à la chaîne. Aude est toujours allongée dans le hamac et lit. Tout le reste est identique.
 ```
 
+
+### img19 : Carte de la bibliothèque des Romantiques
+Joindre : —
+
+```
+Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Une carte d'abonné de bibliothèque en carton crème, posée à plat sur un fond uni, avec un petit cœur stylisé en en-tête et le texte exact « BIBLIOTHÈQUE DES ROMANTIQUES », « Carte d'abonnée », « Josette ». Un tableau de dates de prêt tamponnées en bleu, la dernière ligne portant un tampon récent sans date de retour. Coins légèrement usés. Fond blanc uni.
+```
+
+### img91 : Photo d'Hamlet tout neuf
+Joindre : une image où Hamlet apparaît (ex. img1)
+
+```
+Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Une vieille photo (tirage ancien aux couleurs un peu passées, bord blanc, coins légèrement cornés) posée sur un fond uni : le grand cheval à bascule Hamlet (reprendre exactement celui de l'image jointe, mais tout neuf : peinture éclatante, aucune écaille) avec une famille jeune qui joue autour de lui, des parents d'une trentaine d'années souriants et deux enfants qui montent dessus. Salon des années 1970. Aucun texte. Fond blanc uni.
+```
+
+### img10 (facultatif) : Le livre avec le tampon de la bibliothèque
+Joindre : img10 actuelle
+
+```
+Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
+Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
+Reprends l'image jointe (même roman d'amour) en ajoutant sur la tranche un tampon rond bleu lisible « BIBLIOTHÈQUE DES ROMANTIQUES ». Fond blanc uni.
+```

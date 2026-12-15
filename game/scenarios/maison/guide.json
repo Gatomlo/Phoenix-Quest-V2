@@ -17,7 +17,7 @@
     },
     {
       "stepId": 10,
-      "note": "Roman d'amour. Sert à confronter Josette (avec la collection de livres 19).",
+      "note": "Roman d'amour. Sert à confronter Josette (avec la carte de bibliothèque 19).",
       "location": ""
     },
     {
@@ -267,12 +267,17 @@
     },
     {
       "stepId": 45,
-      "note": "Manteau de Josette : collection de livres (19) dans son sac.",
+      "note": "Manteau de Josette : carte de la bibliothèque des Romantiques (19) et photo d'Hamlet neuf (91, narration).",
       "location": ""
     },
     {
       "stepId": 19,
-      "note": "À associer à Josette avec le livre (10).",
+      "note": "Carte de la bibliothèque des Romantiques : à associer à Josette (comme le livre 10).",
+      "location": ""
+    },
+    {
+      "stepId": 91,
+      "note": "Photo d'Hamlet tout neuf avec la famille jeune (pur décor narratif).",
       "location": ""
     },
     {
@@ -282,7 +287,7 @@
     },
     {
       "stepId": 16,
-      "note": "Josette : associer le livre (10) ou la collection (19) ET la facture (72) pour obtenir les aveux (58).",
+      "note": "Josette : associer le livre (10) ou la carte de bibliothèque (19) ET la facture (72) pour obtenir les aveux (58).",
       "location": ""
     },
     {
@@ -292,7 +297,7 @@
     },
     {
       "stepId": 59,
-      "note": "Réaction à la facture : associer le livre/la collection (10, 19).",
+      "note": "Réaction à la facture : associer le livre/la carte (10, 19).",
       "location": ""
     },
     {
