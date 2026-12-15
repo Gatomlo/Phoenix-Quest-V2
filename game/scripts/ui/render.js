@@ -33,9 +33,50 @@ export function showUnavailable(title, message, imageSrc = 'medias/noway.png') {
   animateContentChange();
 }
 
+// `media` peut désigner plusieurs pages : "a.png|b.png|c.png" (ou un tableau).
+export function mediaPages(media) {
+  const list = Array.isArray(media) ? media : String(media || '').split('|');
+  return list.map((m) => String(m).trim()).filter(Boolean);
+}
+
 export function showMediaImage(step) {
-  document.getElementById('contentImg').innerHTML =
-    `<img class="img-fluid stepImg" src="${scenarioImg(step.media)}">`;
+  const box = document.getElementById('contentImg');
+  const pages = mediaPages(step.media);
+  if (pages.length <= 1) {
+    box.innerHTML = `<img class="img-fluid stepImg" src="${scenarioImg(pages[0] ?? step.media)}">`;
+    return;
+  }
+  // Document de plusieurs pages : flèches gauche/droite, compteur et balayage tactile.
+  let index = 0;
+  box.innerHTML =
+    `<div class="pager">` +
+    `<img class="img-fluid stepImg" alt="" src="${scenarioImg(pages[0])}">` +
+    `<button type="button" class="pager-btn pager-prev" aria-label="Page précédente">&#8249;</button>` +
+    `<button type="button" class="pager-btn pager-next" aria-label="Page suivante">&#8250;</button>` +
+    `<div class="pager-count" aria-live="polite"></div></div>`;
+  const img = box.querySelector('img');
+  const prev = box.querySelector('.pager-prev');
+  const next = box.querySelector('.pager-next');
+  const count = box.querySelector('.pager-count');
+  pages.slice(1).forEach((p) => { new Image().src = scenarioImg(p); }); // préchargement
+  const go = (i) => {
+    index = Math.max(0, Math.min(pages.length - 1, i));
+    img.src = scenarioImg(pages[index]);
+    prev.disabled = index === 0;
+    next.disabled = index === pages.length - 1;
+    count.textContent = `${index + 1} / ${pages.length}`;
+  };
+  prev.addEventListener('click', () => go(index - 1));
+  next.addEventListener('click', () => go(index + 1));
+  let startX = null;
+  box.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener('touchend', (e) => {
+    if (startX === null) return;
+    const dx = e.changedTouches[0].clientX - startX;
+    startX = null;
+    if (Math.abs(dx) > 40) go(index + (dx < 0 ? 1 : -1));
+  });
+  go(0);
 }
 
 export function showStepChrome(step) {

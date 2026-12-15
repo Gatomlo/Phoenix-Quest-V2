@@ -1,3 +1,4 @@
+const firstMedia = (m) => String(m || '').split('|')[0].trim();
 // Racine de l'app (pas seulement de ce dossier admin/) : déduite de l'URL
 // réelle de CE fichier (import.meta.url, fiable pour un module ES — voir le
 // même principe dans game/scripts/core/backendConfig.js). admin.js vit
@@ -866,7 +867,7 @@ function renderTeamCard(team) {
         preview.innerHTML = '';
         return;
       }
-      const imgSrc = step.media ? scenarioImageUrl(currentScenarioCode, step.media) : '';
+      const imgSrc = step.media ? scenarioImageUrl(currentScenarioCode, firstMedia(step.media)) : '';
       const description = (step.description || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 100);
       preview.innerHTML = `<div class="unlock-step-preview-item">
         ${imgSrc ? `<img src="${escapeHtml(imgSrc)}" alt="" onerror="this.remove()">` : ''}
@@ -1123,7 +1124,7 @@ async function openStepPreview(stepId, event) {
     title.textContent = step.name || `Étape ${step.id}`;
     meta.textContent = event ? `Vu le ${toDate(event.created_at).toLocaleString('fr-FR')}` : '';
     if (step.media) {
-      image.innerHTML = `<img src="${escapeHtml(scenarioImageUrl(currentScenarioCode, step.media))}" alt="">`;
+      image.innerHTML = `<img src="${escapeHtml(scenarioImageUrl(currentScenarioCode, firstMedia(step.media)))}" alt="">`;
     }
     description.innerHTML = step.description ? sanitizeHtml(step.description) : '<em>Pas de description.</em>';
 

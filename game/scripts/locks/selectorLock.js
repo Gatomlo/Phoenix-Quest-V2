@@ -1,10 +1,10 @@
 // Verrou "selector" : zones cliquables (hotspots) positionnées sur une image.
-import { scenarioImg } from '../ui/render.js';
+import { scenarioImg, mediaPages } from '../ui/render.js';
 import { bullseyeIcon } from '../ui/icons.js';
 
 export function insertSelector(step) {
   document.getElementById('contentImg').innerHTML =
-    `<div id="imgHotsop" class="hotspot-container"><img id="hotspotImage" class="stepImg with-hotspots" src="${scenarioImg(step.media)}"></div>`;
+    `<div id="imgHotsop" class="hotspot-container"><img id="hotspotImage" class="stepImg with-hotspots" src="${scenarioImg(mediaPages(step.media)[0] ?? step.media)}"></div>`;
 
   const buttonsToAdd = step.lockCode;
   const img = document.getElementById('hotspotImage');

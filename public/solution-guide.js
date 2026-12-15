@@ -80,7 +80,7 @@ function findStep(id) {
 
 function stepImageSrc(step) {
   return step?.media
-    ? `${API}/scenario-editor/scenarios/${encodeURIComponent(scenarioCode)}/images/${encodeURIComponent(step.media)}`
+    ? `${API}/scenario-editor/scenarios/${encodeURIComponent(scenarioCode)}/images/${encodeURIComponent(String(step.media).split('|')[0].trim())}`
     : '';
 }
 

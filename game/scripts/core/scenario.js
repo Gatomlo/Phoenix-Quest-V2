@@ -55,7 +55,7 @@ function collectScenarioAssetUrls(code, data) {
   if (data.map) addImg(data.mapMedia || 'map.png');
 
   (data.steps || []).forEach((step) => {
-    addImg(step.media);
+    String(step.media || '').split('|').forEach((m) => addImg(m.trim()));
     collectInlineImageUrls(step.description).forEach((u) => urls.add(u));
     collectInlineImageUrls(step.hint).forEach((u) => urls.add(u));
   });

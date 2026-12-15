@@ -1,3 +1,4 @@
+const firstMedia = (m) => String(m || '').split('|')[0].trim();
 // Voir le même principe dans admin.js : import.meta.url reste fiable même
 // monté sous un sous-chemin par la passerelle node-gateway.
 const APP_BASE = new URL('..', import.meta.url).pathname.replace(/\/$/, '');
@@ -376,7 +377,7 @@ function renderReferencePreview(selectId, previewId, { byCode = false } = {}) {
       ? currentScenario.steps.find((s) => s.code === opt.value)
       : currentScenario.steps.find((s) => String(s.id) === opt.value);
     if (!step) return '';
-    const imgSrc = step.media ? scenarioImageUrl(currentScenarioCode, step.media) : '';
+    const imgSrc = step.media ? scenarioImageUrl(currentScenarioCode, firstMedia(step.media)) : '';
     const description = (step.description || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 90);
     return `<div class="reference-preview-item">
       ${imgSrc ? `<img src="${escapeHtml(imgSrc)}" alt="" onerror="this.remove()">` : ''}
@@ -402,7 +403,7 @@ function renderFieldImagePreview(previewId, mediaName) {
     preview.innerHTML = '';
     return;
   }
-  const src = scenarioImageUrl(currentScenarioCode, mediaName);
+  const src = scenarioImageUrl(currentScenarioCode, firstMedia(mediaName));
   preview.innerHTML = '';
   const img = document.createElement('img');
   img.src = src;
@@ -744,7 +745,7 @@ function renderSelectorLockWidget(container, initial) {
   const wrap = document.createElement('div');
   wrap.className = 'lock-selector-image-wrap';
   const img = document.createElement('img');
-  img.src = scenarioImageUrl(currentScenarioCode, step.media);
+  img.src = scenarioImageUrl(currentScenarioCode, firstMedia(step.media));
   wrap.appendChild(img);
   const rowsEl = document.createElement('div');
 
