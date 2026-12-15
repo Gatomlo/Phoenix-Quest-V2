@@ -197,10 +197,7 @@ Je sais que les apparences sont contre moi, mais je vous assure que je ne suis p
 *Indice : Il a l'air sincère. Si vous alliez en parler avec Josette ?*
 
 **45 · Le manteau de Josette** (location)
-C'est le manteau de Josette, accroché au vestiaire. Il y a un devis qui dépasse de la poche et une collection de livres dans son grand sac.
-
-**91 · Le devis du restaurateur** (object)
-Il semblerait que Josette n'ait pas tout dit sur ses projets pour Hamlet. Ce devis, trouvé dans la poche de son manteau, vient d'un restaurateur de meubles anciens : il chiffre une remise à neuf complète du vieux cheval à bascule.
+C'est le manteau de Josette, accroché au vestiaire. Dans son grand sac, il y a une collection de livres.
 
 **19 · Une collection de livres** (object)
 Il s'agit d'une pile de romans d'amour empruntés à la bibliothèque municipale. Il en manque un, cela doit être celui qui traînait dans le coin d'Hamlet. Vous devriez interroger Josette à propos de ces livres.

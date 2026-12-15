@@ -7,7 +7,7 @@
 3. Chaque prompt rappelle aussi les 2-3 signes distinctifs du personnage, au cas où la planche serait ignorée.
 4. Collez le bloc **STYLE** en tête de chaque prompt.
 5. Gemini ne respecte pas toujours le ratio : demandez du 3:2, puis recadrez à **1000 × 707 px** (ratio 1,41). Les images « grand format » font 2000 × 1414 px, et la carte 1414 × 2000 px (portrait).
-6. **Texte dans les images** : Gemini fait des fautes. Les images avec énigme (13, 205, 35, 27, 77, 81, 91, map) sont à vérifier de près. Au moindre doute, générez-les sans texte et ajoutez le texte dans Canva avec les chaînes exactes données ci-dessous.
+6. **Texte dans les images** : Gemini fait des fautes. Les images avec énigme (13, 205, 35, 27, 77, 81, map) sont à vérifier de près. Au moindre doute, générez-les sans texte et ajoutez le texte dans Canva avec les chaînes exactes données ci-dessous.
 7. Les personnages des images 149 à 156 étaient découpés sur fond blanc. Gardez un fond blanc uni.
 
 **STYLE (à coller en tête de chaque prompt)**
@@ -79,7 +79,6 @@
 | `img27` | 27 | Calendrier des anniversaires |
 | `img18` | 18 | Polaroïd de Papi Jack, 1978 |
 | `img48` | 48 | Bracelet de festival |
-| `img91` | 91 | Devis du restaurateur |
 | `img77` | 77 | Agenda de Josette |
 | `img81` | 81 | Plan de la maison (2000 × 1414) |
 | `img84` | 84 | Smartphone, application de localisation |
@@ -167,7 +166,7 @@ Chaque personnage doit rester parfaitement reconnaissable (visage, coiffure, vê
 
 **img39, poncho de Mika.** [STYLE] Poncho coloré à une patère, étiquette « Mika », au sol seulement un chapeau et des bottes de cow-boy. Fond blanc.
 
-**img45, manteau de Josette.** [STYLE] Manteau rouge à revers bleus à une patère, étiquette « Josette », un devis dépasse de la poche, grand sac à main rempli de livres de poche. Fond blanc.
+**img45, manteau de Josette.** [STYLE] Manteau rouge à revers bleus à une patère, étiquette « Josette », grand sac à main rempli de livres de poche. Fond blanc.
 
 **img42, porte du vestiaire.** [STYLE] Au bout d'un passage entre coussins, porte fermée avec écriteau fait main « Vestiaire » et serrure visible. Personne.
 
@@ -234,7 +233,6 @@ Couleurs exactes : rose #F06292, vert #0c9411, jaune #fafa1e, orange #ff8d0d, bl
 
 **img48, bracelet de festival.** [STYLE] Un bracelet de festival en papier jaune fluo, fermé en anneau avec un adhésif, posé à plat. Au milieu du bracelet, le nom « Rock'stival » est imprimé en gros, en lettres noires de style rock (anguleuses, légèrement irrégulières). Le bracelet est légèrement ouvert pour qu'on voie l'intérieur : à l'intérieur, en petit, le prénom « Julian » est écrit à la main au marqueur noir, comme griffonné par le propriétaire. Aucun autre texte.
 
-**img91, devis du restaurateur.** [STYLE] Un devis sur papier crème avec, accrochée au coin supérieur du papier, une petite attache métallique en fil de fer plié (trombone de bureau pour papiers, PAS l'instrument de musique), en-tête « Atelier du Vieux Bois, restauration de meubles anciens », mention « DEVIS », « Objet : cheval à bascule grandeur nature, trois générations », trois lignes « Poncer », « Repeindre en blanc », « Crinière neuve », « Total : 480 € », et un petit dessin d'un cheval à bascule.
 
 **img77, agenda de Josette (énigme du plan).** [STYLE] Un agenda à couverture bordeaux ouvert. Page de gauche : page lignée avec le titre manuscrit « À ne pas oublier » suivi de quelques notes cursives (« appeler le traiteur », « vérifier les chaises », « chauffage salle à manger ») dont deux cochées, un marque-page en ruban, aucune case ni tableau vide. Page de droite : écriture cursive noire, texte exact :
 « 08h00 Courses dans le hall d'entrée / 09h00 Gratin et couverts en cuisine / 10h00 Planning des repas dans ma chambre / 11h00 Inspection de la chambre d'Aude / 12h00 Rangement des manteaux au vestiaire / 13h00 Dépannage avec Mika au garage / 14h00 Dressage de la table dans la salle à manger / 15h30 Lecture au salon, près d'Hamlet ».
