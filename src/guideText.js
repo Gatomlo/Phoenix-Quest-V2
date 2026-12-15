@@ -14,32 +14,46 @@ const DIRECTION_LABELS = {
 
 const stepName = (stepsById, id) => stepsById.get(id)?.name || null;
 
-// Solution du cadenas en lignes {label, value} lisibles (texte brut).
+// Solution du cadenas : {label, value (texte de repli), kind, data}. `kind` permet
+// au navigateur de l'illustrer comme dans le guide de l'animateur (pastilles de
+// couleur, flèches, grille d'interrupteurs, schéma à relier).
+const DIAGRAM_POSITIONS = [[20, 20], [50, 20], [80, 20], [20, 50], [50, 50], [80, 50], [20, 80], [50, 80], [80, 80]];
+
 function lockLines(step, stepsById) {
   const type = step?.lockType;
   if (!type) return [];
   const code = step.lockCode;
-  if (type === 'sonoMeter') return [{ label: 'Cadenas sonomètre', value: 'Pas de code fixe : il faut faire du bruit pour remplir la jauge.' }];
-  if (type === 'withObject') return [{ label: 'Cadenas', value: 'S\'ouvre en associant le bon objet (voir ci-dessous).' }];
+  const text = (label, value) => [{ label, value, kind: 'text' }];
+  if (type === 'sonoMeter') return text('Cadenas sonomètre', 'Pas de code fixe : il faut faire du bruit pour remplir la jauge.');
+  if (type === 'withObject') return text('Cadenas', 'S\'ouvre en associant le bon objet (voir ci-dessus).');
   if (type === 'color' && Array.isArray(code)) {
-    return [{ label: 'Code couleurs', value: code.map((h) => COLOR_LABEL_BY_HEX[String(h).replace('#', '').toLowerCase()] || 'couleur').join(', ') }];
+    const colors = code.map((h) => {
+      const hex = String(h).replace('#', '').toLowerCase();
+      return { hex, name: COLOR_LABEL_BY_HEX[hex] || 'couleur' };
+    });
+    return [{ label: 'Code couleurs', value: colors.map((c) => c.name).join(', '), kind: 'colors', data: colors }];
   }
-  if (type === 'digit' && Array.isArray(code)) return [{ label: 'Code', value: code.join(' ') }];
-  if (type === 'directionnal' && Array.isArray(code)) return [{ label: 'Directions', value: code.map((d) => DIRECTION_LABELS[d] || d).join(', ') }];
+  if (type === 'digit' && Array.isArray(code)) {
+    return [{ label: 'Code', value: code.join(' '), kind: 'digits', data: code.map(String) }];
+  }
+  if (type === 'directionnal' && Array.isArray(code)) {
+    return [{ label: 'Directions à suivre', value: code.map((d) => DIRECTION_LABELS[d] || d).join(', '), kind: 'directions', data: code.map((d) => DIRECTION_LABELS[d] || String(d)) }];
+  }
   if (type === 'fuse' && Array.isArray(code)) {
     const on = code.map((v, i) => (v ? i + 1 : null)).filter(Boolean);
-    return [{ label: 'Interrupteurs à activer (grille 4×4, de gauche à droite et de haut en bas)', value: on.join(', ') || 'aucun' }];
+    return [{ label: 'Interrupteurs à activer (grille 4×4)', value: on.join(', ') || 'aucun', kind: 'fuse', data: code.map(Boolean) }];
   }
   const diagram = typeof code === 'number' ? code : (Array.isArray(code) && typeof code[0] === 'number' ? code[0] : null);
   if (type === 'diagram' && diagram !== null) {
-    return [{ label: 'Schéma : relier les points dans cet ordre (grille 3×3, numérotée de gauche à droite et de haut en bas)', value: String(diagram).split('').join(' → ') }];
+    const sequence = String(diagram).split('').map(Number);
+    return [{ label: 'Schéma à reproduire', value: sequence.join(' → '), kind: 'diagram', data: { sequence, positions: DIAGRAM_POSITIONS } }];
   }
-  if (type === 'date' && typeof code === 'string') return [{ label: 'Date attendue', value: code }];
-  if (type === 'password' && typeof code === 'string') return [{ label: 'Mot de passe', value: code }];
-  if (type === 'login' && Array.isArray(code)) return [{ label: 'Identifiants', value: `identifiant « ${code[0]} », mot de passe « ${code[1]} »` }];
-  if (type === 'sliders' && Array.isArray(code)) return [{ label: 'Curseurs', value: code.map(([l, v]) => `${l} : ${v}`).join(' · ') }];
+  if (type === 'date' && typeof code === 'string') return text('Date attendue', code);
+  if (type === 'password' && typeof code === 'string') return text('Mot de passe', code);
+  if (type === 'login' && Array.isArray(code)) return text('Identifiants', `identifiant « ${code[0]} », mot de passe « ${code[1]} »`);
+  if (type === 'sliders' && Array.isArray(code)) return text('Curseurs', code.map(([l, v]) => `${l} : ${v}`).join(' · '));
   if (type === 'selector' && Array.isArray(code)) {
-    return [{ label: 'Zones à toucher', value: code.map(([, id], i) => `zone ${i + 1} → ${stepName(stepsById, id) || 'suivante'}`).join(' · ') }];
+    return text('Zones à toucher', code.map(([, id], i) => `zone ${i + 1} → ${stepName(stepsById, id) || 'suivante'}`).join(' · '));
   }
   return [];
 }
