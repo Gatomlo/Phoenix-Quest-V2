@@ -11,7 +11,7 @@
   "itemIcon": null,
   "qrCodeReader": true,
   "mediaRules": "rules1.png|rules2.png|rules3.png|rules4.png|rules5.png",
-  "rules": "Touchez <b>Lieux</b> en bas de l'écran, puis <b>Le hall d'entrée</b> pour démarrer. Règles à relire à tout moment : menu <b>⋯</b>, « Règles du jeu ».",
+  "rules": "",
   "hints": true,
   "hintsCount": true,
   "hintsLimit": null,
