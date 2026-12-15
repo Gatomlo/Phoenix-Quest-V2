@@ -201,16 +201,6 @@ Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Même petit neveu policier que sur l'image jointe img149, à gauche devant sa pile de coussins. À droite, quatre objets bien séparés, reproduits À L'IDENTIQUE à partir des images jointes (mêmes formes, couleurs, détails et textes, seulement réduits, sans les redessiner ni les modifier) : la clé de voiture avec télécommande de img90 (en haut au centre), l'agenda bordeaux ouvert de img77 (en haut à droite), le plan de maison de img81, plié ou roulé comme sur l'image (en bas au centre), le smartphone de img84 avec son écran (en bas à droite). Fond blanc uni.
 ```
 
-### img79B : Jardin, portillon ouvert (optionnelle, étape 79)
-Joindre : planche P0 + img79
-
-```
-Utilise exactement les mêmes personnages que sur la planche de personnages jointe (visage, coiffure, vêtements, couleurs, proportions).
-Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
-Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Même jardin que l'image jointe img79, même cadrage, mais le portillon en bois est grand ouvert et le cadenas ouvert pend à la chaîne. Aude est toujours allongée dans le hamac et lit. Tout le reste est identique.
-```
-
 
 ### img19 : Carte de la bibliothèque des Romantiques
 Joindre : —
