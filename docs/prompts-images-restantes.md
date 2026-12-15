@@ -212,13 +212,14 @@ Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Une carte d'abonné de bibliothèque en carton crème, posée à plat sur un fond uni, avec un petit cœur stylisé en en-tête. En haut à gauche, une petite photo d'identité de Josette (chignon noir, frange, lunettes noires rectangulaires, créoles dorées, blazer rouge à revers bleus, conforme à la planche jointe), dans le même style que le reste. Texte exact : « BIBLIOTHÈQUE DES ROMANTIQUES », « Carte d'abonnée », « Josette ». Un tableau de dates de prêt tamponnées en bleu, la dernière ligne portant un tampon récent sans date de retour. Coins légèrement usés. Fond blanc uni.
 ```
 
-### img91 : Photo d'Hamlet tout neuf
-Joindre : img99 (Hamlet sur la rampe du van)
+### img91 : Photo d'Hamlet tout neuf avec la famille jeune
+Joindre : planche P0 + img99 (Hamlet)
 
 ```
+Utilise exactement les mêmes personnages que sur la planche de personnages jointe, mais rajeunis d'environ 25 ans (mêmes visages reconnaissables, mêmes coiffures et couleurs de vêtements adaptés à l'époque, sans cheveux ni barbe blancs).
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Une vieille photo (tirage ancien aux couleurs un peu passées, bord blanc, coins légèrement cornés) posée sur un fond uni : le grand cheval à bascule Hamlet (reprendre exactement celui de l'image jointe, mais tout neuf : peinture éclatante, aucune écaille) avec une famille jeune qui joue autour de lui, des parents d'une trentaine d'années souriants et deux enfants qui montent dessus. Salon des années 1970. Aucun texte. Fond blanc uni.
+Une photo de famille dessinée dans exactement le même style que le reste du jeu (pas d'effet photo ancienne, pas de sépia, pas de grain, simplement une fine bordure blanche autour de l'image). Dans un salon des années 1970 sobre, les six personnes de la planche en version jeune (Julian, Aude, Josette, Mika, Papi Jack, Gérard) posent joyeusement autour du grand cheval à bascule Hamlet, tout neuf et étincelant : peinture blanche éclatante, crinière grise brillante, selle rouge vernie, patins courbes lustrés, petits reflets et éclats de lumière sur le cheval. Reprendre exactement la forme de Hamlet de l'image jointe img99. Certains sont assis dessus ou à côté, d'autres l'entourent, ambiance chaleureuse. Aucun texte. Fond de pièce simple.
 ```
 
 ### img10 (facultatif) : Le livre avec le tampon de la bibliothèque
