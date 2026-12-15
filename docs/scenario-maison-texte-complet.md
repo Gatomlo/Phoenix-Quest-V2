@@ -101,7 +101,7 @@ Ah vous venez pour l'histoire du spectacle. Je me doutais bien que ça me retomb
 Le canapé du salon, quartier général des cousins. Vous devriez pouvoir y trouver Julian, le cousin qui organise toutes les fêtes de famille.
 
 **9 · Julian** (person)
-Bonjour, je suis Julian, le cousin qui organise toutes les fêtes de famille. Je ne suis pas du tout impliqué dans la disparition d'Hamlet. Par contre, j'ai souvent vu Aude traîner près du coin d'Hamlet. Vous la trouverez derrière la maison, où elle lit à l'abri des regards. Elle a posé un cadenas sur l'accès, mais je connais le code : c'est la date de sa plus belle victoire au concours du meilleur cadeau. Vous trouverez sûrement des indices dans sa chambre. Si je peux encore vous être utile, n'hésitez pas à me poser d'autres questions.
+Bonjour, je suis Julian, le cousin qui organise toutes les fêtes de famille. Je ne suis pas du tout impliqué dans la disparition d'Hamlet. Par contre, j'ai souvent vu Aude traîner près du coin d'Hamlet. Vous la trouverez derrière la maison, où elle lit à l'abri des regards. Elle a posé un cadenas sur l'accès, mais je connais le code : c'est la date de sa victoire au concours du meilleur cadeau. Vous trouverez sûrement des indices dans sa chambre. Si je peux encore vous être utile, n'hésitez pas à me poser d'autres questions.
 
 **56 · Julian** (person)
 Ah super, vous avez retrouvé mon bracelet, cela fait plusieurs jours que je le cherche. J'ai dû le perdre en allant rendre visite à Hamlet. Parfois, je m'asseyais dessus en imaginant que j'étais un chevalier. Enfin quand je dis parfois, je veux dire une fois. Il m'a jeté à terre (un cheval à bascule, ça balance!) et je n'ai plus osé l'approcher après ça.
@@ -119,7 +119,7 @@ Il s'agit du calendrier des anniversaires de la famille. Pratique pour savoir qu
 *Indice : Peut-être que l'anniversaire fêté dans le journal d'Aude s'y trouve ?*
 
 **35 · Le journal d'Aude** (object)
-Il s'agit du journal de Aude. Beaucoup de pages ne sont plus lisibles à cause des taches de café et d'eau. On y devine tout de même le jour et l'année de sa plus belle victoire au concours du meilleur cadeau.
+Il s'agit du journal de Aude. Beaucoup de pages ne sont plus lisibles à cause des taches de café et d'eau. On y devine tout de même le jour et l'année de sa victoire au concours du meilleur cadeau.
 *Indice : Cela semble avoir été un moment important pour Aude. Dommage que le mois ne soit pas lisible. Si seulement vous saviez quand tombe l'anniversaire de la personne fêtée ?*
 
 **8 · Derrière la maison** (location)
