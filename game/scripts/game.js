@@ -406,7 +406,7 @@ function wireRulesDisplay() {
     document.getElementById('stepName').innerHTML = 'Règles du jeu';
     const contentImg = document.getElementById('contentImg');
     contentImg.style.display = 'block';
-    contentImg.innerHTML = `<img class="img-fluid stepImg" src="${render.scenarioImg(state.dataJsonGlobal.mediaRules)}">`;
+    render.showMediaImage({ media: state.dataJsonGlobal.mediaRules });
     document.getElementById('stepDescription').innerHTML = state.dataJsonGlobal.rules;
   });
 }
@@ -626,7 +626,7 @@ function applyScenarioChrome(data) {
   document.getElementById('stepName').innerHTML = 'Règles du jeu';
   const contentImg = document.getElementById('contentImg');
   contentImg.style.display = 'block';
-  contentImg.innerHTML = `<img class="img-fluid stepImg" src="${render.scenarioImg(data.mediaRules)}">`;
+  render.showMediaImage({ media: data.mediaRules });
   document.getElementById('stepDescription').innerHTML = data.rules;
 }
 

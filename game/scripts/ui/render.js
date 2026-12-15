@@ -56,6 +56,9 @@ export function showMediaImage(step, onPage) {
     `<button type="button" class="pager-btn pager-next" aria-label="Page suivante">&#8250;</button>` +
     `<div class="pager-count" aria-live="polite"></div></div>`;
   const img = box.querySelector('img');
+  const markTall = () => { if (img.naturalHeight > img.naturalWidth) box.querySelector('.pager').classList.add('pager-bar'); };
+  img.addEventListener('load', markTall);
+  if (img.complete) markTall();
   const prev = box.querySelector('.pager-prev');
   const next = box.querySelector('.pager-next');
   const count = box.querySelector('.pager-count');

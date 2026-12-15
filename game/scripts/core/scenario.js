@@ -49,7 +49,7 @@ function collectScenarioAssetUrls(code, data) {
     urls.add(/^https?:|^scenarios\//i.test(fileName) ? fileName : `scenarios/${code}/img/${fileName}`);
   };
 
-  addImg(data.mediaRules);
+  String(data.mediaRules || '').split('|').forEach((m) => addImg(m.trim()));
   addImg(data.logo);
   addImg(data.fav);
   if (data.map) addImg(data.mapMedia || 'map.png');
