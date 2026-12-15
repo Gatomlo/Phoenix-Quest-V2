@@ -27,6 +27,9 @@ Node >= 22.5 (`node:sqlite` intégré, pas de dépendance native), Express 4, SQ
 - Marque par déploiement : réglage `brand` + fichiers `DATA_DIR/brand/` ; `game/scripts/brand.js` pose les variables CSS `--brand-*`, `[data-brand-*]`, cache `phoenixBrand` ; `/manifest.json` dynamique.
 - Joueur : `?code=` pré-remplit la saisie, confirmation avant démarrage du chrono, compte à rebours de validité, écran « temps écoulé » + lien guide, SSE `reset` efface la progression.
 
+## Documents multi-pages
+`media` (étape) et `mediaRules` (scénario) acceptent plusieurs images séparées par `|` : `render.showMediaImage` affiche des flèches ‹ › (barre au-dessus pour les images en portrait), le compteur et le balayage tactile. `pageAdd` (étape) = `{ "3": [id] }` ajoute ces éléments à l'inventaire à la première affichage de la page 3. Les pages d'aide du scénario `maison` (`rules1..5.png`) sont des captures de l'interface annotées (générées hors dépôt).
+
 ## Commandes
 - Lancer : `npm start` (port 4000, `PORT` surchargeable ; `DATA_DIR` pour une base de test séparée). Mot de passe admin : `npm run set-password -- "mdp"`.
 - Test : par API (fetch/curl) puis navigateur ; pas de suite de tests automatisés.
