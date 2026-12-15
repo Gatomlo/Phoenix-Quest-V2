@@ -911,10 +911,9 @@
       "closed": false,
       "name": "Le manteau de Josette",
       "media": "img45.png",
-      "description": "C'est le manteau de Josette, accroché au vestiaire. Il y a <b>un devis</b> qui dépasse de la poche et <b>une collection de livres</b> dans son grand sac.",
+      "description": "C'est le manteau de Josette, accroché au vestiaire. Dans son grand sac, il y a <b>une collection de livres</b>.",
       "hint": null,
       "toAdd": [
-        91,
         19
       ],
       "toRemove": [],
@@ -1516,27 +1515,6 @@
       "replaceBy": null,
       "progressBar": true,
       "role": "mecanique"
-    },
-    {
-      "id": 91,
-      "type": "object",
-      "lockType": null,
-      "lockCode": null,
-      "code": "AC8986",
-      "default": false,
-      "closed": false,
-      "name": "Le devis du restaurateur",
-      "media": "img91.png",
-      "description": "Il semblerait que Josette n'ait pas tout dit sur ses projets pour Hamlet. Ce devis, trouvé dans la poche de son manteau, vient d'un restaurateur de meubles anciens : il chiffre une remise à neuf complète du vieux cheval à bascule.",
-      "hint": null,
-      "toAdd": [],
-      "toRemove": [],
-      "needBefore": 45,
-      "toAssociate": null,
-      "definitiveReplace": true,
-      "replaceBy": null,
-      "progressBar": true,
-      "role": "narration"
     },
     {
       "id": 92,

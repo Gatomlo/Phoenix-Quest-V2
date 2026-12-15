@@ -275,7 +275,7 @@ Poncho coloré de Mika accroché à une patère en bois, étiquette « Mika » s
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Manteau rouge à revers bleus de Josette accroché à une patère en bois, étiquette « Josette » sous la patère. Une feuille (un devis) dépasse de la poche, et un grand sac à main entrouvert pend à la patère, rempli de livres de poche. Fond blanc uni.
+Manteau rouge à revers bleus de Josette accroché à une patère en bois, étiquette « Josette » sous la patère. Un grand sac à main entrouvert pend à la patère, rempli de livres de poche. Fond blanc uni.
 ```
 
 ### img42 : Porte du vestiaire
@@ -512,14 +512,6 @@ Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
 Un bracelet de festival en papier jaune fluo, fermé en anneau avec un adhésif, posé à plat. Au milieu du bracelet, le nom « Rock'stival » est imprimé en gros, en lettres noires de style rock (anguleuses, légèrement irrégulières). Le bracelet est légèrement ouvert pour qu'on voie l'intérieur : à l'intérieur, en petit, le prénom « Julian » est écrit à la main au marqueur noir, comme griffonné par le propriétaire. Aucun autre texte. Fond blanc uni.
 ```
 
-### img91 : Devis du restaurateur
-Étape(s) : 91 · Taille finale : 1000 × 707 · Joindre : —
-
-```
-Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
-Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Un devis sur papier crème avec, accrochée au coin supérieur du papier, une petite attache métallique en fil de fer plié (trombone de bureau pour papiers, PAS l'instrument de musique). En-tête : « Atelier du Vieux Bois, restauration de meubles anciens ». Titre « DEVIS ». « Objet : cheval à bascule grandeur nature, trois générations ». Trois lignes : « Poncer », « Repeindre en blanc », « Crinière neuve ». « Total : 480 € ». Un petit dessin d'un cheval à bascule. Fond blanc uni.
-```
 
 ### img77 : Agenda de Josette (énigme du plan)
 Étape(s) : 77 · Taille finale : 1000 × 707 · Joindre : —
