@@ -61,7 +61,9 @@
     map: '<path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/>',
     bell: '<path d="M6 17V11a6 6 0 0112 0v6l2 2H4l2-2zM10 21h4"/>',
     logout: '<path d="M10 5H5v14h5M15 8l4 4-4 4M19 12H9"/>',
-    expand: '<path d="M4 9V5a1 1 0 011-1h4M15 4h4a1 1 0 011 1v4M20 15v4a1 1 0 01-1 1h-4M9 20H5a1 1 0 01-1-1v-4"/>'
+    expand: '<path d="M4 9V5a1 1 0 011-1h4M15 4h4a1 1 0 011 1v4M20 15v4a1 1 0 01-1 1h-4M9 20H5a1 1 0 01-1-1v-4"/>',
+    ticket: '<path d="M3 8a2 2 0 012-2h14a2 2 0 012 2v2a2 2 0 000 4v2a2 2 0 01-2 2H5a2 2 0 01-2-2v-2a2 2 0 000-4V8zM14 6v12"/>',
+    palette: '<path d="M12 3a9 9 0 100 18c1.1 0 1.8-.9 1.5-1.9-.3-1 .4-2.1 1.5-2.1H17a4 4 0 004-4c0-5-4-10-9-10z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/>'
   };
   function icon(name) {
     return '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">' + ICONS[name] + '</svg>';
@@ -77,10 +79,12 @@
     var active = side.getAttribute('data-active') || 'parties';
     var nav = [
       ['parties', 'index.html', 'play', 'Parties'],
-      ['scenarios', 'scenario-editor.html', 'map', 'Scénarios']
+      ['scenarios', 'scenario-editor.html', 'map', 'Scénarios'],
+      ['codes', 'codes.html', 'ticket', 'Codes'],
+      ['brand', 'brand.html', 'palette', 'Marque']
     ];
     side.innerHTML =
-      '<div class="brand">' + FLAME + '<div><b>Phoenix</b><small>Animateur</small></div></div>' +
+      '<div class="brand"><span data-brand-mark>' + FLAME + '</span><img class="brand-logo" data-brand-logo="dark" alt="" hidden><div><b data-brand-short>Phoenix</b><small>Animateur</small></div></div>' +
       nav.map(function (n) {
         return '<a class="nv' + (n[0] === active ? ' on' : '') + '" href="' + n[1] + '">' + icon(n[2]) + '<span class="nv-label">' + n[3] + '</span></a>';
       }).join('') +

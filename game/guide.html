@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Guide de solution</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/main.css">
+<script src="scripts/brand.js"></script>
+<style>
+  body { background: var(--bg, #faf6ef); color: var(--ink, #2a1d15); font-family: var(--font-text, system-ui, sans-serif); margin: 0; }
+  main { max-width: 640px; margin: 0 auto; padding: 1rem; }
+  h1 { font-family: var(--font-display, inherit); color: var(--accent-d, #8a3b12); margin: .5rem 0; }
+  .card { background: var(--soft, #f1e8d9); border-radius: 14px; padding: .8rem 1rem; margin: .7rem 0; }
+  .card h2 { font-size: 1rem; margin: 0 0 .4rem; }
+  .lbl { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; opacity: .65; }
+  .locked { font-style: italic; opacity: .7; }
+  form { display: flex; gap: .5rem; margin: 1rem 0; }
+  input { flex: 1; padding: .6rem; border-radius: 10px; border: 1px solid #b8a78f; text-transform: uppercase; }
+  button, .back { padding: .6rem 1rem; border-radius: 10px; border: 0; background: var(--brand-primary, #c2410c); color: #fff; text-decoration: none; font-weight: 600; }
+  #msg { color: #b91c1c; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title" data-brand-name>Guide de solution</h1>
+  <form id="f"><input id="code" placeholder="Code de jeu" autocomplete="off" maxlength="24"><button>Voir</button></form>
+  <p id="msg"></p>
+  <div id="meta"></div>
+  <div id="steps"></div>
+  <p><a class="back" href="./">Retour au jeu</a></p>
+</main>
+<script>
+(function () {
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var fmt = function (iso) { return new Date(iso).toLocaleString('fr-BE', { dateStyle: 'medium', timeStyle: 'short' }); };
+  async function load(code) {
+    var msg = document.getElementById('msg'); msg.textContent = '';
+    document.getElementById('steps').innerHTML = ''; document.getElementById('meta').innerHTML = '';
+    var r = await fetch('api/guide?code=' + encodeURIComponent(code));
+    var d = await r.json().catch(function () { return {}; });
+    if (!r.ok) { msg.textContent = d.error || 'Guide indisponible.'; return; }
+    var meta = '<p><strong>' + esc(d.scenarioName) + '</strong> · code ' + esc(d.code) + '</p>';
+    if (!d.solutionsUnlocked) meta += '<p class="locked">Les solutions seront disponibles à partir de ' + fmt(d.unlockAt) + '. Les indices sont déjà visibles.</p>';
+    if (d.accessUntil) meta += '<p>Guide accessible jusqu\'au ' + fmt(d.accessUntil) + '.</p>';
+    document.getElementById('meta').innerHTML = meta;
+    document.getElementById('steps').innerHTML = d.steps.map(function (s) {
+      return '<div class="card"><h2>' + s.index + '. ' + esc(s.name) + '</h2>' +
+        (s.hint ? '<div class="lbl">Indice</div><div>' + esc(s.hint) + '</div>' : '') +
+        '<div class="lbl" style="margin-top:.4rem">Solution</div>' +
+        (s.solution === null ? '<div class="locked">Verrouillée pour le moment</div>' : '<div>' + esc(s.solution || '—') + '</div>') + '</div>';
+    }).join('');
+  }
+  var c = new URL(location.href).searchParams.get('code') || '';
+  var input = document.getElementById('code'); input.value = c.toUpperCase();
+  document.getElementById('f').addEventListener('submit', function (e) { e.preventDefault(); if (input.value.trim()) load(input.value.trim()); });
+  if (c) load(c);
+})();
+</script>
+</body>
+</html>
