@@ -290,7 +290,9 @@ function guideFor(playCode) {
       // null tant que les solutions sont verrouillées.
       solution: unlocked
         ? {
-            text: String(e.playerNote || '').trim() || guideText.cleanNote(e.note),
+            // Jamais la note de l'animateur ni la localisation : seulement le texte
+            // joueur facultatif (playerNote) saisi dans l'éditeur du guide.
+            text: String(e.playerNote || '').trim(),
             lock: step ? guideText.lockLines(step, stepsById) : [],
             links: step ? guideText.linkLines(step, stepsById) : []
           }

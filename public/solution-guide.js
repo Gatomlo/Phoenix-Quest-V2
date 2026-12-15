@@ -353,7 +353,7 @@ function noteLocationHtml(entry) {
       <textarea class="guide-entry-note" rows="2">${escapeHtml(entry.note || '')}</textarea>
     </label>
     <label class="span-2">Texte pour les joueurs (solution du guide public)
-      <textarea class="guide-entry-player" rows="2" placeholder="Vide = le texte de l'animateur, nettoyé (sans codes couleurs ni numéros d'étapes)">${escapeHtml(entry.playerNote || '')}</textarea>
+      <textarea class="guide-entry-player" rows="2" placeholder="Facultatif. Vide = rien : le joueur voit l'image, la description, les liens et la solution du cadenas, jamais la note de l'animateur ni la localisation">${escapeHtml(entry.playerNote || '')}</textarea>
     </label>
     <label>QR à imprimer dans le kit
       <select class="guide-entry-qr">

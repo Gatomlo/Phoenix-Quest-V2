@@ -70,16 +70,6 @@ function linkLines(step, stepsById) {
   return out;
 }
 
-// Note de l'animateur nettoyée pour un joueur : plus de listes de couleurs
-// hexadécimales ni de numéros d'étapes entre parenthèses.
-function cleanNote(note) {
-  return String(note || '')
-    .replace(/\s*\(\s*#?[0-9a-fA-F]{6}(?:\s*,\s*#?[0-9a-fA-F]{6})*\s*\)/g, '')
-    .replace(/\s*\(\s*\d+(?:\s*[,/]\s*\d+)*\s*\)/g, '')
-    .replace(/\s{2,}/g, ' ')
-    .trim();
-}
-
 // Étapes pour lesquelles un QR doit être imprimé : celles qui doivent être
 // scannées pour apparaître. Pas de QR pour :
 //  - une étape de départ (`default`) ou ajoutée automatiquement à la liste par
@@ -120,4 +110,4 @@ function qrSteps(scenario, guide) {
   return out;
 }
 
-module.exports = { firstImage, plainDescription, lockLines, linkLines, cleanNote, qrSteps, needsQr };
+module.exports = { firstImage, plainDescription, lockLines, linkLines, qrSteps, needsQr };
