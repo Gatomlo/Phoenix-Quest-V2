@@ -57,7 +57,7 @@
       '<li>Prévoyez un smartphone avec connexion internet par équipe.</li>' +
       '<li>Posez tous les QR avant de lancer le jeu : le temps démarre dès que le code est saisi dans le jeu.</li></ol>' +
       '<h2>Où poser les QR</h2>' +
-      (n ? '<p class="lead">Ce sont des <b>conseils</b> : adaptez-les librement selon la réalité de votre logement (une pièce qui n\'existe pas, un autre meuble…). Les QR sont regroupés par pièce ; la pièce est aussi indiquée sur chaque QR pour faciliter la pose. L\'ordre de pose n\'a pas d\'importance : les équipes les scannent dans l\'ordre de leur enquête.</p>' + whereHtml(kit.steps)
+      (n ? '<p class="lead">Ce sont des <b>conseils</b> : adaptez-les librement selon la réalité de votre logement (une pièce qui n\'existe pas, un autre meuble…). Les QR sont regroupés par pièce ; la pièce est aussi indiquée sur chaque QR pour faciliter la pose. <b>Ne fermez rien physiquement à clé</b> : tout se débloque dans l\'application. L\'ordre de pose n\'a pas d\'importance : les équipes les scannent dans l\'ordre de leur enquête.</p>' + whereHtml(kit.steps)
       : '<p class="lead"><i>Aucun QR à poser pour ce scénario.</i></p>') +
       '<h2>Pour jouer</h2><ol>' +
       '<li>Ouvrez <b>' + esc((brand && brand.site) || gameRoot) + '</b> sur le téléphone et saisissez le code <b>' + esc(code) + '</b>.</li>' +

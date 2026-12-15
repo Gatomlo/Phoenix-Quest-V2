@@ -63,7 +63,7 @@
     {
       "stepId": 52,
       "note": "Cadenas « avec objet » : associer le trousseau (12).",
-      "location": "Cuisine : sur la porte, fermée à clé si possible."
+      "location": "Cuisine : sur la porte."
     },
     {
       "stepId": 53,
@@ -148,7 +148,7 @@
     {
       "stepId": 71,
       "note": "Cadenas « avec objet » : associer le trousseau (12).",
-      "location": "Chambre 2 : sur la porte de la chambre, fermée à clé si possible."
+      "location": "Chambre 2 : sur la porte de la chambre."
     },
     {
       "stepId": 83,
@@ -168,7 +168,7 @@
     {
       "stepId": 8,
       "note": "Derrière la maison (accès verrouillé) : CADENAS DATE : 04/04/2019 (format mm/jj/aaaa). Le journal (35) donne le jour (04) et l'année (2019) de la victoire d'Aude au concours du meilleur cadeau pour l'anniversaire de Gérard ; le calendrier des anniversaires (27) place l'anniversaire de Gérard en avril.",
-      "location": "Jardin / terrasse : sur la porte qui donne dehors (idéalement fermée par un cadenas à date)."
+      "location": "Jardin / terrasse : sur la porte qui donne dehors."
     },
     {
       "stepId": 79,
