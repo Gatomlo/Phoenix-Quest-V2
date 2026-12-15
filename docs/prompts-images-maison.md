@@ -76,7 +76,7 @@
 | `img13` | 13 | Affiche des décorations |
 | `img205` | 205 | Post-it de Mika |
 | `img35` | 35 | Journal d'Aude |
-| `img27` | 27 | Calendrier des fêtes de famille |
+| `img27` | 27 | Calendrier des anniversaires |
 | `img18` | 18 | Polaroïd de Papi Jack, 1978 |
 | `img48` | 48 | Bracelet de festival |
 | `img91` | 91 | Devis du restaurateur |
@@ -223,9 +223,9 @@ Couleurs exactes : rose #F06292, vert #0c9411, jaune #fafa1e, orange #ff8d0d, bl
 **img205, post-it de Mika (énigme des couleurs).** [STYLE] Un post-it turquoise épinglé d'une punaise jaune, écriture cursive noire, texte exact :
 « Ordre de la tournée : / 3 portes / 15 chaises / 2 murs / 2 fenêtres / 2 tables / 3 enfants », signé « Mika » en bas à droite.
 
-**img35, journal d'Aude (énigme de la date).** [STYLE] Un cahier à spirale à couverture rose, ouvert, deux pages d'écriture manuscrite avec de grosses taches de café et d'eau. Page de gauche, en haut : « 04 » puis une tache qui cache le mois, puis « 2019 ». Texte : « Chère journal, / Ça y est, j'ai gagné la chasse aux œufs de Pâques de la famille ! / J'ai trouvé 27 œufs, un record. / Julian fait la tête et Papi est très fier de moi. » Page de droite : « Je suis extrêmement satisfaite de cette victoire. J'ai mangé tous mes chocolats d'un coup. Vivement l'année prochaine ! » Le mois ne doit apparaître nulle part.
+**img35, journal d'Aude (énigme de la date).** [STYLE] Un cahier à spirale à couverture rose, ouvert, deux pages d'écriture manuscrite avec de grosses taches de café et d'eau. Page de gauche, tout en haut : « 04 », puis une tache qui cache le mois, puis « 2019 ». Texte : « Chère journal, Quelle soirée ! On a fêté l'anniversaire de Gérard et j'ai enfin remporté le concours du meilleur cadeau : mon marque-page en bois a battu la cravate de Josette. Julian fait la tête et Papi est très fier de moi. » Page de droite : « Je suis extrêmement satisfaite de cette victoire. Gérard a soufflé ses bougies en trois fois. Vivement l'année prochaine ! » Le mois ne doit apparaître nulle part.
 
-**img27, calendrier des fêtes de famille (énigme de la date).** [STYLE] Une grande feuille avec un cadre orange tracé au pinceau, légèrement penchée, titre « Fêtes de famille », six mois soulignés en orange, chacun avec un événement en brun :
+**img27, calendrier des anniversaires (énigme de la date).** [STYLE] Une grande feuille avec un cadre orange tracé au pinceau, légèrement penchée, titre « Fêtes de famille », six mois soulignés en orange, chacun avec un événement en brun :
 - Février : crêpes de la Chandeleur
 - Mars : anniversaire de Papi
 - Avril : chasse aux œufs de Pâques

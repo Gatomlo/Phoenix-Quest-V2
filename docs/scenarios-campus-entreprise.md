@@ -70,7 +70,7 @@ Le cheval à bascule permet de garder presque tous les gags de Hamlet : le cheva
 
 Visuels particuliers pour la maison :
 - **`img13.png` et `img205.png`** : affiche des décorations (une couleur par type) et post-it de la tournée de Mika. Affiche : rose = « 2 guirlandes pour 3 portes », vert = « 1 lampion pour 5 chaises », jaune = « 1 banderole pour 2 murs », orange = « 1/2 bouquet par fenêtre », bleu = « 1 rouleau par table », violet = « 1 paquet pour 3 enfants ». Post-it : « 3 portes, 15 chaises, 2 murs, 2 fenêtres, 2 tables, 3 enfants ». Résultat : 2, 3, 1, 1, 2, 1 (rose, vert, jaune, orange, bleu, violet).
-- **`img35.png` et `img27.png`** : journal d'Aude avec « 04 », « 2019 » et la chasse aux œufs de Pâques dans le jardin, mois effacé ; calendrier des fêtes de famille avec la chasse aux œufs en **avril**.
+- **`img35.png` et `img27.png`** : journal d'Aude avec « 04 », « 2019 » et l'anniversaire de Gérard (concours du meilleur cadeau), mois effacé ; calendrier des anniversaires avec la chasse aux œufs en **avril**.
 - **`img18.png`** : Papi Jack jeune, victoire à un tournoi de pétanque, année **1978** lisible.
 - **`img91.png`** : devis d'un restaurateur de meubles anciens pour la remise à neuf d'un cheval à bascule (trouvé dans la poche du manteau de Josette).
 - **`img43.png`** : vestiaire avec 4 manteaux cliquables sur une barre à patères, aux positions des casiers d'Hamlet (une par personne : Gérard, Jack, Mika, Josette).
@@ -151,7 +151,7 @@ Les images de personnages (`img4`, `img6`, `img6B`, `img9`, `img9bis`, `img16`, 
 | `img23B.png` | 24 | person | Gérard Manswaf | Gérard Manswaf | Gérard Manswaf | Gérard |
 | `img25.png` | 25 | location | Zone de rassemblement | Point de rassemblement | Point de rassemblement | La salle à manger : le coin coloriage |
 | `img26.png` | 26 | location | Chemin vers le vestiaire | Chemin vers le vestiaire | Chemin vers le vestiaire | Chemin vers le vestiaire |
-| `img27.png` | 27 | object | Un calendrier de plantations | Un calendrier des événements | Un calendrier des salons | Un calendrier des fêtes de famille |
+| `img27.png` | 27 | object | Un calendrier de plantations | Un calendrier des événements | Un calendrier des salons | Un calendrier des anniversaires |
 | `img28.png` | 28 | location | Labyrinthe-1 | Labyrinthe-1 | Labyrinthe-1 | Cabane-1 |
 | `img31.png` | 31 | location | Casier de Gérard | Casier de Gérard | Casier de Gérard | Le manteau de Gérard |
 | `img34.png` | 34 | location | Labyrinthe-2 | Labyrinthe-2 | Labyrinthe-2 | Cabane-2 |

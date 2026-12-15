@@ -491,16 +491,16 @@ Un post-it turquoise épinglé d'une punaise jaune, en écriture cursive noire, 
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Un cahier à spirale à couverture rose, ouvert, deux pages d'écriture manuscrite avec de grosses taches de café et d'eau. Page de gauche, tout en haut : « 04 », puis une tache qui cache le mois, puis « 2019 ». Texte : « Chère journal, Ça y est, j'ai gagné la chasse aux œufs de Pâques de la famille ! J'ai trouvé 27 œufs, un record. Julian fait la tête et Papi est très fier de moi. » Page de droite : « Je suis extrêmement satisfaite de cette victoire. J'ai mangé tous mes chocolats d'un coup. Vivement l'année prochaine ! » Le mois ne doit apparaître nulle part. Fond blanc uni.
+Un cahier à spirale à couverture rose, ouvert, deux pages d'écriture manuscrite avec de grosses taches de café et d'eau. Page de gauche, tout en haut : « 04 », puis une tache qui cache le mois, puis « 2019 ». Texte : « Chère journal, Quelle soirée ! On a fêté l'anniversaire de Gérard et j'ai enfin remporté le concours du meilleur cadeau : mon marque-page en bois a battu la cravate de Josette. Julian fait la tête et Papi est très fier de moi. » Page de droite : « Je suis extrêmement satisfaite de cette victoire. Gérard a soufflé ses bougies en trois fois. Vivement l'année prochaine ! » Le mois ne doit apparaître nulle part. Fond blanc uni.
 ```
 
-### img27 : Calendrier des fêtes de famille (énigme de la date)
+### img27 : Calendrier des anniversaires (énigme de la date)
 Étape(s) : 27 · Taille finale : 1000 × 707 · Joindre : —
 
 ```
 Style : illustration semi-réaliste façon bande dessinée « ligne claire » moderne (ambiance polar léger et comédie familiale), proportions d'adultes réalistes, visages expressifs et crédibles, contours fins, palette chaude légèrement désaturée, lumière d'ambiance et ombres douces avec un peu de texture, détails soignés dans les décors, aucun aspect enfantin ni mignon, aucun filigrane, aucun texte autre que celui demandé.
 Format paysage 3:2 (à recadrer ensuite en 1000 × 707 px).
-Une grande feuille légèrement penchée avec un cadre orange tracé au pinceau, titre « Fêtes de famille », puis six mois soulignés en orange, chacun avec un événement en brun : « Février : crêpes de la Chandeleur », « Mars : anniversaire de Papi », « Avril : chasse aux œufs de Pâques », « Mai : brunch de la fête des mères », « Juin : barbecue de la fête des pères », « Juillet : pique-nique du 14 juillet ». Fond blanc uni.
+Une grande feuille légèrement penchée avec un cadre orange tracé au pinceau, titre « Anniversaires de la famille », puis six mois soulignés en orange, chacun avec un prénom en brun : « Février : Josette », « Mars : Aude », « Avril : Gérard », « Mai : Julian », « Juin : Mika », « Juillet : Papi Jack ». Fond blanc uni.
 ```
 
 ### img18 : Polaroïd de Papi Jack, 1978 (énigme du code)
