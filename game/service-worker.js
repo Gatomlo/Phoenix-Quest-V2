@@ -23,7 +23,7 @@
 // bandeau (scripts/core/serviceWorkerManager.js), pour ne jamais changer
 // de version de code sous les pieds d'une équipe en pleine partie.
 
-const APP_VERSION = 'v6-ui20';
+const APP_VERSION = 'v6-ui21';
 const APP_SHELL_CACHE = 'phoenix-app-shell-' + APP_VERSION;
 // Pas de suffixe de version ici : ces caches ne doivent JAMAIS être purgés
 // par une mise à jour de l'app (une équipe qui a téléchargé un scénario
@@ -164,6 +164,9 @@ self.addEventListener('fetch', (event) => {
   // Hors de la portée de cette instance (un autre outil monté à côté par la
   // passerelle, ou une page non gérée) : on laisse passer sans intervenir.
   if (!url.pathname.startsWith(BASE_PATH)) return;
+
+  // Back-office et API : jamais interceptés (y compris les navigations vers /admin/).
+  if (url.pathname.startsWith(BASE_PATH + 'api/') || url.pathname.startsWith(BASE_PATH + 'admin/')) return;
 
   if (request.mode === 'navigate' || url.pathname === BASE_PATH || url.pathname === BASE_PATH + 'index.html') {
     event.respondWith(networkFirst(request, APP_SHELL_CACHE));

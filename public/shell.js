@@ -5,6 +5,21 @@
   var THEME_KEY = 'phoenixAdminTheme';
   var SOUND_KEY = 'phoenixAdminSound';
 
+  // Le back-office ne doit JAMAIS être servi par un service worker (celui du jeu,
+  // monté sur le même préfixe, peut avoir mis en cache d'anciennes pages, styles
+  // et réponses d'API). Si l'une de ces pages est contrôlée par un service worker,
+  // on le désinscrit, on vide les caches puis on recharge une seule fois.
+  try {
+    if ('serviceWorker' in navigator && navigator.serviceWorker.controller && !sessionStorage.getItem('phoenixAdminSwCleaned')) {
+      sessionStorage.setItem('phoenixAdminSwCleaned', '1');
+      navigator.serviceWorker.getRegistrations()
+        .then(function (regs) { return Promise.all(regs.map(function (r) { return r.unregister(); })); })
+        .then(function () { return window.caches ? caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }) : null; })
+        .then(function () { location.reload(); })
+        .catch(function () { /* nettoyage impossible : on continue sans */ });
+    }
+  } catch (e) { /* stockage ou service worker indisponible */ }
+
   function read(key, fallback) {
     try { return localStorage.getItem(key) || fallback; } catch (e) { return fallback; }
   }
