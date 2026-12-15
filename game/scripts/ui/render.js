@@ -39,11 +39,12 @@ export function mediaPages(media) {
   return list.map((m) => String(m).trim()).filter(Boolean);
 }
 
-export function showMediaImage(step) {
+export function showMediaImage(step, onPage) {
   const box = document.getElementById('contentImg');
   const pages = mediaPages(step.media);
   if (pages.length <= 1) {
     box.innerHTML = `<img class="img-fluid stepImg" src="${scenarioImg(pages[0] ?? step.media)}">`;
+    if (onPage) onPage(1);
     return;
   }
   // Document de plusieurs pages : flèches gauche/droite, compteur et balayage tactile.
@@ -65,6 +66,7 @@ export function showMediaImage(step) {
     prev.disabled = index === 0;
     next.disabled = index === pages.length - 1;
     count.textContent = `${index + 1} / ${pages.length}`;
+    if (onPage) onPage(index + 1);
   };
   prev.addEventListener('click', () => go(index - 1));
   next.addEventListener('click', () => go(index + 1));

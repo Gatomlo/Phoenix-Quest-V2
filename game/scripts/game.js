@@ -96,8 +96,21 @@ function showStep(step) {
     state.trying = [];
     renderLock(step, { onSolved: ifCodeSivalide, onFailed: handleLockFailure });
   } else {
-    render.showMediaImage(step);
+    render.showMediaImage(step, (page) => addPageItems(step, page));
   }
+}
+
+// Document à plusieurs pages : `pageAdd` = { "3": [id, ...] } ajoute ces
+// éléments à l'inventaire la première fois que la page est affichée.
+function addPageItems(step, page) {
+  const ids = (step.pageAdd && step.pageAdd[page]) || [];
+  state.dataJsonGlobal.steps.forEach((other) => {
+    if (ids.includes(other.id) && !state.history.includes(other.id)) {
+      removeConnexeSteps(other);
+      addItemOrLocation(other);
+      addConnexeSteps(other);
+    }
+  });
 }
 
 function handleLockFailure() {
